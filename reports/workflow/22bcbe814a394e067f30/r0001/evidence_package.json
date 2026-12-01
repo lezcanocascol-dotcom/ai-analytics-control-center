@@ -1,0 +1,2216 @@
+{
+  "run_id": "22bcbe814a394e067f30-r0001",
+  "analysis_id": "A-22bcbe814a394e067f30-r0001",
+  "scenario": "production",
+  "analysis_date": "2026-03-15",
+  "mode": "executive_summary",
+  "quality_run_id": "e14cd27135c96b8ad9df",
+  "phase04_run_id": "76dee23a3cde07297872",
+  "evidence": [
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "L-SYN",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "limitation",
+      "source": "phase06",
+      "kpi_id": null,
+      "segment": {},
+      "status": "LIMITATION",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "NOT_APPLICABLE",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Synthetic data. This run supports explanation and supervised demonstration, not causal inference or external validity."
+      ],
+      "references": [
+        {
+          "path": "docs/ai_limitations.md",
+          "key": "L-SYN"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "L-MET",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "limitation",
+      "source": "phase06",
+      "kpi_id": null,
+      "segment": {},
+      "status": "LIMITATION",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "NOT_APPLICABLE",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Advertising conversion value is not CRM revenue. Key events are not evidence of converted sessions. Zero, null and unavailable are different states."
+      ],
+      "references": [
+        {
+          "path": "docs/ai_limitations.md",
+          "key": "L-MET"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "L-V3",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "limitation",
+      "source": "phase06",
+      "kpi_id": null,
+      "segment": {},
+      "status": "LIMITATION",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "NOT_APPLICABLE",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Detector v3 is experimental with low held-out protocol precision. Detected and prioritized cases are not human-confirmed."
+      ],
+      "references": [
+        {
+          "path": "docs/ai_limitations.md",
+          "key": "L-V3"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "Q2",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "ga4_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "FAILED: DQ04; DQ10"
+      ],
+      "references": [
+        {
+          "path": "kpi_manifest.json",
+          "key": "production/ga4_daily"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "Q3",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "google_ads_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "FAILED: DQ03; DQ18"
+      ],
+      "references": [
+        {
+          "path": "kpi_manifest.json",
+          "key": "production/google_ads_daily"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "Q4",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "meta_ads_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "PASSED_WITH_WARNINGS: DQ17"
+      ],
+      "references": [
+        {
+          "path": "kpi_manifest.json",
+          "key": "production/meta_ads_daily"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "DQ-DQ04-ga4_daily",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "ga4_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "DQ04: Investigate all members of each duplicate key.; locations in cited records."
+      ],
+      "references": [
+        {
+          "path": "quality_issues.csv",
+          "key": "e14cd27135c96b8ad9df-000001"
+        },
+        {
+          "path": "quality_issues.csv",
+          "key": "e14cd27135c96b8ad9df-000002"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "DQ-DQ10-ga4_daily",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "ga4_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "DQ10: Verify attribution mapping; do not guess an unknown UTM.; locations in cited records."
+      ],
+      "references": [
+        {
+          "path": "quality_issues.csv",
+          "key": "e14cd27135c96b8ad9df-000003"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "DQ-DQ03-google_ads_daily",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "google_ads_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "DQ03: Retrieve original field values; do not impute.; locations in cited records."
+      ],
+      "references": [
+        {
+          "path": "quality_issues.csv",
+          "key": "e14cd27135c96b8ad9df-000004"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "DQ-DQ18-google_ads_daily",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "google_ads_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "DQ18: Block the source until daily coverage is restored.; locations in cited records."
+      ],
+      "references": [
+        {
+          "path": "quality_issues.csv",
+          "key": "e14cd27135c96b8ad9df-000005"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "DQ-DQ17-meta_ads_daily",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "quality",
+      "source": "meta_ads_daily",
+      "kpi_id": null,
+      "segment": {},
+      "status": "QUALITY_WARNING",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "DQ17: Reload the affected date and combinations.; locations in cited records."
+      ],
+      "references": [
+        {
+          "path": "quality_issues.csv",
+          "key": "e14cd27135c96b8ad9df-000006"
+        }
+      ]
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-spend",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "spend",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "spend",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-spend-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 2581.95,
+      "previous_value": 2567.72,
+      "expected_value": null,
+      "absolute_change": 14.23,
+      "percentage_change": 0.0055418815,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "spend",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "spend",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 2567.72,
+          "absolute_change": 14.23,
+          "percentage_change": 0.0055418815,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 2384.23,
+          "absolute_change": 197.72,
+          "percentage_change": 0.082928241,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-conversions",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "conversions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "conversions",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "conversions",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-conversions-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily",
+      "kpi_id": "conversions",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 348.0,
+      "previous_value": 338.0,
+      "expected_value": null,
+      "absolute_change": 10.0,
+      "percentage_change": 0.0295857988,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "conversions",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "conversions",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 338.0,
+          "absolute_change": 10.0,
+          "percentage_change": 0.0295857988,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 345.0,
+          "absolute_change": 3.0,
+          "percentage_change": 0.0086956522,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-ctr",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "ctr",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "ctr",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "ctr",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-ctr-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily",
+      "kpi_id": "ctr",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.0414799205,
+      "previous_value": 0.0418130809,
+      "expected_value": null,
+      "absolute_change": -0.0003331605,
+      "percentage_change": -0.007967853,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "ctr",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "ctr",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.0418130809,
+          "absolute_change": -0.0003331605,
+          "percentage_change": -0.007967853,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.0411423601,
+          "absolute_change": 0.0003375603,
+          "percentage_change": 0.0082046909,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cpc",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "cpc",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cpc",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cpc",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cpc-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily",
+      "kpi_id": "cpc",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.9237745975,
+      "previous_value": 0.8701186039,
+      "expected_value": null,
+      "absolute_change": 0.0536559936,
+      "percentage_change": 0.0616651493,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cpc",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cpc",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.8701186039,
+          "absolute_change": 0.0536559936,
+          "percentage_change": 0.0616651493,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.8401092319,
+          "absolute_change": 0.0836653656,
+          "percentage_change": 0.0995886755,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cpa",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "cpa",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cpa",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cpa",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cpa-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily",
+      "kpi_id": "cpa",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 7.4193965517,
+      "previous_value": 7.5968047337,
+      "expected_value": null,
+      "absolute_change": -0.177408182,
+      "percentage_change": -0.0233530001,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cpa",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cpa",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 7.5968047337,
+          "absolute_change": -0.177408182,
+          "percentage_change": -0.0233530001,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 6.9108115942,
+          "absolute_change": 0.5085849575,
+          "percentage_change": 0.0735926527,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-platform_roas",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "platform_roas",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "platform_roas",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "platform_roas",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-platform_roas-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily",
+      "kpi_id": "platform_roas",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 3.2347644222,
+      "previous_value": 3.1592229682,
+      "expected_value": null,
+      "absolute_change": 0.075541454,
+      "percentage_change": 0.0239114031,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "platform_roas",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "platform_roas",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 3.1592229682,
+          "absolute_change": 0.075541454,
+          "percentage_change": 0.0239114031,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 3.4728193169,
+          "absolute_change": -0.2380548947,
+          "percentage_change": -0.0685480219,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-sessions",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "sessions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "",
+        "ga4_daily: FAILED (DQ04; DQ10)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "sessions",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "sessions",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-key_events",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "key_events",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "",
+        "ga4_daily: FAILED (DQ04; DQ10)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "key_events",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "key_events",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-engagement_rate",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "engagement_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "",
+        "ga4_daily: FAILED (DQ04; DQ10)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "engagement_rate",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "engagement_rate",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-session_conversion_rate",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "session_conversion_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "FAILED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "No session-level conversion flag or independently identified converted sessions in the export.",
+        "ga4_daily: FAILED (DQ04; DQ10); No session-level conversion flag or independently identified converted sessions in the export."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "session_conversion_rate",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "session_conversion_rate",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-revenue",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "revenue",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 30519.0,
+      "previous_value": 31296.0,
+      "expected_value": null,
+      "absolute_change": -777.0,
+      "percentage_change": -0.024827454,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "revenue",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "revenue",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 31296.0,
+          "absolute_change": -777.0,
+          "percentage_change": -0.024827454,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 28101.0,
+          "absolute_change": 2418.0,
+          "percentage_change": 0.0860467599,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-new_customers",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "new_customers",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 495.0,
+      "previous_value": 495.0,
+      "expected_value": null,
+      "absolute_change": 0.0,
+      "percentage_change": 0.0,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "new_customers",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "new_customers",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 495.0,
+          "absolute_change": 0.0,
+          "percentage_change": 0.0,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 467.0,
+          "absolute_change": 28.0,
+          "percentage_change": 0.0599571734,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-new_subscriptions",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "new_subscriptions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 495.0,
+      "previous_value": 495.0,
+      "expected_value": null,
+      "absolute_change": 0.0,
+      "percentage_change": 0.0,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "new_subscriptions",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "new_subscriptions",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 495.0,
+          "absolute_change": 0.0,
+          "percentage_change": 0.0,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 467.0,
+          "absolute_change": 28.0,
+          "percentage_change": 0.0599571734,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-renewals",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "renewals",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 1096.0,
+      "previous_value": 1165.0,
+      "expected_value": null,
+      "absolute_change": -69.0,
+      "percentage_change": -0.0592274678,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "renewals",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "renewals",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 1165.0,
+          "absolute_change": -69.0,
+          "percentage_change": -0.0592274678,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 1006.0,
+          "absolute_change": 90.0,
+          "percentage_change": 0.0894632207,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cancellations",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "cancellations",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 122.0,
+      "previous_value": 129.0,
+      "expected_value": null,
+      "absolute_change": -7.0,
+      "percentage_change": -0.0542635659,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cancellations",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cancellations",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 129.0,
+          "absolute_change": -7.0,
+          "percentage_change": -0.0542635659,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 122.0,
+          "absolute_change": 0.0,
+          "percentage_change": 0.0,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-churn_rate",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "churn_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.0031331056,
+      "previous_value": 0.0033443082,
+      "expected_value": null,
+      "absolute_change": -0.0002112026,
+      "percentage_change": -0.0631528423,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Cancellations from the opening cohort divided by opening active customers. Excludes same-window signups."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "churn_rate",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "churn_rate",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.0033443082,
+          "absolute_change": -0.0002112026,
+          "percentage_change": -0.0631528423,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.0034293746,
+          "absolute_change": -0.0002962689,
+          "percentage_change": -0.0863915355,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cac",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily+crm_subscriptions",
+      "kpi_id": "cac",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "FAILED",
+        "meta_ads_daily": "PASSED_WITH_WARNINGS",
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "BLOCKED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Paid acquisition spend divided by CRM signups attributed to the same paid campaign/date/country. Not incremental or fully loaded CAC.",
+        "google_ads_daily: FAILED (DQ03; DQ18)"
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cac",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cac",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "K-cac-meta",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "kpi",
+      "source": "meta_ads_daily+crm_subscriptions",
+      "kpi_id": "cac",
+      "segment": {
+        "scope": "meta_ads_daily"
+      },
+      "status": "AVAILABLE",
+      "current_value": 44.5163793103,
+      "previous_value": 46.6858181818,
+      "expected_value": null,
+      "absolute_change": -2.1694388715,
+      "percentage_change": -0.0464689055,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS",
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Paid acquisition spend divided by CRM signups attributed to the same paid campaign/date/country. Not incremental or fully loaded CAC."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2026-03-15",
+            "cac",
+            "meta_ads_daily"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2026-03-15",
+            "cac",
+            "meta_ads_daily",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 46.6858181818,
+          "absolute_change": -2.1694388715,
+          "percentage_change": -0.0464689055,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 48.657755102,
+          "absolute_change": -4.1413757917,
+          "percentage_change": -0.0851123481,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "I-INDEX",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "queue_index",
+      "source": "detector_v3",
+      "kpi_id": null,
+      "segment": {},
+      "status": "AVAILABLE",
+      "current_value": 13,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Full critical queue retained locally, with only a short sample sent to the model. Prioritized does not mean confirmed."
+      ],
+      "references": [
+        {
+          "path": "priority_register.json",
+          "key": [
+            "2026-03-15",
+            "2026-03-15"
+          ]
+        }
+      ],
+      "critical_count": 3
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "I1",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "incident",
+      "source": "meta_ads_daily",
+      "kpi_id": "conversions",
+      "segment": {
+        "campaign": "C0201",
+        "country": "FR",
+        "device": "desktop"
+      },
+      "status": "AVAILABLE",
+      "current_value": 6.0,
+      "previous_value": 5.0,
+      "expected_value": 6.5,
+      "absolute_change": -0.5,
+      "percentage_change": -0.07692307692307693,
+      "historical_sample_size": 28,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2026-03-14",
+        "business_rule": true,
+        "band_crossing": false,
+        "persistent": false
+      },
+      "business_impact": 4.0,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.8310930123,
+      "related_evidence_ids": [
+        "I-INDEX",
+        "L-V3"
+      ],
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "references": [
+        {
+          "path": "detector/candidates.csv",
+          "key": "426be99474330afc0fd7"
+        },
+        {
+          "path": "detector/actionable.csv",
+          "key": "21720623e8e472062822"
+        },
+        {
+          "path": "detector/availability.csv",
+          "key": [
+            "2026-03-14",
+            "meta_ads_daily",
+            "conversions",
+            "{\"campaign\": \"C0201\", \"country\": \"FR\", \"device\": \"desktop\"}"
+          ]
+        }
+      ],
+      "impact_unit": "conversions",
+      "observation_date": "2026-03-15",
+      "incident_id": "21720623e8e472062822"
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "I2",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "incident",
+      "source": "meta_ads_daily",
+      "kpi_id": "platform_roas",
+      "segment": {
+        "campaign": "C0201",
+        "country": "FR",
+        "device": "mobile"
+      },
+      "status": "AVAILABLE",
+      "current_value": 1.322071245,
+      "previous_value": 2.3479536931,
+      "expected_value": 2.9544541852,
+      "absolute_change": -1.6323829401999999,
+      "percentage_change": -0.5525159091575139,
+      "historical_sample_size": 28,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": {
+        "method": "rolling_median",
+        "history_last": "2026-03-14",
+        "business_rule": true,
+        "band_crossing": true,
+        "persistent": false
+      },
+      "business_impact": 101.2570036177,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.8196349874,
+      "related_evidence_ids": [
+        "I-INDEX",
+        "L-V3"
+      ],
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "references": [
+        {
+          "path": "detector/candidates.csv",
+          "key": "8c1a0b30175fc6102743"
+        },
+        {
+          "path": "detector/actionable.csv",
+          "key": "2a6263500865180609be"
+        },
+        {
+          "path": "detector/availability.csv",
+          "key": [
+            "2026-03-14",
+            "meta_ads_daily",
+            "platform_roas",
+            "{\"campaign\": \"C0201\", \"country\": \"FR\", \"device\": \"mobile\"}"
+          ]
+        }
+      ],
+      "impact_unit": "EUR proxy",
+      "observation_date": "2026-03-15",
+      "incident_id": "2a6263500865180609be"
+    },
+    {
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "evidence_id": "I3",
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "kind": "incident",
+      "source": "meta_ads_daily",
+      "kpi_id": "cpa",
+      "segment": {
+        "campaign": "C0202",
+        "country": "DE",
+        "device": "mobile"
+      },
+      "status": "AVAILABLE",
+      "current_value": 26.52,
+      "previous_value": 4.6291666667,
+      "expected_value": 9.2485909091,
+      "absolute_change": 17.2714090909,
+      "percentage_change": 1.867463839697578,
+      "historical_sample_size": 28,
+      "data_quality_status": {
+        "meta_ads_daily": "PASSED_WITH_WARNINGS"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": {
+        "method": "percentile",
+        "history_last": "2026-03-14",
+        "business_rule": true,
+        "band_crossing": true,
+        "persistent": false
+      },
+      "business_impact": 59.7088636364,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.7965287642,
+      "related_evidence_ids": [
+        "I-INDEX",
+        "L-V3"
+      ],
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "references": [
+        {
+          "path": "detector/candidates.csv",
+          "key": "d34b8a282a9607517fd0"
+        },
+        {
+          "path": "detector/actionable.csv",
+          "key": "f4b5a8f450e3a0244989"
+        },
+        {
+          "path": "detector/availability.csv",
+          "key": [
+            "2026-03-14",
+            "meta_ads_daily",
+            "cpa",
+            "{\"campaign\": \"C0202\", \"country\": \"DE\", \"device\": \"mobile\"}"
+          ]
+        }
+      ],
+      "impact_unit": "EUR proxy",
+      "observation_date": "2026-03-15",
+      "incident_id": "f4b5a8f450e3a0244989"
+    }
+  ],
+  "input_sha256": {
+    "data/processed/hybrid/production_shadow/detector_v3/actionable.csv": "0a281ed7dd960e7d0e31ea8655f28f742bdb49e7b3718386804ac610ddb95a53",
+    "logs/data_quality_issues.csv": "d49129d97549145d69f9d1b00e85ae5b083020c387443f248a75efa05eba2fbd",
+    "data/processed/kpis/production/fact_kpi_daily.csv": "f9e8bb4f3685ad3125cb806b1e2f1f423bfb2670990dcc9812fe151a869962ee",
+    "data/processed/kpis/production/fact_kpi_comparisons.csv": "0d39a141d54ce3cf9780de008725bb3da015a1a3773b98fe3af6ba15da503ff8",
+    "data/processed/hybrid/production_shadow/detector_v3/candidates.csv": "5451ea69ab6ceb03f7f10d142208369a0321ad6c0edda81dcfad6416c703614d",
+    "data/processed/hybrid/production_shadow/detector_v3/availability.csv": "0452cc4b32ceac7be7cd58da97ebd242adabf2209b07d90445d2a1a911ca3545",
+    "data/processed/hybrid/production_shadow/detector_v3/signals.csv": "0421411e7f7a9487cc876f7ec6ee54432ca29d9aa0d672e4b4caa18222121668"
+  },
+  "reporting_period": {
+    "start": "2026-03-15",
+    "end": "2026-03-15"
+  }
+}

@@ -1,0 +1,5 @@
+# Reporting Workflow Architecture
+
+Python validates and stages native inputs through the historical cutoff, reruns the original quality engine, applies its gate, reruns canonical KPI calculations, runs frozen detector_v3, builds evidence and renders local reports. No future rows enter the staged engines. Only deterministic, scope-labeled output appears in the base report. Nod can interpret the bounded handoff interactively; Python validates the returned JSON and writes a new release beside the original. People own review and business decisions. The artificial analysis date and local execution timestamp are separate.
+
+The run key combines scenario, analysis date, reporting mode, time zone, source-set hash and code/configuration hash. Identical runs reuse the latest revision. Explicit `--reprocess` makes a separate revision. Execution timing and human decisions are not part of the content key. During a failure inspect the audit before starting a new revision. Diagnostic mode inspects a single persisted stage without rerunning the others; generic recomputation of arbitrary isolated stages is not exposed.

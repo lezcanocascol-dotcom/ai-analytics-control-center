@@ -1,0 +1,17 @@
+{
+  "project_name": "AI Data Analyst Agent",
+  "phase": "01",
+  "data_policy": "synthetic_only",
+  "external_uploads_enabled": false,
+  "automatic_publication_enabled": false,
+  "paid_services_enabled": false,
+  "phase_advance_requires_approval": true,
+  "paths": {
+    "raw": "data/raw",
+    "processed": "data/processed",
+    "reference": "data/reference",
+    "daily_reports": "reports/daily",
+    "weekly_reports": "reports/weekly",
+    "logs": "logs"
+  }
+}

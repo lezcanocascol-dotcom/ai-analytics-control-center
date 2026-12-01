@@ -1,0 +1,31 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "$.analysis_date: required",
+    "$.data_quality_warnings: required",
+    "$.executive_priorities: required",
+    "$.executive_summary: required",
+    "$.human_review_required: required",
+    "$.hypotheses: required",
+    "$.incident_investigations: required",
+    "$.limitations: required",
+    "$.mode: required",
+    "$.recommended_actions: required",
+    "$.referenced_evidence: required",
+    "$.run_id: required",
+    "$.scenario: required",
+    "$.unavailable_metrics: required",
+    "$.unresolved_questions: required",
+    "$.verified_findings: required",
+    "$.simulation: unexpected"
+  ],
+  "schema_compliant": false,
+  "numeric_claims": 0,
+  "numeric_errors": 0,
+  "valid_references": 0,
+  "invalid_references": 0,
+  "ordinal": 2,
+  "state": "RETRY_AVAILABLE",
+  "simulation_fixture": true,
+  "response_sha256": "da314fc1de0e8032c6d60d0cc6f9a20fdaa9346a32dded8001fe14601dd3f7e3"
+}

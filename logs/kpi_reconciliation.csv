@@ -1,0 +1,42 @@
+scenario,source,check,measure,before,after,passed
+production,crm_subscriptions,dimension join and daily flow aggregation,revenue,1838103.0000000000,1838103.0000000000,True
+production,crm_subscriptions,dimension join and daily flow aggregation,new_customers,54274.0000000000,54274.0000000000,True
+production,crm_subscriptions,dimension join and daily flow aggregation,new_subscriptions,54274.0000000000,54274.0000000000,True
+production,crm_subscriptions,dimension join and daily flow aggregation,renewals,43588.0000000000,43588.0000000000,True
+production,crm_subscriptions,dimension join and daily flow aggregation,cancellations,5284.0000000000,5284.0000000000,True
+production,crm_subscriptions,unique transaction positions,transactions,103146.0000000000,103146.0000000000,True
+production,meta_ads_daily,dimension join and daily grain,impressions,7553991.0000000000,7553991.0000000000,True
+production,meta_ads_daily,dimension join and daily grain,clicks,312518.0000000000,312518.0000000000,True
+production,meta_ads_daily,dimension join and daily grain,spend,300798.6800000000,300798.6800000000,True
+production,meta_ads_daily,dimension join and daily grain,conversions,37626.0000000000,37626.0000000000,True
+production,meta_ads_daily,dimension join and daily grain,conversion_value,903024.0000000000,903024.0000000000,True
+production,meta_ads_daily,paid join: spend and signup conservation,paid_spend,300798.6800000000,300798.6800000000,True
+production,meta_ads_daily,paid join: spend and signup conservation,paid_new_customers,7157.0000000000,7157.0000000000,True
+production,crm_subscriptions,segment stock and MRR reconciliation,active_subscribers,48990.0000000000,48990.0000000000,True
+production,crm_subscriptions,segment stock and MRR reconciliation,mrr,923445.0000000000,923445.0000000000,True
+baseline,crm_subscriptions,dimension join and daily flow aggregation,revenue,1843422.0000000000,1843422.0000000000,True
+baseline,crm_subscriptions,dimension join and daily flow aggregation,new_customers,54274.0000000000,54274.0000000000,True
+baseline,crm_subscriptions,dimension join and daily flow aggregation,new_subscriptions,54274.0000000000,54274.0000000000,True
+baseline,crm_subscriptions,dimension join and daily flow aggregation,renewals,43588.0000000000,43588.0000000000,True
+baseline,crm_subscriptions,dimension join and daily flow aggregation,cancellations,5284.0000000000,5284.0000000000,True
+baseline,crm_subscriptions,unique transaction positions,transactions,103146.0000000000,103146.0000000000,True
+baseline,ga4_daily,dimension join; users check is not a KPI,users,3396106.0000000000,3396106.0000000000,True
+baseline,ga4_daily,dimension join; users check is not a KPI,sessions,3773694.0000000000,3773694.0000000000,True
+baseline,ga4_daily,dimension join; users check is not a KPI,engaged_sessions,2302696.0000000000,2302696.0000000000,True
+baseline,ga4_daily,dimension join; users check is not a KPI,key_events,236735.0000000000,236735.0000000000,True
+baseline,google_ads_daily,dimension join and daily grain,impressions,7715596.0000000000,7715596.0000000000,True
+baseline,google_ads_daily,dimension join and daily grain,clicks,319621.0000000000,319621.0000000000,True
+baseline,google_ads_daily,dimension join and daily grain,spend,306535.4000000000,306535.4000000000,True
+baseline,google_ads_daily,dimension join and daily grain,conversions,39630.0000000000,39630.0000000000,True
+baseline,google_ads_daily,dimension join and daily grain,conversion_value,951120.0000000000,951120.0000000000,True
+baseline,meta_ads_daily,dimension join and daily grain,impressions,7553384.0000000000,7553384.0000000000,True
+baseline,meta_ads_daily,dimension join and daily grain,clicks,312555.0000000000,312555.0000000000,True
+baseline,meta_ads_daily,dimension join and daily grain,spend,300826.4900000000,300826.4900000000,True
+baseline,meta_ads_daily,dimension join and daily grain,conversions,37631.0000000000,37631.0000000000,True
+baseline,meta_ads_daily,dimension join and daily grain,conversion_value,903144.0000000000,903144.0000000000,True
+baseline,google_ads_daily,paid join: spend and signup conservation,paid_spend,306535.4000000000,306535.4000000000,True
+baseline,google_ads_daily,paid join: spend and signup conservation,paid_new_customers,14786.0000000000,14786.0000000000,True
+baseline,meta_ads_daily,paid join: spend and signup conservation,paid_spend,300826.4900000000,300826.4900000000,True
+baseline,meta_ads_daily,paid join: spend and signup conservation,paid_new_customers,7157.0000000000,7157.0000000000,True
+baseline,crm_subscriptions,segment stock and MRR reconciliation,active_subscribers,48990.0000000000,48990.0000000000,True
+baseline,crm_subscriptions,segment stock and MRR reconciliation,mrr,923445.0000000000,923445.0000000000,True

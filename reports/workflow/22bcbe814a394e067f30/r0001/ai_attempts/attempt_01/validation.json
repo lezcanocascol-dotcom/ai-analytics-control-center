@@ -1,0 +1,15 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "Expecting value: line 1 column 15 (char 14)"
+  ],
+  "schema_compliant": false,
+  "numeric_claims": 0,
+  "numeric_errors": 0,
+  "valid_references": 0,
+  "invalid_references": 0,
+  "ordinal": 1,
+  "state": "RETRY_AVAILABLE",
+  "simulation_fixture": true,
+  "response_sha256": "47d0d0186960a26c4100ea71a8e592a25f8dcf35b8216a6f6e41c5a6801b8e90"
+}

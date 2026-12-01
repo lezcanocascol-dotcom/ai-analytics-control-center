@@ -1,0 +1,3 @@
+# Automated Reporting
+
+Daily output contains a KPI and source scorecard, quality issues, overlapping detector episodes, investigations, evidence and run metadata. Weekly periods are Monday through Sunday. Weekly values come from the KPI engine; for example, CTR divides weekly clicks by weekly impressions. Missing denominator or unavailable sources remain blank with status. Weekly quality history is a dated issue-count history, not a reconstruction of past gate decisions. Reports are Markdown, standalone responsive HTML, Excel and structured JSON. The unsent email summary is a local file, not a mailbox draft. Data and interpretation states are independent. An accepted draft is not approval; a simulated fixture is never rendered as model interpretation.

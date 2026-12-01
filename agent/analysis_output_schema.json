@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "analysis_id",
+    "run_id",
+    "analysis_date",
+    "scenario",
+    "mode",
+    "executive_summary",
+    "verified_findings",
+    "referenced_evidence",
+    "hypotheses",
+    "recommended_actions",
+    "unavailable_metrics",
+    "data_quality_warnings",
+    "unresolved_questions",
+    "limitations",
+    "executive_priorities",
+    "incident_investigations",
+    "human_review_required"
+  ],
+  "properties": {
+    "analysis_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "analysis_date": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario": {
+      "enum": [
+        "production",
+        "baseline",
+        "incident"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "executive_summary",
+        "marketing_analysis",
+        "digital_analytics",
+        "business_performance"
+      ]
+    },
+    "executive_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "finding_id",
+          "statement",
+          "evidence_ids",
+          "numeric_claims"
+        ],
+        "properties": {
+          "finding_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "numeric_claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "evidence_id",
+                "field",
+                "value"
+              ],
+              "properties": {
+                "evidence_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "field": {
+                  "enum": [
+                    "current_value",
+                    "previous_value",
+                    "expected_value",
+                    "absolute_change",
+                    "percentage_change",
+                    "historical_sample_size",
+                    "business_impact",
+                    "incident_priority"
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                }
+              },
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "referenced_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "statement",
+          "evidence_ids",
+          "missing_information"
+        ],
+        "properties": {
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "missing_information": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "recommended_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action_id",
+          "action",
+          "finding_ids",
+          "limitation_ids",
+          "suggested_team"
+        ],
+        "properties": {
+          "action_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finding_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "limitation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "suggested_team": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "unavailable_metrics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "data_quality_warnings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "unresolved_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "executive_priorities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "incident_investigations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "finding_id",
+          "category",
+          "business_relevance",
+          "potential_hypotheses",
+          "missing_information",
+          "recommended_investigation",
+          "expected_next_action",
+          "suggested_team",
+          "human_review_required"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finding_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "Data Quality",
+              "Tracking",
+              "Paid Media",
+              "SEO",
+              "Conversion Funnel",
+              "Revenue",
+              "Subscription Performance",
+              "Attribution",
+              "Unknown"
+            ]
+          },
+          "business_relevance": {
+            "type": "string",
+            "minLength": 1
+          },
+          "potential_hypotheses": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "missing_information": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recommended_investigation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_next_action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suggested_team": {
+            "type": "string",
+            "minLength": 1
+          },
+          "human_review_required": {
+            "const": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "human_review_required": {
+      "const": true
+    }
+  },
+  "additionalProperties": false
+}

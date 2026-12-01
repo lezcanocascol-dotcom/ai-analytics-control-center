@@ -1,0 +1,45 @@
+source,dimension,opportunities,failed_opportunities,weight,score,applicable
+ga4_daily,Schema Validation,90722.0,0.0,1,100.0,True
+ga4_daily,Completeness,181442.0,0.0,1,100.0,True
+ga4_daily,Uniqueness,90721.0,2.0,1,99.9978,True
+ga4_daily,Validity,90721.0,0.0,1,100.0,True
+ga4_daily,Referential Integrity,90721.0,0.0,1,100.0,True
+ga4_daily,Standardization,90721.0,1.0,1,99.9989,True
+ga4_daily,Consistency,90721.0,0.0,1,100.0,True
+ga4_daily,Temporal Coverage,90.0,0.0,1,100.0,True
+ga4_daily,Freshness,1.0,0.0,1,100.0,True
+ga4_daily,Cross-source Reconciliation,0.0,0.0,1,,False
+ga4_daily,Overall,,,9,99.9996,True
+google_ads_daily,Schema Validation,8593.0,0.0,1,100.0,True
+google_ads_daily,Completeness,17233.0,49.0,1,99.7157,True
+google_ads_daily,Uniqueness,8592.0,0.0,1,100.0,True
+google_ads_daily,Validity,8592.0,0.0,1,100.0,True
+google_ads_daily,Referential Integrity,8592.0,0.0,1,100.0,True
+google_ads_daily,Standardization,8592.0,0.0,1,100.0,True
+google_ads_daily,Consistency,8592.0,0.0,1,100.0,True
+google_ads_daily,Temporal Coverage,90.0,0.0,1,100.0,True
+google_ads_daily,Freshness,1.0,0.0,1,100.0,True
+google_ads_daily,Cross-source Reconciliation,0.0,0.0,1,,False
+google_ads_daily,Overall,,,9,99.9684,True
+meta_ads_daily,Schema Validation,8640.0,0.0,1,100.0,True
+meta_ads_daily,Completeness,17280.0,1.0,1,99.9942,True
+meta_ads_daily,Uniqueness,8639.0,0.0,1,100.0,True
+meta_ads_daily,Validity,8639.0,0.0,1,100.0,True
+meta_ads_daily,Referential Integrity,8639.0,0.0,1,100.0,True
+meta_ads_daily,Standardization,8639.0,0.0,1,100.0,True
+meta_ads_daily,Consistency,8639.0,0.0,1,100.0,True
+meta_ads_daily,Temporal Coverage,90.0,0.0,1,100.0,True
+meta_ads_daily,Freshness,1.0,0.0,1,100.0,True
+meta_ads_daily,Cross-source Reconciliation,0.0,0.0,1,,False
+meta_ads_daily,Overall,,,9,99.9994,True
+crm_subscriptions,Schema Validation,103147.0,0.0,1,100.0,True
+crm_subscriptions,Completeness,103147.0,0.0,1,100.0,True
+crm_subscriptions,Uniqueness,103146.0,0.0,1,100.0,True
+crm_subscriptions,Validity,103146.0,0.0,1,100.0,True
+crm_subscriptions,Referential Integrity,103146.0,0.0,1,100.0,True
+crm_subscriptions,Standardization,103146.0,0.0,1,100.0,True
+crm_subscriptions,Consistency,103146.0,0.0,1,100.0,True
+crm_subscriptions,Temporal Coverage,90.0,0.0,1,100.0,True
+crm_subscriptions,Freshness,1.0,0.0,1,100.0,True
+crm_subscriptions,Cross-source Reconciliation,103146.0,0.0,1,100.0,True
+crm_subscriptions,Overall,,,10,100.0,True

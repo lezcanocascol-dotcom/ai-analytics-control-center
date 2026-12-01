@@ -1,0 +1,1 @@
+run_id,timestamp,issue_id,rule_id,source,affected_date,affected_record_key,affected_field,observed_value,expected_value,quality_dimension,severity,affected_rows,recommended_action,status,scope,input_row

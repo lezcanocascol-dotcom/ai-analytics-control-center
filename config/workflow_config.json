@@ -1,0 +1,1 @@
+{"version":1,"timezone":"Europe/Madrid","max_ai_retries":2,"output_root":"reports/workflow","default_reporting_mode":"daily","scenarios":["production","baseline","incident"]}

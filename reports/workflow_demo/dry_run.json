@@ -1,0 +1,23 @@
+{
+  "status": "DRY_RUN",
+  "run_key": "66762d5cfb80e038fe56",
+  "scenario": "production",
+  "analysis_date": "2026-03-31",
+  "mode": "daily",
+  "timezone": "Europe/Madrid",
+  "steps": [
+    "input_validation",
+    "data_quality",
+    "quality_gate",
+    "kpi_calculation",
+    "hybrid_detection",
+    "evidence_package",
+    "ai_interpretation",
+    "ai_output_validation",
+    "report_generation",
+    "audit_logging",
+    "human_review"
+  ],
+  "missing_sources": [],
+  "writes": false
+}

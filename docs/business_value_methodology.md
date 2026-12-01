@@ -1,0 +1,3 @@
+# Business Value Methodology
+
+Use matched reporting tasks, the same authorized sources, date, scope, deliverable and rubric, and alternate task order to mitigate learning effects. Compare a human-only method against the workflow with all active handling, reading, verification and correction time and any relevant wait separately logged. Use independent review to confirm equivalent quality. Record source review, data quality, KPI calculation, comparisons, initial anomaly investigation, briefing and final review. Calculate `(manual minutes - assisted minutes) / manual minutes * 100` only for valid matched pairs with positive manual time. The template is blank: actual savings are PENDING_MEASUREMENT. Runtime is not human time saved.

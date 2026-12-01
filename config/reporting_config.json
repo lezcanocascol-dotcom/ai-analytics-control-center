@@ -1,0 +1,1 @@
+{"primary":"#50FBB7","background":"#061719","secondary":"#10312C","text":"#FFFFFF","daily":{"cron":"0 8 * * *","timezone":"Europe/Madrid","active":false},"weekly":{"cron":"30 8 * * 1","timezone":"Europe/Madrid","active":false}}

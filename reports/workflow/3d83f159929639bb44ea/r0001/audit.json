@@ -1,0 +1,121 @@
+{
+  "run_id": "3d83f159929639bb44ea-r0001",
+  "scenario": "incident",
+  "analysis_date": "2027-12-14",
+  "execution_date": "2026-12-01",
+  "started_at": "2026-12-01T15:11:10.974061+01:00",
+  "completed_at": "2026-12-01T15:11:18.876185+01:00",
+  "reporting_mode": "daily",
+  "timezone": "Europe/Madrid",
+  "execution_status": "SUCCESS",
+  "release_status": "HUMAN_REVIEW_REQUIRED",
+  "input_data_hash": "16eb7eb2158aaf0f00a2e449c8689fd1265467e5c90b1ec8fedeff54664132cc",
+  "configuration_hash": "09a051ce37d5320948e7e2ba89c8221bcf973455bcefe07480790aa92e20751c",
+  "input_file_hashes": {
+    "data/processed/hybrid/holdout/inputs/clean/ga4_daily.csv": "552f7d5c1e8f2467f43fc66c4eafa19036e9f5100a498ccd65d8ac746176edc1",
+    "data/processed/hybrid/holdout/inputs/clean/google_ads_daily.csv": "739eb4bc053500f63afd8333f8e933c31282ae545ece89258df1b76651cdf021",
+    "data/processed/hybrid/holdout/inputs/clean/meta_ads_daily.csv": "0f2b1bb1094ec9befb64e5a9a008b886c8a93f643fa173c2d880789967734a61",
+    "data/processed/hybrid/holdout/inputs/clean/crm_subscriptions.csv": "b175596dbc0f1a787c210baa0aed39b1db8264f7cb0a2331b2f8178e209349de",
+    "data/processed/hybrid/holdout/inputs/reference/dim_campaign.csv": "d5a754e08e3ff15a953963de7fd7a3872395bb5a6f006142454f12ef6ccad2ae",
+    "data/processed/hybrid/holdout/inputs/reference/dim_date.csv": "2b5110a919f0cd4b77a8f10afbe1b691343e1be2e8f20ecddb45e92f67df65d9",
+    "data/processed/hybrid/holdout/inputs/reference/channel_mapping.csv": "ae115621473cf329bd223c4ddd9623147570b5fec7215608a128a14bafbfbdd9",
+    "data/processed/hybrid/holdout/inputs/reference/data_dictionary.csv": "382d14fc40fb268d4c15897888ca1e05ec0341a1785b4241eb5c62a75bbe1dd7",
+    "data/processed/hybrid/holdout/inputs/data_generation_config.json": "ed1d208c7595cb12df97bfddecda508183cdba90ad11d06d56dcef73e11bbdf3"
+  },
+  "executed_steps": [
+    {
+      "step": "input_validation",
+      "status": "SUCCESS",
+      "seconds": 0.509126
+    },
+    {
+      "step": "data_quality",
+      "status": "SUCCESS",
+      "seconds": 0.85735
+    },
+    {
+      "step": "quality_gate",
+      "status": "SUCCESS",
+      "seconds": 1.1e-05
+    },
+    {
+      "step": "kpi_calculation",
+      "status": "SUCCESS",
+      "seconds": 3.183123
+    },
+    {
+      "step": "hybrid_detection",
+      "status": "SUCCESS",
+      "seconds": 2.965343
+    },
+    {
+      "step": "evidence_package",
+      "status": "SUCCESS",
+      "seconds": 0.28021
+    },
+    {
+      "step": "report_generation",
+      "status": "SUCCESS",
+      "seconds": 0.075581
+    },
+    {
+      "step": "audit_logging",
+      "status": "SUCCESS",
+      "seconds": 0.022549
+    }
+  ],
+  "skipped_steps": [
+    {
+      "step": "ai_interpretation",
+      "reason": "Optional separate Nod handoff; report does not wait"
+    },
+    {
+      "step": "ai_output_validation",
+      "reason": "No response submitted"
+    },
+    {
+      "step": "human_review",
+      "reason": "Independent reviewer pending"
+    }
+  ],
+  "source_availability": {
+    "ga4_daily": "PASSED",
+    "google_ads_daily": "PASSED",
+    "meta_ads_daily": "PASSED",
+    "crm_subscriptions": "PASSED"
+  },
+  "input_records": {
+    "ga4_daily": 16632,
+    "google_ads_daily": 1584,
+    "meta_ads_daily": 1584,
+    "crm_subscriptions": 14660
+  },
+  "processed_records": {
+    "ga4_daily": 16632,
+    "google_ads_daily": 1584,
+    "meta_ads_daily": 1584,
+    "crm_subscriptions": 14660
+  },
+  "detected_incidents": 1092,
+  "ai_attempts": [],
+  "ai_validation_status": "NOT_REQUESTED",
+  "generated_files": [
+    "deliverables/email_summary_unsent.md",
+    "deliverables/report.html",
+    "deliverables/report.json",
+    "deliverables/report.md",
+    "deliverables/report.xlsx"
+  ],
+  "execution_time": 7.9661,
+  "errors": [],
+  "warnings": [],
+  "human_review_required": true,
+  "max_ai_retries": 2,
+  "detector_critical_incidents": 116,
+  "reporting_period": {
+    "start": "2027-12-14",
+    "end": "2027-12-14"
+  },
+  "phase04_run_id": "95d670034882b3143388",
+  "quality_run_id": "6913ea51226c093876d1"
+}

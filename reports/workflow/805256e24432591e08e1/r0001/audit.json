@@ -1,0 +1,121 @@
+{
+  "run_id": "805256e24432591e08e1-r0001",
+  "scenario": "baseline",
+  "analysis_date": "2026-03-29",
+  "execution_date": "2026-12-01",
+  "started_at": "2026-12-01T15:11:32.936867+01:00",
+  "completed_at": "2026-12-01T15:12:03.875963+01:00",
+  "reporting_mode": "weekly",
+  "timezone": "Europe/Madrid",
+  "execution_status": "SUCCESS",
+  "release_status": "HUMAN_REVIEW_REQUIRED",
+  "input_data_hash": "0961a2df74602ca41573df7361ab0d48114b455976e4ce7280762820ffdb3cca",
+  "configuration_hash": "09a051ce37d5320948e7e2ba89c8221bcf973455bcefe07480790aa92e20751c",
+  "input_file_hashes": {
+    "data/clean/ga4_daily.csv": "b0786728757fa9f32e4c92ba9857f045a1a2ce495a67607922336350a6c4f34b",
+    "data/clean/google_ads_daily.csv": "ab0200cde07e790caa4be3cee1bd9882a0b176d1d8c102f00a67b0ad81a03285",
+    "data/clean/meta_ads_daily.csv": "6af878b5a0d8a2d31b5dd854e9bd707fe054caafeb3cadb010c0df95bea21fbc",
+    "data/clean/crm_subscriptions.csv": "b7a5f7a431959d26d470bf5c6402e609fd9a6dfb2508d02729a53609f116877b",
+    "data/reference/dim_campaign.csv": "b3e305d210fac3fc57e6aa9c75acc222ee70b8cd2bbaf06ff199f00fbfb55492",
+    "data/reference/dim_date.csv": "b0e79c2476652061d375ceed45a168e0776d4cc0929196a2f4dfe4230b4de9de",
+    "data/reference/channel_mapping.csv": "ae115621473cf329bd223c4ddd9623147570b5fec7215608a128a14bafbfbdd9",
+    "data/reference/data_dictionary.csv": "382d14fc40fb268d4c15897888ca1e05ec0341a1785b4241eb5c62a75bbe1dd7",
+    "config/data_generation_config.json": "f38259110a72649c33e5fe7cedb305024c1f0f2133ea563a041e3a0fb5014dea"
+  },
+  "executed_steps": [
+    {
+      "step": "input_validation",
+      "status": "SUCCESS",
+      "seconds": 1.172386
+    },
+    {
+      "step": "data_quality",
+      "status": "SUCCESS",
+      "seconds": 4.093661
+    },
+    {
+      "step": "quality_gate",
+      "status": "SUCCESS",
+      "seconds": 1.2e-05
+    },
+    {
+      "step": "kpi_calculation",
+      "status": "SUCCESS",
+      "seconds": 10.014565
+    },
+    {
+      "step": "hybrid_detection",
+      "status": "SUCCESS",
+      "seconds": 14.968062
+    },
+    {
+      "step": "evidence_package",
+      "status": "SUCCESS",
+      "seconds": 0.272628
+    },
+    {
+      "step": "report_generation",
+      "status": "SUCCESS",
+      "seconds": 0.258274
+    },
+    {
+      "step": "audit_logging",
+      "status": "SUCCESS",
+      "seconds": 0.144741
+    }
+  ],
+  "skipped_steps": [
+    {
+      "step": "ai_interpretation",
+      "reason": "Optional separate Nod handoff; report does not wait"
+    },
+    {
+      "step": "ai_output_validation",
+      "reason": "No response submitted"
+    },
+    {
+      "step": "human_review",
+      "reason": "Independent reviewer pending"
+    }
+  ],
+  "source_availability": {
+    "ga4_daily": "PASSED",
+    "google_ads_daily": "PASSED",
+    "meta_ads_daily": "PASSED",
+    "crm_subscriptions": "PASSED"
+  },
+  "input_records": {
+    "ga4_daily": 88704,
+    "google_ads_daily": 8448,
+    "meta_ads_daily": 8448,
+    "crm_subscriptions": 99608
+  },
+  "processed_records": {
+    "ga4_daily": 88704,
+    "google_ads_daily": 8448,
+    "meta_ads_daily": 8448,
+    "crm_subscriptions": 99608
+  },
+  "detected_incidents": 6962,
+  "ai_attempts": [],
+  "ai_validation_status": "NOT_REQUESTED",
+  "generated_files": [
+    "deliverables/email_summary_unsent.md",
+    "deliverables/report.html",
+    "deliverables/report.json",
+    "deliverables/report.md",
+    "deliverables/report.xlsx"
+  ],
+  "execution_time": 30.972,
+  "errors": [],
+  "warnings": [],
+  "human_review_required": true,
+  "max_ai_retries": 2,
+  "detector_critical_incidents": 801,
+  "reporting_period": {
+    "start": "2026-03-23",
+    "end": "2026-03-29"
+  },
+  "phase04_run_id": "fdd3767ae133347ee85a",
+  "quality_run_id": "8cd299e688d2df12a46a"
+}

@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+data/raw/**
+data/processed/**
+data/reference/**
+logs/*.json
+reports/daily/**
+reports/weekly/**
+
+# Local tools and temporary files
+.mypy_cache/
+.ruff_cache/
+.environment-check-*/
+*.tmp
+*.swp
+logs/*.txt
+
+# Generated synthetic exports
+data/clean/**
+reports/figures/**

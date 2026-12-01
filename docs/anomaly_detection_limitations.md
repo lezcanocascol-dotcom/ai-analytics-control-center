@@ -1,0 +1,7 @@
+# Anomaly Detection Limitations
+
+The frozen detector is an experimental monitoring implementation, not a production-ready alert policy. The clean synthetic run produced 7,800 alerts, concentrated in spend (3,082), platform ROAS (2,477), and CPA (1,028). Campaign/device granularity, many parallel tests, noisy ratios, seasonality and business maturity shifts can raise nominal alert counts. Those drivers are plausible explanations, not proven causes of individual alerts. The strict evaluation precision proxy is correspondingly low. A reviewer should prioritize alert calibration before deployment.
+
+Missing data, missing historical support, unavailable ratios and gate blocks remain explicit states. Only profiles selected in the config can become monitored KPIs. Phase 04 blocks GA4 and Google Ads in production, and Meta's incomplete date cannot feed a decision. Two labeled fixtures are not evaluable under minimum volume policy; the recall on the other five cases does not establish full coverage. Small-sample cases, sustained drifts that enter rolling references, changes with multiple offsets, and unusual activity outside monitored grains may be missed. Unmatched alerts can include natural variation or useful signals and should not be treated as adjudicated false positives.
+
+Future revisions should use separate calibration data, workload budgets, versioned volume floors and a new holdout. Do not tune against the final seven cases. No AI, causal explanation, paid integration, or external publishing is used.

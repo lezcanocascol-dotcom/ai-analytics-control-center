@@ -1,0 +1,15 @@
+{
+ "splits":{"development":{"seed":1129,"start_date":"2027-01-01"},"calibration":{"seed":1523,"start_date":"2027-06-01"},"holdout":{"seed":1907,"start_date":"2027-11-01"}},
+ "days":120,"first_event_offset":31,"last_event_offset":83,"event_spacing":2,
+ "countries":["ES","DE","FR"],"devices":{"mobile":1.3,"desktop":1.0},"campaigns_per_channel":3,
+ "kpis":["spend","conversions","cpa","cpc","platform_roas","ctr","revenue"],
+ "intensities":{"LOW":0.28,"MEDIUM":0.52,"HIGH":0.75},"maximum_delay_days":2,
+ "additional_events":[
+  {"offset":86,"duration":4,"kpi":"revenue","level":"global","factor":0.48},
+  {"offset":92,"duration":3,"kpi":"conversions","level":"campaign","factor":0.47},
+  {"offset":97,"duration":2,"kpi":"sessions","level":"segment","factor":1.75},
+  {"offset":101,"duration":3,"kpi":"ga4_events_per_signup","level":"aligned","factor":2.8},
+  {"offset":106,"duration":4,"kpi":"ctr","level":"channel","factor":1.5},
+  {"offset":112,"duration":5,"kpi":"revenue","level":"segment","factor":0.77}
+ ]
+}

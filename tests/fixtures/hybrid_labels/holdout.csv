@@ -1,0 +1,28 @@
+event_id,date,end_date,source,kpi_id,segment,direction,intensity,scheduled_magnitude,observed_effect,original_value,modified_value,level
+holdout-01,2027-12-02,2027-12-03,google_ads_daily,cpc,"{""campaign"": ""C0101"", ""country"": ""DE"", ""device"": ""desktop""}",up,HIGH,0.75,True,0.6497272727272727,1.6243636363636365,segment
+holdout-02,2027-12-04,2027-12-05,meta_ads_daily,platform_roas,"{""campaign"": ""C0202"", ""country"": ""DE"", ""device"": ""mobile""}",down,HIGH,0.75,True,3.3409760890926954,0.8352440222731738,segment
+holdout-03,2027-12-06,2027-12-06,google_ads_daily,spend,"{""campaign"": ""C0600"", ""country"": ""ES"", ""device"": ""desktop""}",up,LOW,0.28,True,33.2,51.79,segment
+holdout-04,2027-12-10,2027-12-11,crm_subscriptions,revenue,"{""country"": ""ES""}",down,HIGH,0.75,True,6831.0,1707.75,segment
+holdout-05,2027-12-12,2027-12-12,google_ads_daily,cpc,"{""campaign"": ""C0601"", ""country"": ""ES"", ""device"": ""desktop""}",up,MEDIUM,0.52,True,1.1704166666666667,2.3874999999999997,segment
+holdout-06,2027-12-14,2027-12-14,crm_subscriptions,revenue,"{""country"": ""ES""}",down,MEDIUM,0.52,True,3564.0,1710.72,segment
+holdout-07,2027-12-22,2027-12-22,meta_ads_daily,conversions,"{""campaign"": ""C0201"", ""country"": ""FR"", ""device"": ""mobile""}",down,MEDIUM,0.52,True,20.0,10.0,segment
+holdout-08,2027-12-24,2027-12-24,google_ads_daily,spend,"{""campaign"": ""C0600"", ""country"": ""FR"", ""device"": ""desktop""}",up,MEDIUM,0.52,True,39.75,81.09,segment
+holdout-09,2027-12-26,2027-12-26,meta_ads_daily,cpa,"{""campaign"": ""C0200"", ""country"": ""DE"", ""device"": ""mobile""}",up,MEDIUM,0.52,True,13.432500000000001,81.67,segment
+holdout-10,2027-12-30,2027-12-31,google_ads_daily,conversions,"{""campaign"": ""C0602"", ""country"": ""ES"", ""device"": ""desktop""}",down,HIGH,0.75,True,16.0,4.0,segment
+holdout-11,2028-01-01,2028-01-01,meta_ads_daily,ctr,"{""campaign"": ""C0200"", ""country"": ""DE"", ""device"": ""mobile""}",down,LOW,0.28,True,0.032806092560046865,0.02361872627583298,segment
+holdout-12,2028-01-03,2028-01-03,crm_subscriptions,revenue,"{""country"": ""ES""}",down,LOW,0.28,True,4761.0,3427.92,segment
+holdout-13,2028-01-05,2028-01-05,google_ads_daily,platform_roas,"{""campaign"": ""C0602"", ""country"": ""ES"", ""device"": ""desktop""}",down,LOW,0.28,True,2.8353898661065893,2.0414807035967444,segment
+holdout-14,2028-01-07,2028-01-07,google_ads_daily,cpc,"{""campaign"": ""C0601"", ""country"": ""DE"", ""device"": ""mobile""}",up,LOW,0.28,True,1.1262962962962964,1.757037037037037,segment
+holdout-15,2028-01-09,2028-01-09,meta_ads_daily,cpa,"{""campaign"": ""C0201"", ""country"": ""FR"", ""device"": ""mobile""}",up,LOW,0.28,True,8.088571428571429,14.495999999999999,segment
+holdout-16,2028-01-11,2028-01-11,google_ads_daily,ctr,"{""campaign"": ""C0102"", ""country"": ""DE"", ""device"": ""desktop""}",down,MEDIUM,0.52,True,0.050576752440106475,0.024275979557069848,segment
+holdout-17,2028-01-15,2028-01-16,meta_ads_daily,cpa,"{""campaign"": ""C0201"", ""country"": ""DE"", ""device"": ""desktop""}",up,HIGH,0.75,True,6.963157894736843,46.306,segment
+holdout-18,2028-01-17,2028-01-18,meta_ads_daily,ctr,"{""campaign"": ""C0202"", ""country"": ""FR"", ""device"": ""desktop""}",down,HIGH,0.75,True,0.054331497245868804,0.013582874311467201,segment
+holdout-19,2028-01-19,2028-01-20,google_ads_daily,spend,"{""campaign"": ""C0601"", ""country"": ""ES"", ""device"": ""mobile""}",up,HIGH,0.75,True,114.32,285.8,segment
+holdout-20,2028-01-21,2028-01-21,google_ads_daily,conversions,"{""campaign"": ""C0601"", ""country"": ""ES"", ""device"": ""desktop""}",down,LOW,0.28,True,10.0,7.0,segment
+holdout-21,2028-01-23,2028-01-23,google_ads_daily,platform_roas,"{""campaign"": ""C0600"", ""country"": ""ES"", ""device"": ""desktop""}",down,MEDIUM,0.52,True,3.695150115473441,1.7736720554272516,segment
+holdout-H01,2028-01-26,2028-01-29,crm_subscriptions,revenue,{},down,CRITICAL,0.52,True,60798.0,29183.04,global
+holdout-H02,2028-02-01,2028-02-03,meta_ads_daily,conversions,"{""campaign"": ""C0201""}",down,HIGH,0.53,True,356.0,168.0,campaign
+holdout-H03,2028-02-06,2028-02-07,ga4_daily,sessions,"{""campaign"": ""C0000"", ""country"": ""FR"", ""device"": ""desktop""}",up,HIGH,0.75,True,280.0,489.0,segment
+holdout-H04,2028-02-10,2028-02-12,ga4_daily+crm_subscriptions,ga4_events_per_signup,"{""campaign"": ""C0000"", ""country"": ""ES""}",up,HIGH,1.7999999999999998,True,96.0,269.0,aligned
+holdout-H05,2028-02-15,2028-02-18,meta_ads_daily,ctr,"{""channel"": ""Paid Social""}",down,HIGH,0.5,True,220334.0,330491.0,channel
+holdout-H06,2028-02-21,2028-02-25,crm_subscriptions,revenue,"{""country"": ""ES""}",down,LOW,0.22999999999999998,True,39375.0,30318.75,segment

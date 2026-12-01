@@ -1,0 +1,147 @@
+{
+  "run_id": "bb23c87235066ab5bf43-r0001",
+  "scenario": "baseline",
+  "analysis_date": "2026-03-31",
+  "execution_date": "2026-12-01",
+  "started_at": "2026-12-01T15:10:38.884500+01:00",
+  "completed_at": "2026-12-01T15:12:44.904121+01:00",
+  "reporting_mode": "daily",
+  "timezone": "Europe/Madrid",
+  "execution_status": "SUCCESS",
+  "release_status": "HUMAN_REVIEW_REQUIRED",
+  "input_data_hash": "0961a2df74602ca41573df7361ab0d48114b455976e4ce7280762820ffdb3cca",
+  "configuration_hash": "09a051ce37d5320948e7e2ba89c8221bcf973455bcefe07480790aa92e20751c",
+  "input_file_hashes": {
+    "data/clean/ga4_daily.csv": "b0786728757fa9f32e4c92ba9857f045a1a2ce495a67607922336350a6c4f34b",
+    "data/clean/google_ads_daily.csv": "ab0200cde07e790caa4be3cee1bd9882a0b176d1d8c102f00a67b0ad81a03285",
+    "data/clean/meta_ads_daily.csv": "6af878b5a0d8a2d31b5dd854e9bd707fe054caafeb3cadb010c0df95bea21fbc",
+    "data/clean/crm_subscriptions.csv": "b7a5f7a431959d26d470bf5c6402e609fd9a6dfb2508d02729a53609f116877b",
+    "data/reference/dim_campaign.csv": "b3e305d210fac3fc57e6aa9c75acc222ee70b8cd2bbaf06ff199f00fbfb55492",
+    "data/reference/dim_date.csv": "b0e79c2476652061d375ceed45a168e0776d4cc0929196a2f4dfe4230b4de9de",
+    "data/reference/channel_mapping.csv": "ae115621473cf329bd223c4ddd9623147570b5fec7215608a128a14bafbfbdd9",
+    "data/reference/data_dictionary.csv": "382d14fc40fb268d4c15897888ca1e05ec0341a1785b4241eb5c62a75bbe1dd7",
+    "config/data_generation_config.json": "f38259110a72649c33e5fe7cedb305024c1f0f2133ea563a041e3a0fb5014dea"
+  },
+  "executed_steps": [
+    {
+      "step": "input_validation",
+      "status": "SUCCESS",
+      "seconds": 1.102292
+    },
+    {
+      "step": "data_quality",
+      "status": "SUCCESS",
+      "seconds": 4.091701
+    },
+    {
+      "step": "quality_gate",
+      "status": "SUCCESS",
+      "seconds": 1.6e-05
+    },
+    {
+      "step": "kpi_calculation",
+      "status": "SUCCESS",
+      "seconds": 10.056874
+    },
+    {
+      "step": "hybrid_detection",
+      "status": "SUCCESS",
+      "seconds": 15.565209
+    },
+    {
+      "step": "evidence_package",
+      "status": "SUCCESS",
+      "seconds": 0.299703
+    },
+    {
+      "step": "report_generation",
+      "status": "SUCCESS",
+      "seconds": 0.095212
+    },
+    {
+      "step": "audit_logging",
+      "status": "SUCCESS",
+      "seconds": 0.15117
+    },
+    {
+      "step": "ai_output_validation",
+      "status": "SUCCESS",
+      "seconds": 0.001519
+    },
+    {
+      "step": "ai_interpretation",
+      "status": "EXTERNAL_NOD_RESPONSE_RECEIVED",
+      "seconds": null
+    },
+    {
+      "step": "report_generation_after_ai",
+      "status": "SUCCESS",
+      "seconds": 0.090494
+    }
+  ],
+  "skipped_steps": [
+    {
+      "step": "human_review",
+      "reason": "Independent reviewer pending"
+    }
+  ],
+  "source_availability": {
+    "ga4_daily": "PASSED",
+    "google_ads_daily": "PASSED",
+    "meta_ads_daily": "PASSED",
+    "crm_subscriptions": "PASSED"
+  },
+  "input_records": {
+    "ga4_daily": 90720,
+    "google_ads_daily": 8640,
+    "meta_ads_daily": 8640,
+    "crm_subscriptions": 103146
+  },
+  "processed_records": {
+    "ga4_daily": 90720,
+    "google_ads_daily": 8640,
+    "meta_ads_daily": 8640,
+    "crm_subscriptions": 103146
+  },
+  "detected_incidents": 7178,
+  "ai_attempts": [
+    {
+      "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+      "errors": [],
+      "schema_compliant": true,
+      "numeric_claims": 8,
+      "numeric_errors": 0,
+      "valid_references": 32,
+      "invalid_references": 0,
+      "ordinal": 1,
+      "state": "ACCEPTED_DRAFT",
+      "simulation_fixture": false,
+      "response_sha256": "457dfc16069089ad94abb8c4e87fdf5efe748128668dc725b7289544d4a2fcfb"
+    }
+  ],
+  "ai_validation_status": "ACCEPTED_DRAFT",
+  "generated_files": [
+    "deliverables/email_summary_unsent.md",
+    "deliverables/report.html",
+    "deliverables/report.json",
+    "deliverables/report.md",
+    "deliverables/report.xlsx",
+    "ai_attempts/attempt_01/release/deliverables/email_summary_unsent.md",
+    "ai_attempts/attempt_01/release/deliverables/report.html",
+    "ai_attempts/attempt_01/release/deliverables/report.json",
+    "ai_attempts/attempt_01/release/deliverables/report.md",
+    "ai_attempts/attempt_01/release/deliverables/report.xlsx"
+  ],
+  "execution_time": 31.4542,
+  "errors": [],
+  "warnings": [],
+  "human_review_required": true,
+  "max_ai_retries": 2,
+  "detector_critical_incidents": 852,
+  "reporting_period": {
+    "start": "2026-03-31",
+    "end": "2026-03-31"
+  },
+  "phase04_run_id": "a5161b7af00709bb3b9e",
+  "quality_run_id": "08d185a49cf78bfd5d6b"
+}

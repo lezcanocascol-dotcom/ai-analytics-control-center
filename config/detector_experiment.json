@@ -1,0 +1,14 @@
+{
+  "splits": {"development": {"seed": 173, "start_date": "2026-04-01"}, "calibration": {"seed": 317, "start_date": "2026-07-01"}, "holdout": {"seed": 829, "start_date": "2026-10-01"}},
+  "days": 90,
+  "first_event_offset": 31,
+  "last_event_offset": 83,
+  "event_spacing": 2,
+  "countries": ["ES", "DE", "FR"],
+  "devices": {"mobile": 1.3, "desktop": 1.0},
+  "campaigns_per_channel": 3,
+  "kpis": ["spend", "conversions", "cpa", "cpc", "platform_roas", "ctr", "revenue"],
+  "intensities": {"LOW": 0.30, "MEDIUM": 0.55, "HIGH": 0.78},
+  "maximum_delay_days": 1,
+  "selection": {"minimum_coverage": 0.90, "maximum_actionable_daily_mean": 10}
+}

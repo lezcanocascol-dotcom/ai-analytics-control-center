@@ -1,0 +1,763 @@
+{
+  "currency": "EUR",
+  "comparisons": {
+    "point_lags": {
+      "DOD": 1,
+      "WOW": 7
+    },
+    "calendar_month_over_month": true,
+    "previous_windows": [
+      7,
+      28
+    ],
+    "rolling_windows": [
+      7,
+      14,
+      28
+    ]
+  },
+  "kpis": [
+    {
+      "kpi_id": "impressions",
+      "kpi_name": "Impressions",
+      "domain": "marketing",
+      "business_definition": "Impressions at the stated scope. Platform-attributed; conversion value is not CRM revenue.",
+      "formula": "impressions",
+      "numerator": "impressions",
+      "denominator": null,
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Platform-attributed; conversion value is not CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "clicks",
+      "kpi_name": "Clicks",
+      "domain": "marketing",
+      "business_definition": "Clicks at the stated scope. Platform-attributed; conversion value is not CRM revenue.",
+      "formula": "clicks",
+      "numerator": "clicks",
+      "denominator": null,
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Platform-attributed; conversion value is not CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "spend",
+      "kpi_name": "Advertising Spend",
+      "domain": "marketing",
+      "business_definition": "Advertising Spend at the stated scope. Platform-attributed; conversion value is not CRM revenue.",
+      "formula": "spend",
+      "numerator": "spend",
+      "denominator": null,
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Platform-attributed; conversion value is not CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "conversions",
+      "kpi_name": "Platform Conversions",
+      "domain": "marketing",
+      "business_definition": "Platform Conversions at the stated scope. Platform-attributed; conversion value is not CRM revenue.",
+      "formula": "conversions",
+      "numerator": "conversions",
+      "denominator": null,
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Platform-attributed; conversion value is not CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "conversion_value",
+      "kpi_name": "Platform Conversion Value",
+      "domain": "marketing",
+      "business_definition": "Platform Conversion Value at the stated scope. Platform-attributed; conversion value is not CRM revenue.",
+      "formula": "conversion_value",
+      "numerator": "conversion_value",
+      "denominator": null,
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Platform-attributed; conversion value is not CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "ctr",
+      "kpi_name": "CTR",
+      "domain": "marketing",
+      "business_definition": "CTR at the stated scope. Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "formula": "clicks / impressions",
+      "numerator": "clicks",
+      "denominator": "impressions",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "cpc",
+      "kpi_name": "CPC",
+      "domain": "marketing",
+      "business_definition": "CPC at the stated scope. Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "formula": "spend / clicks",
+      "numerator": "spend",
+      "denominator": "clicks",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "cpm",
+      "kpi_name": "CPM",
+      "domain": "marketing",
+      "business_definition": "CPM at the stated scope. Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "formula": "spend / impressions * 1000",
+      "numerator": "spend",
+      "denominator": "impressions",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "EUR per 1000",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "scale": 1000
+    },
+    {
+      "kpi_id": "cpa",
+      "kpi_name": "CPA",
+      "domain": "marketing",
+      "business_definition": "CPA at the stated scope. Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "formula": "spend / conversions",
+      "numerator": "spend",
+      "denominator": "conversions",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "ad_conversion_rate",
+      "kpi_name": "Advertising Conversion Rate",
+      "domain": "marketing",
+      "business_definition": "Advertising Conversion Rate at the stated scope. Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "formula": "conversions / clicks",
+      "numerator": "conversions",
+      "denominator": "clicks",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "platform_roas",
+      "kpi_name": "Platform ROAS",
+      "domain": "marketing",
+      "business_definition": "Platform ROAS at the stated scope. Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "formula": "conversion_value / spend",
+      "numerator": "conversion_value",
+      "denominator": "spend",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Recomputed from platform operands; attributed value does not equal CRM revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "users",
+      "kpi_name": "Users",
+      "domain": "digital",
+      "business_definition": "Users at the stated scope. Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated.",
+      "formula": "users",
+      "numerator": "users",
+      "denominator": null,
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device",
+        "landing_page",
+        "utm_source",
+        "medium"
+      ],
+      "unit": "count",
+      "aggregation_method": "exact_slice_only",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "sessions",
+      "kpi_name": "Sessions",
+      "domain": "digital",
+      "business_definition": "Sessions at the stated scope. ",
+      "formula": "sessions",
+      "numerator": "sessions",
+      "denominator": null,
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "",
+      "scale": 1
+    },
+    {
+      "kpi_id": "engaged_sessions",
+      "kpi_name": "Engaged Sessions",
+      "domain": "digital",
+      "business_definition": "Engaged Sessions at the stated scope. ",
+      "formula": "engaged_sessions",
+      "numerator": "engaged_sessions",
+      "denominator": null,
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "",
+      "scale": 1
+    },
+    {
+      "kpi_id": "key_events",
+      "kpi_name": "Key Events",
+      "domain": "digital",
+      "business_definition": "Key Events at the stated scope. ",
+      "formula": "key_events",
+      "numerator": "key_events",
+      "denominator": null,
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "",
+      "scale": 1
+    },
+    {
+      "kpi_id": "engagement_rate",
+      "kpi_name": "Engagement Rate",
+      "domain": "digital",
+      "business_definition": "Engagement Rate at the stated scope. ",
+      "formula": "engaged_sessions / sessions",
+      "numerator": "engaged_sessions",
+      "denominator": "sessions",
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "",
+      "scale": 1
+    },
+    {
+      "kpi_id": "events_per_session",
+      "kpi_name": "Key Events per Session",
+      "domain": "digital",
+      "business_definition": "Key Events per Session at the stated scope. Events per session is not the fraction of sessions with conversion.",
+      "formula": "key_events / sessions",
+      "numerator": "key_events",
+      "denominator": "sessions",
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Events per session is not the fraction of sessions with conversion.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "session_conversion_rate",
+      "kpi_name": "Session Conversion Rate",
+      "domain": "digital",
+      "business_definition": "Session Conversion Rate at the stated scope. No session-level conversion flag or independently identified converted sessions in the export.",
+      "formula": "sessions_with_conversion / sessions",
+      "numerator": "sessions_with_conversion",
+      "denominator": "sessions",
+      "required_sources": [
+        "ga4_daily"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "device"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "ratio_of_sums",
+      "availability_status": "UNAVAILABLE",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "No session-level conversion flag or independently identified converted sessions in the export.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "revenue",
+      "kpi_name": "Total Revenue",
+      "domain": "business",
+      "business_definition": "Total Revenue at the stated scope. One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "formula": "revenue",
+      "numerator": "revenue",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "new_customers",
+      "kpi_name": "New Customers",
+      "domain": "business",
+      "business_definition": "New Customers at the stated scope. One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "formula": "new_customers",
+      "numerator": "new_customers",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "new_subscriptions",
+      "kpi_name": "New Subscriptions",
+      "domain": "business",
+      "business_definition": "New Subscriptions at the stated scope. One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "formula": "new_subscriptions",
+      "numerator": "new_subscriptions",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "renewals",
+      "kpi_name": "Renewals",
+      "domain": "business",
+      "business_definition": "Renewals at the stated scope. One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "formula": "renewals",
+      "numerator": "renewals",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "cancellations",
+      "kpi_name": "Cancellations",
+      "domain": "business",
+      "business_definition": "Cancellations at the stated scope. One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "formula": "cancellations",
+      "numerator": "cancellations",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "count",
+      "aggregation_method": "sum",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "One synthetic subscription per signup; attributed to acquisition campaign, not device.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "active_subscribers",
+      "kpi_name": "Active Subscribers",
+      "domain": "business",
+      "business_definition": "Active Subscribers at the stated scope. End-of-period stock from the zero-opening synthetic lifecycle.",
+      "formula": "closing_active",
+      "numerator": "closing_active",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "count",
+      "aggregation_method": "end_of_period",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "End-of-period stock from the zero-opening synthetic lifecycle.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "mrr",
+      "kpi_name": "Monthly Recurring Revenue",
+      "domain": "business",
+      "business_definition": "Monthly Recurring Revenue at the stated scope. Modeled run rate: sum of contracted monthly plan prices of closing active subscribers; not cash revenue.",
+      "formula": "closing_mrr",
+      "numerator": "closing_mrr",
+      "denominator": null,
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "end_of_period",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Modeled run rate: sum of contracted monthly plan prices of closing active subscribers; not cash revenue.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "arpu",
+      "kpi_name": "Average Revenue per User",
+      "domain": "business",
+      "business_definition": "Average Revenue per User at the stated scope. CRM revenue divided by customers active at any time in the interval (opening active plus signups).",
+      "formula": "revenue / active_during_period",
+      "numerator": "revenue",
+      "denominator": "active_during_period",
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "window",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "CRM revenue divided by customers active at any time in the interval (opening active plus signups).",
+      "scale": 1
+    },
+    {
+      "kpi_id": "churn_rate",
+      "kpi_name": "Customer Churn Rate",
+      "domain": "business",
+      "business_definition": "Customer Churn Rate at the stated scope. Cancellations from the opening cohort divided by opening active customers. Excludes same-window signups.",
+      "formula": "opening_cohort_cancellations / opening_active",
+      "numerator": "opening_cohort_cancellations",
+      "denominator": "opening_active",
+      "required_sources": [
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "source",
+        "campaign",
+        "country",
+        "subscription_plan"
+      ],
+      "unit": "ratio",
+      "aggregation_method": "window",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Cancellations from the opening cohort divided by opening active customers. Excludes same-window signups.",
+      "scale": 1
+    },
+    {
+      "kpi_id": "cac",
+      "kpi_name": "Customer Acquisition Cost",
+      "domain": "business",
+      "business_definition": "Customer Acquisition Cost at the stated scope. Paid acquisition spend divided by CRM signups attributed to the same paid campaign/date/country. Not incremental or fully loaded CAC.",
+      "formula": "paid_spend / paid_new_customers",
+      "numerator": "paid_spend",
+      "denominator": "paid_new_customers",
+      "required_sources": [
+        "google_ads_daily",
+        "meta_ads_daily",
+        "crm_subscriptions"
+      ],
+      "supported_dimensions": [
+        "date",
+        "channel",
+        "campaign",
+        "country"
+      ],
+      "unit": "EUR",
+      "aggregation_method": "paid_aligned_ratio",
+      "availability_status": "CONDITIONAL",
+      "null_handling": "No imputation. Missing inputs or a zero denominator yield a null value and an explicit status.",
+      "business_limitations": "Paid acquisition spend divided by CRM signups attributed to the same paid campaign/date/country. Not incremental or fully loaded CAC.",
+      "scale": 1
+    }
+  ]
+}

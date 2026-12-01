@@ -1,0 +1,42 @@
+[
+  {
+    "path": "dashboard/app_09b.py",
+    "action": "replace",
+    "sha256": "1ca44d876e885f59726650d8338c7c90b9c5d1e8ca826ff30ce5475e5b4f78a4"
+  },
+  {
+    "path": "dashboard/app_09c.py",
+    "action": "add",
+    "sha256": "d6512699647264858b7eeaa8be54b18f93062bc2fc9d0d2f6bc51385db405b62"
+  },
+  {
+    "path": "dashboard/components09b/design.py",
+    "action": "replace",
+    "sha256": "459460a5b94532f56188b326bac1ba5ebf278f37cd49a8f7ab2d2c8912b3d4e3"
+  },
+  {
+    "path": "dashboard/components09c/premium.css",
+    "action": "add",
+    "sha256": "5f856b84b1bfc4b6e94ead8dae8c5a7160c91a16fe28e6a124cda2a7df30b6ce"
+  },
+  {
+    "path": "dashboard/views09b/executive.py",
+    "action": "replace",
+    "sha256": "14b85b4885c12815d9e25f8c1d7be547c8df314576a5c3f7120fc725f0e69595"
+  },
+  {
+    "path": "tests/test_dashboard_phase09c.py",
+    "action": "add",
+    "sha256": "1c1decf60fdffdd1e4aa8c9c903dc0a6d47698e3bede31b60493048ba0fccd4e"
+  },
+  {
+    "path": "logs/pytest_phase09c.txt",
+    "action": "add",
+    "sha256": "c02a8f8fc67c2bfc935d5523739d1003d2cc0624ac7bda22cd51a8037c6dd222"
+  },
+  {
+    "path": "updates/PHASE09C.md",
+    "action": "add",
+    "sha256": "1ff72a42b459dae73113cbaeeefbae8a08310fd4eff8da5ab5a812a5dd023d84"
+  }
+]

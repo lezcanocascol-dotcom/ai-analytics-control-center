@@ -1,0 +1,3 @@
+# Incident Management
+
+Incident snapshots are keyed by scenario and detector incident identity. Each preserves dates, severity, related evidence, a human decision and resolution notes. The CLI writes named human transitions OPEN to UNDER_REVIEW to RESOLVED or DISMISSED_BY_REVIEWER; a reviewer can then REOPEN an item. Disappearance is not resolution. AI never updates lifecycle state. Backtests keep separate registries and do not overwrite human decisions in prior runs. A cross-run shared review database and a release approval UI are not implemented. Review the complete registers, including critical items that are not individually discussed in the handoff.

@@ -1,0 +1,132 @@
+[
+  {
+    "path": "README.md",
+    "action": "replace",
+    "sha256": "601b40da3adafbc8305316442d9d4ca8cf74c1f101e29020810b0de622dbff9a"
+  },
+  {
+    "path": "dashboard/app_09b.py",
+    "action": "add",
+    "sha256": "598221b45f7abbb94bdac8e32738df79e77058d8b08a562c338f7b7458ea53bb"
+  },
+  {
+    "path": "dashboard/components09b/__init__.py",
+    "action": "add",
+    "sha256": "749656e29190b06e22bbdcbd1712e454122ef3115d5eda4d98b2728ca47afbf7"
+  },
+  {
+    "path": "dashboard/components09b/design.py",
+    "action": "add",
+    "sha256": "59aba89f7e4df830ab79e7b6cdea5d7cd513ab19af2c7844f4a1726a0536db26"
+  },
+  {
+    "path": "dashboard/routes09b/anomalies.py",
+    "action": "add",
+    "sha256": "38bb74fff85f8db762582c7d1a2aab611c3dc412644f7c6569b17409a3f53228"
+  },
+  {
+    "path": "dashboard/routes09b/control.py",
+    "action": "add",
+    "sha256": "b841943d8a870dcb0141d8d42e1d1332a974ad5c7a1c59136bbd0795ec2457a1"
+  },
+  {
+    "path": "dashboard/routes09b/executive.py",
+    "action": "add",
+    "sha256": "8db4a8eb8a3ee95aad473890882e95430b4a94bd703e82f1c1067e65cf3da29a"
+  },
+  {
+    "path": "dashboard/routes09b/insights.py",
+    "action": "add",
+    "sha256": "79c9b28cff83f52a3511c475308213b4f9fdc3f876a216b2bf7806cb485d3051"
+  },
+  {
+    "path": "dashboard/routes09b/performance.py",
+    "action": "add",
+    "sha256": "bb61b1f1dce2b327132f411f18183b361e4a5e20c0c49351e12819df038cd9c3"
+  },
+  {
+    "path": "dashboard/routes09b/quality.py",
+    "action": "add",
+    "sha256": "bed2d2e1f61abb184d918fa7c85d23c6756c432c1e74adc2baaa4c21540db6ba"
+  },
+  {
+    "path": "dashboard/routes09b/system.py",
+    "action": "add",
+    "sha256": "ebea6f0260e3b72853aa251b478c7bb9abe2ec90b096a6019edfb4c6265557f0"
+  },
+  {
+    "path": "dashboard/views09b/__init__.py",
+    "action": "add",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "dashboard/views09b/anomalies.py",
+    "action": "add",
+    "sha256": "1649953b532e533c3b0ed4e0c7c3e301bed6944f328358d9a6ab77a79f1a4786"
+  },
+  {
+    "path": "dashboard/views09b/control.py",
+    "action": "add",
+    "sha256": "6a38a06d9ccb2e137f8d6248c067b7d65041e17764c989b73d9c6c7115fad0e4"
+  },
+  {
+    "path": "dashboard/views09b/executive.py",
+    "action": "add",
+    "sha256": "a69f9da2bbb918a1f4216302ac506e79287c05fd70c662511889a75ae9a479db"
+  },
+  {
+    "path": "dashboard/views09b/insights.py",
+    "action": "add",
+    "sha256": "c8e8b6d81d1c7773495bc70badbce72fa2ac3fec7a4fd6845a1bbf834fecdfd9"
+  },
+  {
+    "path": "dashboard/views09b/performance.py",
+    "action": "add",
+    "sha256": "ebfddd1a0bdae60786c78230b9a3fec910da4b28f88339e53a0f7d9988a68904"
+  },
+  {
+    "path": "dashboard/views09b/quality.py",
+    "action": "add",
+    "sha256": "bd3daad8438526a5b80da88f2d746358e4e33dd2fe3eab2e95aaa14bf439a61d"
+  },
+  {
+    "path": "dashboard/views09b/system.py",
+    "action": "add",
+    "sha256": "8c923bf7e0b3adb47fc440123d24b45a4e3f25b88b11a1f1c3274f230e52ba22"
+  },
+  {
+    "path": "docs/dashboard_user_guide.md",
+    "action": "replace",
+    "sha256": "c34e8ec8b04c393b88dc61dbfe1ab1f4cde16b5c6852c5b114d1ca5e34bb8f12"
+  },
+  {
+    "path": "docs/development_log.md",
+    "action": "replace",
+    "sha256": "515d177fcb5537e29a6440ba81e6ab599210cd81dd9b5d49bd3becde4ce39247"
+  },
+  {
+    "path": "docs/visual_assets_inventory.md",
+    "action": "replace",
+    "sha256": "23964687e0e98943ad393c3721e07b21555c4ea0f002f3b37570a4d5f1f64634"
+  },
+  {
+    "path": "logs/pytest_phase09b.txt",
+    "action": "add",
+    "sha256": "c6d0b55f3c786e0a5ec623312c3e0034cf6c59dec9ece742262689908e91dac9"
+  },
+  {
+    "path": "screenshots/09b_dashboard_ui_ux/README.md",
+    "action": "add",
+    "sha256": "ba93db9bd8c1e9ae5288af2df4a8faeac2f0ecc58633b99a72270f47ead82d64"
+  },
+  {
+    "path": "tests/test_dashboard_phase09b.py",
+    "action": "add",
+    "sha256": "5f6d6c313bb75323c550a63fc21fef4ebe1b318e9f5c27f1b7f30ed809cb406e"
+  },
+  {
+    "path": "updates/PHASE09B.md",
+    "action": "add",
+    "sha256": "40e4f44deeefa40c4ae0571b6150496a66d4ccace3744127663ceb5fd6331ba6"
+  }
+]

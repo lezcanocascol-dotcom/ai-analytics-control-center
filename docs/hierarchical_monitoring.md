@@ -1,0 +1,5 @@
+# Hierarchical Monitoring
+
+The four reporting tiers are global KPI family, source/channel, campaign, and native segment. Advertising segments are campaign/country/device, CRM has no device grain and uses acquisition dimensions or country. The aligned GA4/CRM diagnostic uses date/campaign/country and one-to-one aggregation. Platform conversion values are not CRM revenue. Marketing totals require both platforms; a single-source family global is not emitted again as an identical source view.
+
+Roll up additive operands first, then calculate ratios. Each eligible segment can be evaluated independently of its ancestors. After detection, link an overlapping lower-level incident only when KPI, direction, lineage and dimensions are compatible. Child evidence and critical child review remain visible, even where an ancestor already reports impact; the child has no additional attributable impact in the rollup. Compare and aggregate impact only within the same KPI and unit. Across different KPI families the same physical movement can affect multiple proxies, which must not be added as total economic loss.

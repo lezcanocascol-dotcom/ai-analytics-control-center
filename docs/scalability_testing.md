@@ -1,0 +1,3 @@
+# Scalability Testing
+
+Run `.venv/bin/python src/phase08_benchmark.py scale`. Independent simulator seeds and varied dates, countries, campaigns and landing pages produce relationally consistent synthetic datasets without duplicating rows. Target row counts are approximate. Measured figures exclude generator time and include the full daily workflow in a child process. The design varies data width and history as well as row volume, so it does not isolate a universal growth curve. Benchmark runs use temporary datasets and write actual sizes and input hashes. First preflight failures from a missing copied freeze dependency and the first undersized pilot are retained separately. Previous phase inputs are untouched.

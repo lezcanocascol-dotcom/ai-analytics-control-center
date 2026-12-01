@@ -1,0 +1,1459 @@
+{
+  "run_id": "3d83f159929639bb44ea-r0001",
+  "analysis_id": "A-3d83f159929639bb44ea-r0001",
+  "scenario": "incident",
+  "analysis_date": "2027-12-14",
+  "mode": "executive_summary",
+  "quality_run_id": "6913ea51226c093876d1",
+  "phase04_run_id": "95d670034882b3143388",
+  "evidence": [
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "L-SYN",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "limitation",
+      "source": "phase06",
+      "kpi_id": null,
+      "segment": {},
+      "status": "LIMITATION",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "NOT_APPLICABLE",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Synthetic data. This run supports explanation and supervised demonstration, not causal inference or external validity."
+      ],
+      "references": [
+        {
+          "path": "docs/ai_limitations.md",
+          "key": "L-SYN"
+        }
+      ]
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "L-MET",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "limitation",
+      "source": "phase06",
+      "kpi_id": null,
+      "segment": {},
+      "status": "LIMITATION",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "NOT_APPLICABLE",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Advertising conversion value is not CRM revenue. Key events are not evidence of converted sessions. Zero, null and unavailable are different states."
+      ],
+      "references": [
+        {
+          "path": "docs/ai_limitations.md",
+          "key": "L-MET"
+        }
+      ]
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "L-V3",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "limitation",
+      "source": "phase06",
+      "kpi_id": null,
+      "segment": {},
+      "status": "LIMITATION",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "NOT_APPLICABLE",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Detector v3 is experimental with low held-out protocol precision. Detected and prioritized cases are not human-confirmed."
+      ],
+      "references": [
+        {
+          "path": "docs/ai_limitations.md",
+          "key": "L-V3"
+        }
+      ]
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-spend",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 3875.24,
+      "previous_value": 3408.57,
+      "expected_value": null,
+      "absolute_change": 466.67,
+      "percentage_change": 0.1369107866,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "spend",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "spend",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 3408.57,
+          "absolute_change": 466.67,
+          "percentage_change": 0.1369107866,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 2963.99,
+          "absolute_change": 911.25,
+          "percentage_change": 0.3074403085,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-conversions",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "conversions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 433.0,
+      "previous_value": 395.0,
+      "expected_value": null,
+      "absolute_change": 38.0,
+      "percentage_change": 0.0962025316,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "conversions",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "conversions",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 395.0,
+          "absolute_change": 38.0,
+          "percentage_change": 0.0962025316,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 411.0,
+          "absolute_change": 22.0,
+          "percentage_change": 0.0535279805,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-ctr",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "ctr",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.0429219776,
+      "previous_value": 0.0424410192,
+      "expected_value": null,
+      "absolute_change": 0.0004809584,
+      "percentage_change": 0.0113323954,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "ctr",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "ctr",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.0424410192,
+          "absolute_change": 0.0004809584,
+          "percentage_change": 0.0113323954,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.0415183867,
+          "absolute_change": 0.0014035909,
+          "percentage_change": 0.033806489,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-cpc",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "cpc",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 1.0897750281,
+      "previous_value": 1.0105455084,
+      "expected_value": null,
+      "absolute_change": 0.0792295197,
+      "percentage_change": 0.0784027231,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "cpc",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "cpc",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 1.0105455084,
+          "absolute_change": 0.0792295197,
+          "percentage_change": 0.0784027231,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.9623344156,
+          "absolute_change": 0.1274406125,
+          "percentage_change": 0.1324286137,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-cpa",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "cpa",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 8.9497459584,
+      "previous_value": 8.6292911392,
+      "expected_value": null,
+      "absolute_change": 0.3204548192,
+      "percentage_change": 0.0371357061,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "cpa",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "cpa",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 8.6292911392,
+          "absolute_change": 0.3204548192,
+          "percentage_change": 0.0371357061,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 7.2116545012,
+          "absolute_change": 1.7380914572,
+          "percentage_change": 0.2410114707,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-platform_roas",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "platform_roas",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 2.6816403629,
+      "previous_value": 2.7812249712,
+      "expected_value": null,
+      "absolute_change": -0.0995846083,
+      "percentage_change": -0.0358060241,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "platform_roas",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "platform_roas",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 2.7812249712,
+          "absolute_change": -0.0995846083,
+          "percentage_change": -0.0358060241,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 3.3279464506,
+          "absolute_change": -0.6463060876,
+          "percentage_change": -0.1942056753,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-sessions",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "sessions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 20446.0,
+      "previous_value": 19920.0,
+      "expected_value": null,
+      "absolute_change": 526.0,
+      "percentage_change": 0.0264056225,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        ""
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "sessions",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "sessions",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 19920.0,
+          "absolute_change": 526.0,
+          "percentage_change": 0.0264056225,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 19741.0,
+          "absolute_change": 705.0,
+          "percentage_change": 0.0357124766,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-key_events",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "key_events",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 1421.0,
+      "previous_value": 1396.0,
+      "expected_value": null,
+      "absolute_change": 25.0,
+      "percentage_change": 0.0179083095,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        ""
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "key_events",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "key_events",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 1396.0,
+          "absolute_change": 25.0,
+          "percentage_change": 0.0179083095,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 1165.0,
+          "absolute_change": 256.0,
+          "percentage_change": 0.2197424893,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-engagement_rate",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "engagement_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.6082363298,
+      "previous_value": 0.6057228916,
+      "expected_value": null,
+      "absolute_change": 0.0025134383,
+      "percentage_change": 0.0041494854,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        ""
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "engagement_rate",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "engagement_rate",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.6057228916,
+          "absolute_change": 0.0025134383,
+          "percentage_change": 0.0041494854,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.6157742769,
+          "absolute_change": -0.007537947,
+          "percentage_change": -0.0122414127,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-session_conversion_rate",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "session_conversion_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "current_value": null,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "No session-level conversion flag or independently identified converted sessions in the export.",
+        "No session-level conversion flag or independently identified converted sessions in the export."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "session_conversion_rate",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "session_conversion_rate",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-revenue",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "revenue",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 7827.72,
+      "previous_value": 9834.0,
+      "expected_value": null,
+      "absolute_change": -2006.28,
+      "percentage_change": -0.2040146431,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "revenue",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "revenue",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 9834.0,
+          "absolute_change": -2006.28,
+          "percentage_change": -0.2040146431,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 8298.0,
+          "absolute_change": -470.28,
+          "percentage_change": -0.0566738973,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-new_customers",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "new_customers",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 310.0,
+      "previous_value": 315.0,
+      "expected_value": null,
+      "absolute_change": -5.0,
+      "percentage_change": -0.0158730159,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "new_customers",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "new_customers",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 315.0,
+          "absolute_change": -5.0,
+          "percentage_change": -0.0158730159,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 248.0,
+          "absolute_change": 62.0,
+          "percentage_change": 0.25,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-new_subscriptions",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "new_subscriptions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 310.0,
+      "previous_value": 315.0,
+      "expected_value": null,
+      "absolute_change": -5.0,
+      "percentage_change": -0.0158730159,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "new_subscriptions",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "new_subscriptions",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 315.0,
+          "absolute_change": -5.0,
+          "percentage_change": -0.0158730159,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 248.0,
+          "absolute_change": 62.0,
+          "percentage_change": 0.25,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-renewals",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "renewals",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 198.0,
+      "previous_value": 188.0,
+      "expected_value": null,
+      "absolute_change": 10.0,
+      "percentage_change": 0.0531914894,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "renewals",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "renewals",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 188.0,
+          "absolute_change": 10.0,
+          "percentage_change": 0.0531914894,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 192.0,
+          "absolute_change": 6.0,
+          "percentage_change": 0.03125,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-cancellations",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "cancellations",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 23.0,
+      "previous_value": 30.0,
+      "expected_value": null,
+      "absolute_change": -7.0,
+      "percentage_change": -0.2333333333,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "cancellations",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "cancellations",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "count",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 30.0,
+          "absolute_change": -7.0,
+          "percentage_change": -0.2333333333,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 28.0,
+          "absolute_change": -5.0,
+          "percentage_change": -0.1785714286,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-churn_rate",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "churn_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.002209414,
+      "previous_value": 0.002962963,
+      "expected_value": null,
+      "absolute_change": -0.0007535489,
+      "percentage_change": -0.2543227666,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Cancellations from the opening cohort divided by opening active customers. Excludes same-window signups."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "churn_rate",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "churn_rate",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "ratio",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.002962963,
+          "absolute_change": -0.0007535489,
+          "percentage_change": -0.2543227666,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.0032040279,
+          "absolute_change": -0.0009946139,
+          "percentage_change": -0.3104261013,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "K-cac",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily+crm_subscriptions",
+      "kpi_id": "cac",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 30.7558730159,
+      "previous_value": 24.3469285714,
+      "expected_value": null,
+      "absolute_change": 6.4089444444,
+      "percentage_change": 0.2632342074,
+      "historical_sample_size": null,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED",
+        "crm_subscriptions": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Paid acquisition spend divided by CRM signups attributed to the same paid campaign/date/country. Not incremental or fully loaded CAC."
+      ],
+      "references": [
+        {
+          "path": "kpis/fact_kpi_daily.csv",
+          "key": [
+            "2027-12-14",
+            "cac",
+            "ALL"
+          ]
+        },
+        {
+          "path": "kpis/fact_kpi_comparisons.csv",
+          "key": [
+            "2027-12-14",
+            "cac",
+            "ALL",
+            "DOD/WOW"
+          ]
+        }
+      ],
+      "unit": "EUR",
+      "comparisons": {
+        "DOD": {
+          "previous_value": 24.3469285714,
+          "absolute_change": 6.4089444444,
+          "percentage_change": 0.2632342074,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 26.9453636364,
+          "absolute_change": 3.8105093795,
+          "percentage_change": 0.1414161423,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "I-INDEX",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "queue_index",
+      "source": "detector_v3",
+      "kpi_id": null,
+      "segment": {},
+      "status": "AVAILABLE",
+      "current_value": 30,
+      "previous_value": null,
+      "expected_value": null,
+      "absolute_change": null,
+      "percentage_change": null,
+      "historical_sample_size": null,
+      "data_quality_status": {},
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": null,
+      "business_impact": null,
+      "incident_severity": null,
+      "incident_priority": null,
+      "related_evidence_ids": [],
+      "limitations": [
+        "Full critical queue retained locally, with only a short sample sent to the model. Prioritized does not mean confirmed."
+      ],
+      "references": [
+        {
+          "path": "priority_register.json",
+          "key": [
+            "2027-12-14",
+            "2027-12-14"
+          ]
+        }
+      ],
+      "critical_count": 30
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "I1",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "incident",
+      "source": "google_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "campaign": "C0101"
+      },
+      "status": "AVAILABLE",
+      "current_value": 415.71,
+      "previous_value": 279.71,
+      "expected_value": 267.635,
+      "absolute_change": 148.075,
+      "percentage_change": 0.5532721803949409,
+      "historical_sample_size": 28,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2027-12-13",
+        "business_rule": false,
+        "band_crossing": true,
+        "persistent": true
+      },
+      "business_impact": 138.99,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 1.0,
+      "related_evidence_ids": [
+        "I-INDEX",
+        "L-V3"
+      ],
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "references": [
+        {
+          "path": "detector/candidates.csv",
+          "key": "79b226137b7ec6929383"
+        },
+        {
+          "path": "detector/actionable.csv",
+          "key": "747ee627684c2b6881c1"
+        },
+        {
+          "path": "detector/availability.csv",
+          "key": [
+            "2027-12-13",
+            "google_ads_daily",
+            "spend",
+            "{\"campaign\": \"C0101\"}"
+          ]
+        }
+      ],
+      "impact_unit": "EUR proxy",
+      "observation_date": "2027-12-14",
+      "incident_id": "747ee627684c2b6881c1"
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "I2",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "incident",
+      "source": "google_ads_daily",
+      "kpi_id": "spend",
+      "segment": {},
+      "status": "AVAILABLE",
+      "current_value": 2095.29,
+      "previous_value": 1709.52,
+      "expected_value": 1459.3,
+      "absolute_change": 635.99,
+      "percentage_change": 0.43581854313712054,
+      "historical_sample_size": 28,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2027-12-13",
+        "business_rule": false,
+        "band_crossing": true,
+        "persistent": true
+      },
+      "business_impact": 670.825,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.9739438933,
+      "related_evidence_ids": [
+        "I-INDEX",
+        "L-V3"
+      ],
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "references": [
+        {
+          "path": "detector/candidates.csv",
+          "key": "b97c0f62aabc0815ba1a"
+        },
+        {
+          "path": "detector/actionable.csv",
+          "key": "25b103bcbb1bff43512a"
+        },
+        {
+          "path": "detector/availability.csv",
+          "key": [
+            "2027-12-13",
+            "google_ads_daily",
+            "spend",
+            "{}"
+          ]
+        }
+      ],
+      "impact_unit": "EUR proxy",
+      "observation_date": "2027-12-14",
+      "incident_id": "25b103bcbb1bff43512a"
+    },
+    {
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "evidence_id": "I3",
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "kind": "incident",
+      "source": "google_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "campaign": "C0102",
+        "country": "FR",
+        "device": "mobile"
+      },
+      "status": "AVAILABLE",
+      "current_value": 82.13,
+      "previous_value": 45.9,
+      "expected_value": 33.125,
+      "absolute_change": 49.004999999999995,
+      "percentage_change": 1.4793962264150942,
+      "historical_sample_size": 28,
+      "data_quality_status": {
+        "google_ads_daily": "PASSED"
+      },
+      "source_availability": "AUTHORIZED",
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2027-12-13",
+        "business_rule": false,
+        "band_crossing": true,
+        "persistent": true
+      },
+      "business_impact": 44.005,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.9286204247,
+      "related_evidence_ids": [
+        "I-INDEX",
+        "L-V3"
+      ],
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "references": [
+        {
+          "path": "detector/candidates.csv",
+          "key": "4ccb1536adc8850d4ebd"
+        },
+        {
+          "path": "detector/actionable.csv",
+          "key": "f9d647b2021ab6215f8f"
+        },
+        {
+          "path": "detector/availability.csv",
+          "key": [
+            "2027-12-13",
+            "google_ads_daily",
+            "spend",
+            "{\"campaign\": \"C0102\", \"country\": \"FR\", \"device\": \"mobile\"}"
+          ]
+        }
+      ],
+      "impact_unit": "EUR proxy",
+      "observation_date": "2027-12-14",
+      "incident_id": "f9d647b2021ab6215f8f"
+    }
+  ],
+  "input_sha256": {
+    "data/processed/hybrid/holdout/detector_v3/actionable.csv": "3cde5f453814cefcd86e0e96f2e85bc521227cdafa09b4a37a71fd832a04eb99",
+    "data/processed/hybrid/holdout/inputs/kpis/fact_kpi_daily.csv": "a2583943b73413ce80831135684840bd2ac08f37d6319c73156aea34c75058a0",
+    "data/processed/hybrid/holdout/inputs/kpis/fact_kpi_comparisons.csv": "50705513cf5c2b9e9c14177284c04a797166f45846d24c076578e05032f4b9ce",
+    "data/processed/hybrid/holdout/detector_v3/candidates.csv": "d08f74ec508d9b3bda223f8de294e8473afec19d21fd521dbc39860997b8bd46",
+    "data/processed/hybrid/holdout/detector_v3/availability.csv": "c15fa03d6540f4140e908d6fae9b7b46c1ec6396afae648a50b308df47c40a31",
+    "data/processed/hybrid/holdout/detector_v3/signals.csv": "6f817d3aac9c9a7e77902d9fb509e14a3b6a4e437791e02abe5f86ca3ed78874"
+  },
+  "reporting_period": {
+    "start": "2027-12-14",
+    "end": "2027-12-14"
+  }
+}

@@ -1,0 +1,32 @@
+:root { --ink:#061719; --card:#0A2020; --raised:#10312C; --mint:#50FBB7; --line:#24574B; --text:#FFFFFF; --muted:#AEC9C4; }
+[data-testid="stAppViewContainer"], [data-testid="stHeader"] { background:var(--ink); }
+.stMainBlockContainer { max-width:1512px; padding:2.55rem clamp(.85rem,2.4vw,2.3rem) 1.8rem; }
+[data-testid="stSidebar"] { background:var(--card); }
+[data-testid="stSidebarNavLink"] { min-height:2rem; height:auto; padding-block:.35rem; }
+[data-testid="stSidebarNavLink"] span { white-space:normal; overflow-wrap:anywhere; text-overflow:clip; line-height:1.26; }
+[data-testid="stSidebarNavLink"][aria-current="page"] { border-radius:6px; background:var(--raised); border-color:var(--mint); }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p { margin-bottom:.35rem; }
+.premium-brand { display:grid; gap:.3rem; padding:.45rem 0 .75rem; border-bottom:1px solid var(--line); }
+.premium-brand strong { color:var(--mint); font-size:.94rem; }
+.premium-brand small,.premium-credit { color:var(--muted); font-size:.76rem; }
+.dcc-top { margin:0; font-size:clamp(.94rem,1.4vw,1.12rem); padding-bottom:.42rem; }
+.dcc-context { background:var(--card); gap:.32rem .8rem; margin:.05rem 0 .2rem; padding:.43rem .63rem; }
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"] { gap:.62rem; }
+[data-testid="stHorizontalBlock"] { gap:.65rem; }
+[data-testid="stMainBlockContainer"] h2,[data-testid="stMainBlockContainer"] h3 { white-space:normal; overflow-wrap:anywhere; line-height:1.21; padding-bottom:.14rem; }
+[data-testid="stMetric"] { background:var(--card); border:1px solid var(--line); padding:.48rem .6rem; min-height:0; border-radius:8px; }
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p { white-space:normal; overflow-wrap:anywhere; overflow:visible; text-overflow:clip; line-height:1.2; }
+[data-testid="stMetricValue"] { font-size:clamp(1rem,1.74vw,1.62rem); font-variant-numeric:tabular-nums; white-space:normal; overflow-wrap:anywhere; text-overflow:clip; }
+[data-testid="stMetricDelta"] { font-size:.74rem; white-space:normal; overflow-wrap:anywhere; }
+[data-testid="stVerticalBlockBorderWrapper"], [data-testid="stExpander"] details { border-color:var(--line); }
+[data-testid="stVegaLiteChart"] { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.32rem .46rem; }
+[data-testid="stSelectbox"] [role="combobox"] { min-width:0; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline:2px solid var(--mint); outline-offset:2px; }
+
+/* Header and spacing correction — manually confirmed in Windows */
+.stMainBlockContainer,
+[data-testid="stMainBlockContainer"] { padding-top: 5rem !important; }
+.dcc-top { display: block; height: auto; min-height: 2rem; line-height: 1.5; overflow: visible; white-space: normal; padding-bottom: 0.75rem; margin-bottom: 0.75rem; }
+[data-testid="stMainBlockContainer"] h1,
+[data-testid="stMainBlockContainer"] h2,
+[data-testid="stMainBlockContainer"] h3 { line-height: 1.35 !important; padding-top: 0.35rem !important; padding-bottom: 0.4rem !important; overflow: visible; }

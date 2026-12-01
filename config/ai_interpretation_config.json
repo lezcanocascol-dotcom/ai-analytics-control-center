@@ -1,0 +1,8 @@
+{
+  "version": "phase06-v1",
+  "model_route": "interactive_nod_existing_chatgpt_subscription",
+  "modes": ["executive_summary", "marketing_analysis", "digital_analytics", "business_performance"],
+  "detail_limit": 3,
+  "metric_ids": ["spend", "ctr", "cpc", "cpa", "platform_roas", "conversions", "sessions", "engagement_rate", "key_events", "session_conversion_rate", "revenue", "new_customers", "new_subscriptions", "renewals", "cancellations", "churn_rate", "cac"],
+  "scenarios": {"production": {"date":"2026-03-31","mode":"executive_summary"}, "baseline": {"date":"2026-03-31","mode":"business_performance"}, "incident": {"date":null,"mode":"marketing_analysis"}}
+}

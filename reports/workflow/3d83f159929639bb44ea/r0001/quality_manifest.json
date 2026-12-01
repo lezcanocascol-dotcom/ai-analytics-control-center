@@ -1,0 +1,88 @@
+{
+  "run_id": "6913ea51226c093876d1",
+  "timestamp": "2026-12-01T14:11:11.495277+00:00",
+  "raw_sha256": {
+    "ga4_daily": "f16c004ea6e4ed1e3ba30374347b6cb8a44cb868d30e3bdbbd9f1327a914574d",
+    "google_ads_daily": "527181b034b8a70e41a9c9f9a13ce645d2a42c146ca1b104cde3864eadfe4a14",
+    "meta_ads_daily": "36f532491edc1d9745f5b5a182425c9fb26a1a9707a7dda4c1fc12a65bff08fb",
+    "crm_subscriptions": "a2a38a4045dba657073db4c8cf3024c5047f0f34dd31141734ac32bcfb3563b6"
+  },
+  "contract_sha256": {
+    "config/data_quality_rules.json": "f0008573756351ff3e04fbe8def184732359e3c307d20791432bcf8d1bf8d921",
+    "config/data_generation_config.json": "ed1d208c7595cb12df97bfddecda508183cdba90ad11d06d56dcef73e11bbdf3",
+    "data/reference/dim_campaign.csv": "d5a754e08e3ff15a953963de7fd7a3872395bb5a6f006142454f12ef6ccad2ae",
+    "data/reference/dim_date.csv": "070084e63cceea27162018fdb42a97e5e6a7669f585b1bfc210719b46db3412a",
+    "data/reference/channel_mapping.csv": "ae115621473cf329bd223c4ddd9623147570b5fec7215608a128a14bafbfbdd9",
+    "data/reference/data_dictionary.csv": "382d14fc40fb268d4c15897888ca1e05ec0341a1785b4241eb5c62a75bbe1dd7"
+  },
+  "sources": [
+    {
+      "source": "ga4_daily",
+      "input_rows": 16632,
+      "validated_rows": 16632,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "NOT_APPLICABLE",
+      "input_accounting": "PARSED_ROWS"
+    },
+    {
+      "source": "google_ads_daily",
+      "input_rows": 1584,
+      "validated_rows": 1584,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "NOT_APPLICABLE",
+      "input_accounting": "PARSED_ROWS"
+    },
+    {
+      "source": "meta_ads_daily",
+      "input_rows": 1584,
+      "validated_rows": 1584,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "NOT_APPLICABLE",
+      "input_accounting": "PARSED_ROWS"
+    },
+    {
+      "source": "crm_subscriptions",
+      "input_rows": 14660,
+      "validated_rows": 14660,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "APPLIED",
+      "input_accounting": "PARSED_ROWS"
+    }
+  ],
+  "rule_count": 22,
+  "issue_count": 0,
+  "correction_count": 0,
+  "engine_seconds": 0.7719
+}

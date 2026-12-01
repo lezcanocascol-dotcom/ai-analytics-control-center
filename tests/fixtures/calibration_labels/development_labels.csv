@@ -1,0 +1,22 @@
+event_id,date,end_date,source,kpi_id,segment,direction,intensity,scheduled_magnitude,observed_effect,original_value,modified_value
+development-01,2026-05-02,2026-05-02,meta_ads_daily,conversions,"{""campaign"": ""C0202"", ""country"": ""FR"", ""device"": ""mobile""}",down,MEDIUM,0.55,True,11.0,5.0
+development-02,2026-05-04,2026-05-04,crm_subscriptions,revenue,"{""country"": ""ES""}",down,LOW,0.3,True,2727.0,1908.9
+development-03,2026-05-06,2026-05-07,crm_subscriptions,revenue,"{""country"": ""DE""}",down,HIGH,0.78,True,5529.0,1216.3799999999999
+development-04,2026-05-10,2026-05-10,meta_ads_daily,platform_roas,"{""campaign"": ""C0202"", ""country"": ""DE"", ""device"": ""mobile""}",down,LOW,0.3,True,3.194675540765391,2.236272878535774
+development-05,2026-05-12,2026-05-12,google_ads_daily,ctr,"{""campaign"": ""C0602"", ""country"": ""DE"", ""device"": ""mobile""}",down,LOW,0.3,True,0.04020979020979021,0.028151774785801713
+development-06,2026-05-14,2026-05-14,meta_ads_daily,platform_roas,"{""campaign"": ""C0202"", ""country"": ""DE"", ""device"": ""desktop""}",down,MEDIUM,0.55,True,2.401350759802389,1.0806078419110752
+development-07,2026-05-16,2026-05-16,meta_ads_daily,conversions,"{""campaign"": ""C0201"", ""country"": ""FR"", ""device"": ""desktop""}",down,LOW,0.3,True,8.0,6.0
+development-08,2026-05-18,2026-05-19,meta_ads_daily,platform_roas,"{""campaign"": ""C0202"", ""country"": ""DE"", ""device"": ""desktop""}",down,HIGH,0.78,True,2.558320692058546,0.5628305522528801
+development-09,2026-05-20,2026-05-21,google_ads_daily,conversions,"{""campaign"": ""C0600"", ""country"": ""DE"", ""device"": ""mobile""}",down,HIGH,0.78,True,15.0,4.0
+development-10,2026-05-22,2026-05-22,meta_ads_daily,spend,"{""campaign"": ""C0201"", ""country"": ""ES"", ""device"": ""mobile""}",up,MEDIUM,0.55,True,66.01,138.62
+development-11,2026-05-24,2026-05-24,meta_ads_daily,cpc,"{""campaign"": ""C0200"", ""country"": ""FR"", ""device"": ""mobile""}",up,MEDIUM,0.55,True,1.2820454545454545,2.6922727272727274
+development-12,2026-05-26,2026-05-26,google_ads_daily,spend,"{""campaign"": ""C0101"", ""country"": ""FR"", ""device"": ""mobile""}",up,LOW,0.3,True,67.63,108.21
+development-13,2026-05-28,2026-05-28,meta_ads_daily,cpa,"{""campaign"": ""C0201"", ""country"": ""FR"", ""device"": ""mobile""}",up,LOW,0.3,True,5.641875,10.668181818181818
+development-14,2026-05-30,2026-05-31,meta_ads_daily,ctr,"{""campaign"": ""C0201"", ""country"": ""ES"", ""device"": ""desktop""}",down,HIGH,0.78,True,0.050016784155756965,0.011003618639686876
+development-15,2026-06-01,2026-06-01,google_ads_daily,cpc,"{""campaign"": ""C0100"", ""country"": ""FR"", ""device"": ""mobile""}",up,LOW,0.3,True,1.1614634146341463,1.8582926829268291
+development-16,2026-06-07,2026-06-07,google_ads_daily,cpa,"{""campaign"": ""C0600"", ""country"": ""ES"", ""device"": ""desktop""}",up,MEDIUM,0.55,True,9.663333333333332,44.93
+development-17,2026-06-13,2026-06-14,meta_ads_daily,cpa,"{""campaign"": ""C0200"", ""country"": ""FR"", ""device"": ""desktop""}",up,HIGH,0.78,True,8.882857142857144,66.40799999999999
+development-18,2026-06-15,2026-06-15,crm_subscriptions,revenue,"{""country"": ""DE""}",down,MEDIUM,0.55,True,4848.0,2181.6000000000004
+development-19,2026-06-17,2026-06-18,meta_ads_daily,spend,"{""campaign"": ""C0202"", ""country"": ""DE"", ""device"": ""desktop""}",up,HIGH,0.78,True,236.78999999999996,606.18
+development-20,2026-06-21,2026-06-22,meta_ads_daily,cpc,"{""campaign"": ""C0200"", ""country"": ""ES"", ""device"": ""desktop""}",up,HIGH,0.78,True,1.075103092783505,2.7522680412371137
+development-21,2026-06-23,2026-06-23,google_ads_daily,ctr,"{""campaign"": ""C0602"", ""country"": ""FR"", ""device"": ""mobile""}",down,MEDIUM,0.55,True,0.03808073115003808,0.017135023989033583

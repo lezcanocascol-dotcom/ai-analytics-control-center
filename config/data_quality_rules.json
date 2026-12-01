@@ -1,0 +1,396 @@
+{
+  "sources": [
+    "ga4_daily",
+    "google_ads_daily",
+    "meta_ads_daily",
+    "crm_subscriptions"
+  ],
+  "as_of_date": null,
+  "dimension_weights": {
+    "Schema Validation": 1,
+    "Completeness": 1,
+    "Uniqueness": 1,
+    "Validity": 1,
+    "Referential Integrity": 1,
+    "Standardization": 1,
+    "Consistency": 1,
+    "Temporal Coverage": 1,
+    "Freshness": 1,
+    "Cross-source Reconciliation": 1
+  },
+  "source_settings": {
+    "ga4_daily": {
+      "date": "date",
+      "campaign_field": "campaign"
+    },
+    "google_ads_daily": {
+      "date": "date",
+      "campaign_field": "campaign_id",
+      "channels": [
+        "Paid Search",
+        "Display"
+      ]
+    },
+    "meta_ads_daily": {
+      "date": "date",
+      "campaign_field": "campaign_id",
+      "channels": [
+        "Paid Social"
+      ]
+    },
+    "crm_subscriptions": {
+      "date": "transaction_date",
+      "campaign_field": "campaign_id"
+    }
+  },
+  "plan_segments": {
+    "basic": "entry",
+    "plus": "growth",
+    "pro": "premium"
+  },
+  "rules": [
+    {
+      "rule_id": "DQ01",
+      "rule_name": "Input and required columns",
+      "source": "*",
+      "quality_dimension": "Schema Validation",
+      "description": "Input and required columns",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Restore the source and required headers."
+    },
+    {
+      "rule_id": "DQ02",
+      "rule_name": "Numeric field types",
+      "source": "*",
+      "quality_dimension": "Schema Validation",
+      "description": "Numeric field types",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Re-export fields with documented numeric types."
+    },
+    {
+      "rule_id": "DQ03",
+      "rule_name": "Required values",
+      "source": "*",
+      "quality_dimension": "Completeness",
+      "description": "Required values",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Retrieve original field values; do not impute."
+    },
+    {
+      "rule_id": "DQ04",
+      "rule_name": "Unique business key",
+      "source": "*",
+      "quality_dimension": "Uniqueness",
+      "description": "Unique business key",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Investigate all members of each duplicate key."
+    },
+    {
+      "rule_id": "DQ05",
+      "rule_name": "ISO calendar dates",
+      "source": "*",
+      "quality_dimension": "Validity",
+      "description": "ISO calendar dates",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": "YYYY-MM-DD",
+      "enabled": true,
+      "recommended_action": "Correct dates at source."
+    },
+    {
+      "rule_id": "DQ06",
+      "rule_name": "Nonnegative metrics",
+      "source": "*",
+      "quality_dimension": "Validity",
+      "description": "Nonnegative metrics",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": 0,
+      "enabled": true,
+      "recommended_action": "Check units and source measures."
+    },
+    {
+      "rule_id": "DQ07",
+      "rule_name": "Allowed currency",
+      "source": [
+        "google_ads_daily",
+        "meta_ads_daily",
+        "crm_subscriptions"
+      ],
+      "quality_dimension": "Validity",
+      "description": "Allowed currency",
+      "required_fields": [
+        "currency"
+      ],
+      "severity": "CRITICAL",
+      "threshold": [
+        "EUR"
+      ],
+      "enabled": true,
+      "recommended_action": "Confirm reporting currency; do not infer FX."
+    },
+    {
+      "rule_id": "DQ08",
+      "rule_name": "Reference date and campaign keys",
+      "source": "*",
+      "quality_dimension": "Referential Integrity",
+      "description": "Reference date and campaign keys",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Repair the source key or reference dimension."
+    },
+    {
+      "rule_id": "DQ09",
+      "rule_name": "Recognized country, device and landing page",
+      "source": "*",
+      "quality_dimension": "Standardization",
+      "description": "Recognized country, device and landing page",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Match approved categories; review unmapped values."
+    },
+    {
+      "rule_id": "DQ10",
+      "rule_name": "Canonical UTM and channel alignment",
+      "source": [
+        "ga4_daily"
+      ],
+      "quality_dimension": "Standardization",
+      "description": "Canonical UTM and channel alignment",
+      "required_fields": [
+        "source",
+        "medium",
+        "channel",
+        "campaign"
+      ],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Verify attribution mapping; do not guess an unknown UTM."
+    },
+    {
+      "rule_id": "DQ11",
+      "rule_name": "Session counts bounded",
+      "source": [
+        "ga4_daily"
+      ],
+      "quality_dimension": "Consistency",
+      "description": "Session counts bounded",
+      "required_fields": [
+        "users",
+        "engaged_sessions",
+        "sessions"
+      ],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Check session aggregation and export logic."
+    },
+    {
+      "rule_id": "DQ12",
+      "rule_name": "Ad funnel hierarchy",
+      "source": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "quality_dimension": "Consistency",
+      "description": "Ad funnel hierarchy",
+      "required_fields": [
+        "clicks",
+        "impressions",
+        "conversions"
+      ],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Check click-based attribution and export grain."
+    },
+    {
+      "rule_id": "DQ13",
+      "rule_name": "Campaign names and platform scope",
+      "source": [
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "quality_dimension": "Referential Integrity",
+      "description": "Campaign names and platform scope",
+      "required_fields": [
+        "campaign_id",
+        "campaign_name"
+      ],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Match campaign metadata and platform ownership."
+    },
+    {
+      "rule_id": "DQ14",
+      "rule_name": "Meta ad set key",
+      "source": [
+        "meta_ads_daily"
+      ],
+      "quality_dimension": "Referential Integrity",
+      "description": "Meta ad set key",
+      "required_fields": [
+        "campaign_id",
+        "adset_id"
+      ],
+      "severity": "CRITICAL",
+      "threshold": [
+        "A1",
+        "A2"
+      ],
+      "enabled": true,
+      "recommended_action": "Verify ad set ownership and dimension."
+    },
+    {
+      "rule_id": "DQ15",
+      "rule_name": "CRM transaction and lifecycle integrity",
+      "source": [
+        "crm_subscriptions"
+      ],
+      "quality_dimension": "Consistency",
+      "description": "CRM transaction and lifecycle integrity",
+      "required_fields": [
+        "customer_id",
+        "campaign_id",
+        "acquisition_source",
+        "acquisition_date",
+        "transaction_date",
+        "transaction_type",
+        "subscription_status",
+        "subscription_plan",
+        "customer_segment",
+        "revenue"
+      ],
+      "severity": "CRITICAL",
+      "threshold": {
+        "billing_days": 30
+      },
+      "enabled": true,
+      "recommended_action": "Review subscription lifecycle in CRM; do not reconstruct missing transactions."
+    },
+    {
+      "rule_id": "DQ16",
+      "rule_name": "Expected calendar days",
+      "source": "*",
+      "quality_dimension": "Temporal Coverage",
+      "description": "Expected calendar days",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Restore missing days and rerun before consuming KPIs."
+    },
+    {
+      "rule_id": "DQ17",
+      "rule_name": "Expected daily export combinations",
+      "source": [
+        "ga4_daily",
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "quality_dimension": "Completeness",
+      "description": "Expected daily export combinations",
+      "required_fields": [],
+      "severity": "WARNING",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Reload the affected date and combinations."
+    },
+    {
+      "rule_id": "DQ18",
+      "rule_name": "Incomplete daily load",
+      "source": [
+        "ga4_daily",
+        "google_ads_daily",
+        "meta_ads_daily"
+      ],
+      "quality_dimension": "Completeness",
+      "description": "Incomplete daily load",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": 0.8,
+      "enabled": true,
+      "recommended_action": "Block the source until daily coverage is restored."
+    },
+    {
+      "rule_id": "DQ19",
+      "rule_name": "Export recency",
+      "source": "*",
+      "quality_dimension": "Freshness",
+      "description": "Export recency",
+      "required_fields": [],
+      "severity": "WARNING",
+      "threshold": 0,
+      "enabled": true,
+      "recommended_action": "Confirm the latest extract relative to the configured as-of date."
+    },
+    {
+      "rule_id": "DQ20",
+      "rule_name": "CRM signup has aligned GA4 slice",
+      "source": [
+        "crm_subscriptions"
+      ],
+      "quality_dimension": "Cross-source Reconciliation",
+      "description": "CRM signup has aligned GA4 slice",
+      "required_fields": [
+        "transaction_date",
+        "campaign_id",
+        "country",
+        "transaction_type"
+      ],
+      "severity": "WARNING",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Check date/campaign/country coverage and attribution; counts need not match."
+    },
+    {
+      "rule_id": "DQ21",
+      "rule_name": "Canonical formatting corrections",
+      "source": [
+        "ga4_daily"
+      ],
+      "quality_dimension": "Standardization",
+      "description": "Canonical formatting corrections",
+      "required_fields": [
+        "source",
+        "medium",
+        "channel",
+        "campaign"
+      ],
+      "severity": "INFO",
+      "threshold": null,
+      "enabled": true,
+      "recommended_action": "Keep the correction audit trail."
+    },
+    {
+      "rule_id": "DQ22",
+      "rule_name": "Nonempty export",
+      "source": "*",
+      "quality_dimension": "Completeness",
+      "description": "Nonempty export",
+      "required_fields": [],
+      "severity": "CRITICAL",
+      "threshold": 1,
+      "enabled": true,
+      "recommended_action": "Reload the source before use."
+    }
+  ]
+}

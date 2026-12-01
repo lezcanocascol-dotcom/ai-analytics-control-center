@@ -1,0 +1,158 @@
+{
+  "A": {
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "status": "PARTIAL_SUCCESS",
+    "data_status": "PARTIAL_SUCCESS",
+    "ai": "NOT_REQUESTED",
+    "critical": 17,
+    "prioritized": 22,
+    "total": 16.4698,
+    "stages": {
+      "input_validation": 1.132625,
+      "data_quality": 4.241311,
+      "quality_gate": 3.5e-05,
+      "kpi_calculation": 6.635594,
+      "hybrid_detection": 3.899116,
+      "evidence_package": 0.365308,
+      "report_generation": 0.081027,
+      "audit_logging": 0.050191
+    },
+    "sources": {
+      "ga4_daily": "FAILED",
+      "google_ads_daily": "FAILED",
+      "meta_ads_daily": "PASSED_WITH_WARNINGS",
+      "crm_subscriptions": "PASSED"
+    }
+  },
+  "B": {
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "status": "SUCCESS",
+    "data_status": "SUCCESS",
+    "ai": "ACCEPTED_DRAFT",
+    "critical": 36,
+    "prioritized": 36,
+    "total": 31.4542,
+    "stages": {
+      "input_validation": 1.102292,
+      "data_quality": 4.091701,
+      "quality_gate": 1.6e-05,
+      "kpi_calculation": 10.056874,
+      "hybrid_detection": 15.565209,
+      "evidence_package": 0.299703,
+      "report_generation": 0.095212,
+      "audit_logging": 0.15117,
+      "ai_output_validation": 0.001519,
+      "ai_interpretation": null,
+      "report_generation_after_ai": 0.090494
+    },
+    "sources": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    }
+  },
+  "C": {
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "status": "SUCCESS",
+    "data_status": "SUCCESS",
+    "ai": "NOT_REQUESTED",
+    "critical": 30,
+    "prioritized": 30,
+    "total": 7.9661,
+    "stages": {
+      "input_validation": 0.509126,
+      "data_quality": 0.85735,
+      "quality_gate": 1.1e-05,
+      "kpi_calculation": 3.183123,
+      "hybrid_detection": 2.965343,
+      "evidence_package": 0.28021,
+      "report_generation": 0.075581,
+      "audit_logging": 0.022549
+    },
+    "sources": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    }
+  },
+  "D": {
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "status": "PARTIAL_SUCCESS",
+    "data_status": "PARTIAL_SUCCESS",
+    "ai": "FALLBACK",
+    "critical": 3,
+    "prioritized": 13,
+    "total": 12.7564,
+    "stages": {
+      "input_validation": 1.112941,
+      "data_quality": 3.309995,
+      "quality_gate": 1.4e-05,
+      "kpi_calculation": 4.831762,
+      "hybrid_detection": 2.951444,
+      "evidence_package": 0.3727,
+      "report_generation": 0.067038,
+      "audit_logging": 0.043967,
+      "ai_output_validation": 0.002634,
+      "ai_interpretation": null,
+      "report_generation_after_ai": 0.061397
+    },
+    "sources": {
+      "ga4_daily": "FAILED",
+      "google_ads_daily": "FAILED",
+      "meta_ads_daily": "PASSED_WITH_WARNINGS",
+      "crm_subscriptions": "PASSED"
+    }
+  },
+  "E": {
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "status": "REUSED",
+    "data_status": "PARTIAL_SUCCESS",
+    "ai": "NOT_REQUESTED",
+    "critical": 17,
+    "prioritized": 22,
+    "total": 16.4698,
+    "stages": {
+      "input_validation": 1.132625,
+      "data_quality": 4.241311,
+      "quality_gate": 3.5e-05,
+      "kpi_calculation": 6.635594,
+      "hybrid_detection": 3.899116,
+      "evidence_package": 0.365308,
+      "report_generation": 0.081027,
+      "audit_logging": 0.050191
+    },
+    "sources": {
+      "ga4_daily": "FAILED",
+      "google_ads_daily": "FAILED",
+      "meta_ads_daily": "PASSED_WITH_WARNINGS",
+      "crm_subscriptions": "PASSED"
+    }
+  },
+  "F": {
+    "run_id": "805256e24432591e08e1-r0001",
+    "status": "SUCCESS",
+    "data_status": "SUCCESS",
+    "ai": "NOT_REQUESTED",
+    "critical": 195,
+    "prioritized": 195,
+    "total": 30.972,
+    "stages": {
+      "input_validation": 1.172386,
+      "data_quality": 4.093661,
+      "quality_gate": 1.2e-05,
+      "kpi_calculation": 10.014565,
+      "hybrid_detection": 14.968062,
+      "evidence_package": 0.272628,
+      "report_generation": 0.258274,
+      "audit_logging": 0.144741
+    },
+    "sources": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    }
+  }
+}

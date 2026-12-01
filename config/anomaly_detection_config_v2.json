@@ -1,0 +1,218 @@
+{
+  "version": "detector_v2",
+  "selected_candidate": "seasonal_conservative",
+  "history": {
+    "window": 28,
+    "minimum": 18,
+    "weekday_minimum": 3,
+    "ewma_half_life_days": 10,
+    "percentile_quantile": 0.95
+  },
+  "minimum_volume": {
+    "impressions": 180,
+    "clicks": 12,
+    "sessions": 70,
+    "conversions": 2,
+    "spend": 12,
+    "revenue": 100
+  },
+  "profiles": {
+    "spend": {
+      "source_group": "marketing",
+      "operands": [
+        "spend"
+      ],
+      "volume": [
+        "spend",
+        "clicks"
+      ],
+      "direction": "up",
+      "relative": 0.32,
+      "absolute": 10,
+      "noise_floor": 4,
+      "impact_floor": 20,
+      "weight": 1.1,
+      "preferred": "seasonal_mad"
+    },
+    "conversions": {
+      "source_group": "marketing",
+      "operands": [
+        "conversions"
+      ],
+      "volume": [
+        "conversions",
+        "clicks"
+      ],
+      "direction": "down",
+      "relative": 0.33,
+      "absolute": 2,
+      "noise_floor": 0.7,
+      "impact_floor": 3,
+      "weight": 1.3,
+      "preferred": "seasonal_mad"
+    },
+    "cpa": {
+      "source_group": "marketing",
+      "operands": [
+        "spend",
+        "conversions"
+      ],
+      "volume": [
+        "conversions",
+        "spend",
+        "clicks"
+      ],
+      "direction": "up",
+      "relative": 0.34,
+      "absolute": 0.9,
+      "noise_floor": 0.65,
+      "impact_floor": 15,
+      "weight": 1.2,
+      "preferred": "percentile"
+    },
+    "cpc": {
+      "source_group": "marketing",
+      "operands": [
+        "spend",
+        "clicks"
+      ],
+      "volume": [
+        "clicks",
+        "spend"
+      ],
+      "direction": "up",
+      "relative": 0.3,
+      "absolute": 0.2,
+      "noise_floor": 0.1,
+      "impact_floor": 12,
+      "weight": 1.0,
+      "preferred": "seasonal_mad"
+    },
+    "platform_roas": {
+      "source_group": "marketing",
+      "operands": [
+        "conversion_value",
+        "spend"
+      ],
+      "volume": [
+        "conversions",
+        "spend"
+      ],
+      "direction": "down",
+      "relative": 0.34,
+      "absolute": 0.3,
+      "noise_floor": 0.3,
+      "impact_floor": 15,
+      "weight": 1.0,
+      "preferred": "percentile"
+    },
+    "ctr": {
+      "source_group": "marketing",
+      "operands": [
+        "clicks",
+        "impressions"
+      ],
+      "volume": [
+        "impressions",
+        "clicks"
+      ],
+      "direction": "down",
+      "relative": 0.28,
+      "absolute": 0.006,
+      "noise_floor": 0.0025,
+      "impact_floor": 7,
+      "weight": 1.0,
+      "preferred": "seasonal_mad"
+    },
+    "revenue": {
+      "source_group": "business",
+      "operands": [
+        "revenue"
+      ],
+      "volume": [
+        "revenue"
+      ],
+      "direction": "down",
+      "relative": 0.25,
+      "absolute": 100,
+      "noise_floor": 50,
+      "impact_floor": 180,
+      "weight": 1.5,
+      "preferred": "trend_mad"
+    },
+    "sessions": {
+      "source_group": "digital",
+      "operands": [
+        "sessions"
+      ],
+      "volume": [
+        "sessions"
+      ],
+      "direction": "up",
+      "relative": 0.45,
+      "absolute": 50,
+      "noise_floor": 15,
+      "impact_floor": 55,
+      "weight": 0.8,
+      "preferred": "seasonal_mad"
+    }
+  },
+  "candidates": {
+    "seasonal_balanced": {
+      "methods": "preferred",
+      "floor_scale": 1.0,
+      "score_limit": 3.4,
+      "percentile_multiplier": 1.12,
+      "materiality_scale": 1.0
+    },
+    "seasonal_sensitive": {
+      "methods": "preferred",
+      "floor_scale": 0.7,
+      "score_limit": 2.7,
+      "percentile_multiplier": 0.97,
+      "materiality_scale": 0.75
+    },
+    "seasonal_conservative": {
+      "methods": "preferred",
+      "floor_scale": 1.2,
+      "score_limit": 4.6,
+      "percentile_multiplier": 1.55,
+      "materiality_scale": 1.25
+    },
+    "ewma_balanced": {
+      "methods": "ewma",
+      "floor_scale": 1.0,
+      "score_limit": 3.4,
+      "percentile_multiplier": 1.12,
+      "materiality_scale": 1.0
+    },
+    "median_balanced": {
+      "methods": "rolling_median",
+      "floor_scale": 1.0,
+      "score_limit": 3.4,
+      "percentile_multiplier": 1.12,
+      "materiality_scale": 1.0
+    }
+  },
+  "priority": {
+    "episode_gap_days": 1,
+    "review_per_day": 10,
+    "actionable_floor": 0.36,
+    "critical_floor": 0.8,
+    "critical_impact_multiple": 2.0,
+    "high_floor": 0.63,
+    "medium_floor": 0.41,
+    "impact_cap_multiple": 4,
+    "relative_cap": 1.25,
+    "volume_cap_multiple": 4,
+    "evidence_cap": 8,
+    "weights": {
+      "impact": 0.34,
+      "magnitude": 0.22,
+      "volume": 0.12,
+      "evidence": 0.15,
+      "persistence": 0.1,
+      "relevance": 0.07
+    }
+  }
+}

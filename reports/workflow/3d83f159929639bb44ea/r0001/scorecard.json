@@ -1,0 +1,1042 @@
+[
+  {
+    "evidence_id": "P-impressions-ALL",
+    "kpi_id": "impressions",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 82848.0,
+    "previous_value": 79475.0,
+    "absolute_change": 3373.0,
+    "percentage_change": 0.04244101918842403,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "impressions",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-impressions-google_ads_daily",
+    "kpi_id": "impressions",
+    "scope": "google_ads_daily",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 43642.0,
+    "previous_value": 41734.0,
+    "absolute_change": 1908.0,
+    "percentage_change": 0.04571811951885753,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "impressions",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-impressions-meta_ads_daily",
+    "kpi_id": "impressions",
+    "scope": "meta_ads_daily",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 39206.0,
+    "previous_value": 37741.0,
+    "absolute_change": 1465.0,
+    "percentage_change": 0.0388172014520018,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "impressions",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-clicks-ALL",
+    "kpi_id": "clicks",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 3556.0,
+    "previous_value": 3373.0,
+    "absolute_change": 183.0,
+    "percentage_change": 0.054254372961755115,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "clicks",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-clicks-google_ads_daily",
+    "kpi_id": "clicks",
+    "scope": "google_ads_daily",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 1892.0,
+    "previous_value": 1791.0,
+    "absolute_change": 101.0,
+    "percentage_change": 0.056393076493579004,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "clicks",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-clicks-meta_ads_daily",
+    "kpi_id": "clicks",
+    "scope": "meta_ads_daily",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 1664.0,
+    "previous_value": 1582.0,
+    "absolute_change": 82.0,
+    "percentage_change": 0.051833122629582805,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "clicks",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-spend-ALL",
+    "kpi_id": "spend",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 3875.24,
+    "previous_value": 3408.57,
+    "absolute_change": 466.6699999999996,
+    "percentage_change": 0.13691078663486436,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "spend",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-spend-google_ads_daily",
+    "kpi_id": "spend",
+    "scope": "google_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 2095.29,
+    "previous_value": 1709.52,
+    "absolute_change": 385.77,
+    "percentage_change": 0.2256598343394637,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "spend",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-spend-meta_ads_daily",
+    "kpi_id": "spend",
+    "scope": "meta_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 1779.95,
+    "previous_value": 1699.05,
+    "absolute_change": 80.90000000000009,
+    "percentage_change": 0.04761484358906453,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "spend",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-conversions-ALL",
+    "kpi_id": "conversions",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 433.0,
+    "previous_value": 395.0,
+    "absolute_change": 38.0,
+    "percentage_change": 0.09620253164556962,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "conversions",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-conversions-google_ads_daily",
+    "kpi_id": "conversions",
+    "scope": "google_ads_daily",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 245.0,
+    "previous_value": 220.0,
+    "absolute_change": 25.0,
+    "percentage_change": 0.11363636363636363,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "conversions",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-conversions-meta_ads_daily",
+    "kpi_id": "conversions",
+    "scope": "meta_ads_daily",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 188.0,
+    "previous_value": 175.0,
+    "absolute_change": 13.0,
+    "percentage_change": 0.07428571428571429,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "conversions",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-conversion_value-ALL",
+    "kpi_id": "conversion_value",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 10392.0,
+    "previous_value": 9480.0,
+    "absolute_change": 912.0,
+    "percentage_change": 0.09620253164556962,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "conversion_value",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-conversion_value-google_ads_daily",
+    "kpi_id": "conversion_value",
+    "scope": "google_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 5880.0,
+    "previous_value": 5280.0,
+    "absolute_change": 600.0,
+    "percentage_change": 0.11363636363636363,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "conversion_value",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-conversion_value-meta_ads_daily",
+    "kpi_id": "conversion_value",
+    "scope": "meta_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 4512.0,
+    "previous_value": 4200.0,
+    "absolute_change": 312.0,
+    "percentage_change": 0.07428571428571429,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "conversion_value",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-ctr-ALL",
+    "kpi_id": "ctr",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.0429219776,
+    "previous_value": 0.0424410192,
+    "absolute_change": 0.00048095840000000195,
+    "percentage_change": 0.01133239514662744,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "ctr",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-ctr-google_ads_daily",
+    "kpi_id": "ctr",
+    "scope": "google_ads_daily",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.0433527336,
+    "previous_value": 0.0429146499,
+    "absolute_change": 0.00043808370000000124,
+    "percentage_change": 0.010208255246654157,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "ctr",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-ctr-meta_ads_daily",
+    "kpi_id": "ctr",
+    "scope": "meta_ads_daily",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.0424424833,
+    "previous_value": 0.0419172783,
+    "absolute_change": 0.0005252050000000008,
+    "percentage_change": 0.012529558723759047,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "ctr",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpc-ALL",
+    "kpi_id": "cpc",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 1.0897750281,
+    "previous_value": 1.0105455084,
+    "absolute_change": 0.07922951970000014,
+    "percentage_change": 0.07840272312470568,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpc",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpc-google_ads_daily",
+    "kpi_id": "cpc",
+    "scope": "google_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 1.1074471459,
+    "previous_value": 0.9545058626,
+    "absolute_change": 0.1529412832999999,
+    "percentage_change": 0.1602308474914965,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpc",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpc-meta_ads_daily",
+    "kpi_id": "cpc",
+    "scope": "meta_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 1.0696814904,
+    "previous_value": 1.073988622,
+    "absolute_change": -0.004307131599999847,
+    "percentage_change": -0.004010407104666559,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpc",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpm-ALL",
+    "kpi_id": "cpm",
+    "scope": "ALL",
+    "unit": "EUR per 1000",
+    "status": "AVAILABLE",
+    "current_value": 46.7752993434,
+    "previous_value": 42.8885813149,
+    "absolute_change": 3.886718028499999,
+    "percentage_change": 0.0906236091131722,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpm",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpm-google_ads_daily",
+    "kpi_id": "cpm",
+    "scope": "google_ads_daily",
+    "unit": "EUR per 1000",
+    "status": "AVAILABLE",
+    "current_value": 48.0108610971,
+    "previous_value": 40.9622849475,
+    "absolute_change": 7.048576149599995,
+    "percentage_change": 0.17207477948639635,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpm",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpm-meta_ads_daily",
+    "kpi_id": "cpm",
+    "scope": "meta_ads_daily",
+    "unit": "EUR per 1000",
+    "status": "AVAILABLE",
+    "current_value": 45.3999387849,
+    "previous_value": 45.0186799502,
+    "absolute_change": 0.38125883469999877,
+    "percentage_change": 0.008468903022517545,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpm",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpa-ALL",
+    "kpi_id": "cpa",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 8.9497459584,
+    "previous_value": 8.6292911392,
+    "absolute_change": 0.3204548192000001,
+    "percentage_change": 0.03713570605403269,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpa",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpa-google_ads_daily",
+    "kpi_id": "cpa",
+    "scope": "google_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 8.5522040816,
+    "previous_value": 7.7705454545,
+    "absolute_change": 0.7816586270999997,
+    "percentage_change": 0.10059250430706038,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpa",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cpa-meta_ads_daily",
+    "kpi_id": "cpa",
+    "scope": "meta_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 9.4678191489,
+    "previous_value": 9.7088571429,
+    "absolute_change": -0.24103799399999914,
+    "percentage_change": -0.024826608369273213,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cpa",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-ad_conversion_rate-ALL",
+    "kpi_id": "ad_conversion_rate",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.1217660292,
+    "previous_value": 0.1171064334,
+    "absolute_change": 0.004659595799999999,
+    "percentage_change": 0.0397894092127649,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "ad_conversion_rate",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-ad_conversion_rate-google_ads_daily",
+    "kpi_id": "ad_conversion_rate",
+    "scope": "google_ads_daily",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.1294926004,
+    "previous_value": 0.1228364042,
+    "absolute_change": 0.006656196199999992,
+    "percentage_change": 0.054187488174617146,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "ad_conversion_rate",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-ad_conversion_rate-meta_ads_daily",
+    "kpi_id": "ad_conversion_rate",
+    "scope": "meta_ads_daily",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.1129807692,
+    "previous_value": 0.110619469,
+    "absolute_change": 0.0023613001999999994,
+    "percentage_change": 0.021346153813123072,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "ad_conversion_rate",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-platform_roas-ALL",
+    "kpi_id": "platform_roas",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 2.6816403629,
+    "previous_value": 2.7812249712,
+    "absolute_change": -0.09958460829999982,
+    "percentage_change": -0.03580602408334936,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "platform_roas",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-platform_roas-google_ads_daily",
+    "kpi_id": "platform_roas",
+    "scope": "google_ads_daily",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 2.8062941168,
+    "previous_value": 3.0885862698,
+    "absolute_change": -0.28229215299999977,
+    "percentage_change": -0.09139850026539148,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "platform_roas",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-platform_roas-meta_ads_daily",
+    "kpi_id": "platform_roas",
+    "scope": "meta_ads_daily",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 2.5349026658,
+    "previous_value": 2.4719696301,
+    "absolute_change": 0.06293303569999997,
+    "percentage_change": 0.0254586605489381,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "platform_roas",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-users-ALL",
+    "kpi_id": "users",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "NOT_APPLICABLE",
+    "current_value": null,
+    "previous_value": null,
+    "absolute_change": null,
+    "percentage_change": null,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "users",
+        "ALL"
+      ]
+    },
+    "reason": "Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated."
+  },
+  {
+    "evidence_id": "P-sessions-ALL",
+    "kpi_id": "sessions",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 20446.0,
+    "previous_value": 19920.0,
+    "absolute_change": 526.0,
+    "percentage_change": 0.02640562248995984,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "sessions",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-engaged_sessions-ALL",
+    "kpi_id": "engaged_sessions",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 12436.0,
+    "previous_value": 12066.0,
+    "absolute_change": 370.0,
+    "percentage_change": 0.030664677606497596,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "engaged_sessions",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-key_events-ALL",
+    "kpi_id": "key_events",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 1421.0,
+    "previous_value": 1396.0,
+    "absolute_change": 25.0,
+    "percentage_change": 0.01790830945558739,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "key_events",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-engagement_rate-ALL",
+    "kpi_id": "engagement_rate",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.6082363298,
+    "previous_value": 0.6057228916,
+    "absolute_change": 0.00251343819999994,
+    "percentage_change": 0.004149485242931406,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "engagement_rate",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-events_per_session-ALL",
+    "kpi_id": "events_per_session",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.0695001467,
+    "previous_value": 0.0700803213,
+    "absolute_change": -0.0005801745999999969,
+    "percentage_change": -0.008278709190221662,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "events_per_session",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-session_conversion_rate-ALL",
+    "kpi_id": "session_conversion_rate",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "UNAVAILABLE",
+    "current_value": null,
+    "previous_value": null,
+    "absolute_change": null,
+    "percentage_change": null,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "session_conversion_rate",
+        "ALL"
+      ]
+    },
+    "reason": "No session-level conversion flag or independently identified converted sessions in the export."
+  },
+  {
+    "evidence_id": "P-revenue-ALL",
+    "kpi_id": "revenue",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 7827.72,
+    "previous_value": 9834.0,
+    "absolute_change": -2006.2799999999997,
+    "percentage_change": -0.20401464307504574,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "revenue",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-new_customers-ALL",
+    "kpi_id": "new_customers",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 310.0,
+    "previous_value": 315.0,
+    "absolute_change": -5.0,
+    "percentage_change": -0.015873015873015872,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "new_customers",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-new_subscriptions-ALL",
+    "kpi_id": "new_subscriptions",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 310.0,
+    "previous_value": 315.0,
+    "absolute_change": -5.0,
+    "percentage_change": -0.015873015873015872,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "new_subscriptions",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-renewals-ALL",
+    "kpi_id": "renewals",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 198.0,
+    "previous_value": 188.0,
+    "absolute_change": 10.0,
+    "percentage_change": 0.05319148936170213,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "renewals",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cancellations-ALL",
+    "kpi_id": "cancellations",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 23.0,
+    "previous_value": 30.0,
+    "absolute_change": -7.0,
+    "percentage_change": -0.23333333333333334,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cancellations",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-active_subscribers-ALL",
+    "kpi_id": "active_subscribers",
+    "scope": "ALL",
+    "unit": "count",
+    "status": "AVAILABLE",
+    "current_value": 10697.0,
+    "previous_value": 10410.0,
+    "absolute_change": 287.0,
+    "percentage_change": 0.027569644572526416,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "active_subscribers",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-mrr-ALL",
+    "kpi_id": "mrr",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 202284.0,
+    "previous_value": 196830.0,
+    "absolute_change": 5454.0,
+    "percentage_change": 0.027709190672153636,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "mrr",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-arpu-ALL",
+    "kpi_id": "arpu",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 0.7301977612,
+    "previous_value": 0.941954023,
+    "absolute_change": -0.21175626179999996,
+    "percentage_change": -0.22480530538590837,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "arpu",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-churn_rate-ALL",
+    "kpi_id": "churn_rate",
+    "scope": "ALL",
+    "unit": "ratio",
+    "status": "AVAILABLE",
+    "current_value": 0.002209414,
+    "previous_value": 0.002962963,
+    "absolute_change": -0.0007535490000000001,
+    "percentage_change": -0.2543227843209652,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "churn_rate",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cac-ALL",
+    "kpi_id": "cac",
+    "scope": "ALL",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 30.7558730159,
+    "previous_value": 24.3469285714,
+    "absolute_change": 6.408944444500001,
+    "percentage_change": 0.2632342073746624,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cac",
+        "ALL"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cac-google_ads_daily",
+    "kpi_id": "cac",
+    "scope": "google_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 25.5523170732,
+    "previous_value": 16.9259405941,
+    "absolute_change": 8.626376479100003,
+    "percentage_change": 0.5096541861967165,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cac",
+        "google_ads_daily"
+      ]
+    },
+    "reason": ""
+  },
+  {
+    "evidence_id": "P-cac-meta_ads_daily",
+    "kpi_id": "cac",
+    "scope": "meta_ads_daily",
+    "unit": "EUR",
+    "status": "AVAILABLE",
+    "current_value": 40.4534090909,
+    "previous_value": 43.5653846154,
+    "absolute_change": -3.1119755244999965,
+    "percentage_change": -0.07143229772841117,
+    "reference": {
+      "path": "kpis/fact_kpi_daily.csv",
+      "key": [
+        "2027-12-14",
+        "cac",
+        "meta_ads_daily"
+      ]
+    },
+    "reason": ""
+  }
+]

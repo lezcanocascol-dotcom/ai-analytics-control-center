@@ -1,0 +1,5 @@
+# Dashboard Architecture
+
+`dashboard/app.py` routes six analytical views plus Workflow Control. `views/` implements presentation, `components/` formats charts and exports, and `services/` provides cached, allowlisted artifact reads, SQLite review, and a typed adapter to the existing deterministic workflow. A path must resolve beneath the project root. Caching keys include file path, modification time, length and projected columns. Mtime and length are file-change signals, not cryptographic integrity checks. SQLite queries select the active scenario and run using parameters. The original database is opened read-only; the dashboard writes human actions only to a separately created sandbox. New workflow runs are stored separately and use an exclusive SQLite lock to prevent concurrent dashboard invocations.
+
+The app displays KPI values produced by the engine, without redefining aggregations. The browser has no direct ChatGPT integration. `model_handoff.md` carries the authorized evidence to Nod. All model drafts and detector conclusions require human supervision.

@@ -1,0 +1,13 @@
+{
+  "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+  "errors": [],
+  "schema_compliant": true,
+  "numeric_claims": 8,
+  "numeric_errors": 0,
+  "valid_references": 32,
+  "invalid_references": 0,
+  "ordinal": 1,
+  "state": "ACCEPTED_DRAFT",
+  "simulation_fixture": false,
+  "response_sha256": "457dfc16069089ad94abb8c4e87fdf5efe748128668dc725b7289544d4a2fcfb"
+}

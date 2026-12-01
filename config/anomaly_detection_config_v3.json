@@ -1,0 +1,168 @@
+{
+  "version": "detector_v3",
+  "selected": "sensitive",
+  "minimum_history": 15,
+  "history_window": 28,
+  "score_noise_multiplier": 1.0,
+  "min_conversions_for_cpa": 1,
+  "min_clicks": 8,
+  "min_impressions": 120,
+  "min_sessions": 35,
+  "min_spend": 8,
+  "min_revenue": 80,
+  "min_signups": 4,
+  "cusum": {
+    "drift": 0.65,
+    "limit": 4.8,
+    "minimum_run": 3,
+    "cap": 12
+  },
+  "profiles": {
+    "spend": {
+      "method": "seasonal_mad",
+      "op": [
+        "spend"
+      ],
+      "direction": "up",
+      "relative": 0.34,
+      "absolute": 10,
+      "noise": 4,
+      "impact": 17
+    },
+    "conversions": {
+      "method": "seasonal_mad",
+      "op": [
+        "conversions"
+      ],
+      "direction": "down",
+      "relative": 0.3,
+      "absolute": 1,
+      "noise": 0.65,
+      "impact": 2
+    },
+    "cpa": {
+      "method": "percentile",
+      "op": [
+        "spend",
+        "conversions"
+      ],
+      "direction": "up",
+      "relative": 0.32,
+      "absolute": 0.65,
+      "noise": 0.7,
+      "impact": 8
+    },
+    "cpc": {
+      "method": "ewma",
+      "op": [
+        "spend",
+        "clicks"
+      ],
+      "direction": "up",
+      "relative": 0.24,
+      "absolute": 0.12,
+      "noise": 0.09,
+      "impact": 7
+    },
+    "platform_roas": {
+      "method": "rolling_median",
+      "op": [
+        "conversion_value",
+        "spend"
+      ],
+      "direction": "down",
+      "relative": 0.36,
+      "absolute": 0.27,
+      "noise": 0.3,
+      "impact": 12
+    },
+    "ctr": {
+      "method": "seasonal_mad",
+      "op": [
+        "clicks",
+        "impressions"
+      ],
+      "direction": "down",
+      "relative": 0.24,
+      "absolute": 0.005,
+      "noise": 0.002,
+      "impact": 5
+    },
+    "revenue": {
+      "method": "trend_mad",
+      "op": [
+        "revenue"
+      ],
+      "direction": "down",
+      "relative": 0.21,
+      "absolute": 65,
+      "noise": 28,
+      "impact": 125
+    },
+    "sessions": {
+      "method": "seasonal_mad",
+      "op": [
+        "sessions"
+      ],
+      "direction": "up",
+      "relative": 0.3,
+      "absolute": 30,
+      "noise": 12,
+      "impact": 40
+    },
+    "ga4_events_per_signup": {
+      "method": "percentile",
+      "op": [
+        "key_events",
+        "new_subscriptions"
+      ],
+      "direction": "up",
+      "relative": 0.65,
+      "absolute": 1.0,
+      "noise": 0.7,
+      "impact": 18
+    }
+  },
+  "variants": {
+    "balanced": {
+      "stat": 2.5,
+      "material": 1.0,
+      "strong": 1.6,
+      "priority": 0.42
+    },
+    "sensitive": {
+      "stat": 2.0,
+      "material": 0.78,
+      "strong": 1.4,
+      "priority": 0.39
+    },
+    "guarded": {
+      "stat": 3.0,
+      "material": 1.2,
+      "strong": 1.8,
+      "priority": 0.48
+    }
+  },
+  "review": {
+    "episode_gap_days": 1,
+    "review_per_day": 10,
+    "critical_priority": 0.77,
+    "critical_impact_multiple": 2.5,
+    "weights": {
+      "evidence": 0.23,
+      "impact": 0.36,
+      "persistence": 0.19,
+      "reliability": 0.12,
+      "volume": 0.1
+    }
+  },
+  "selection": {
+    "critical_recall_weight": 0.25,
+    "recall_weight": 0.25,
+    "f1_weight": 0.25,
+    "coverage_weight": 0.15,
+    "burden_weight": 0.07,
+    "delay_weight": 0.03,
+    "daily_target": 3
+  }
+}

@@ -1,0 +1,5 @@
+# Dashboard Data Sources
+
+The Phase 08 availability catalog and Phase 07 run pointers resolve the read models back to canonical run artifacts. The app reads report scorecards, daily/weekly KPI facts, native source facts, quality manifests, rule findings, detector registers and evidence packages for the selected run. Archived quality scores/corrections are shown only when the quality run ID matches the Phase 03 outputs. Source coverage comes from the run's manifest. Missing values are null, not zero.
+
+Persistent episodes and their run relations come from the Phase 08 SQLite database. Channel/campaign plots use precomputed detector hierarchy observations, separately labeled. Detector comparison uses the common Phase 05C holdout metrics as a separate evaluation view; no ground-truth labels are loaded by the UI. AI views load Phase 07 validated drafts, separately labeled Phase 06 drafts, and Phase 08 validation study logs, where present. System performance shows recorded trials and rates, not live service claims. New runs appear through their local manifests; persistent SQLite episode registration still requires the separate Phase 08 ingestion process.

@@ -1,0 +1,10 @@
+# Hybrid Detection Architecture
+
+`detector_v3` consumes only authorized, provenance-matched KPI facts. When a contributing source is blocked, the aggregate is blocked instead of being replaced by the subset that passed. Coverage gaps are masked upstream and reset persistent state. Zero denominators are unavailable rather than treated as zero. The deployment shadow is a retrospective simulation, not automated delivery.
+
+1. Statistical detection uses exactly one method per KPI over the trailing 28 calendar days (at least 15 valid prior observations). It chooses robust rolling median, weekday median, median trend from lag-seven slopes, EWMA, or a historical residual percentile according to the portfolio. Robust scales have metric-specific floors. One-sided bounded CUSUM subtracts drift from successive directional scores and requires three contributing days.
+2. Business detection compares signed deviation against the recent 14 eligible observations' median and checks relative, absolute, impact and observed-operand requirements. For spend and sessions, the paired conversion or event operand provides corroboration. A strong business rule can promote without a statistical band crossing. Cross-source GA4 events per CRM signup is an aligned ratio, not equality or causation.
+3. Evidence validation preserves statistical and business journals even if promotion fails. Promotion requires eligible volume and strong independent business evidence, statistical and business agreement, or persistent change with a material directional move.
+4. Incident consolidation and operational prioritization run after evidence capture. See the lifecycle rules. No AI or services are used.
+
+The development/calibration/holdout protocol is described in [evaluation](detector_v3_evaluation.md). Regenerate the frozen holdout with `.venv/bin/python src/hybrid_detector_evaluation.py holdout`. The `calibrate` command intentionally refuses after freezing; start another independent experiment to recalibrate. Run `.venv/bin/python -m pytest -q` after generation.
