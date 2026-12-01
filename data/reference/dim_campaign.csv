@@ -1,0 +1,29 @@
+campaign_id,campaign_name,channel,source,medium
+C0000,organic_search_1,Organic Search,search,organic
+C0001,organic_search_2,Organic Search,search,organic
+C0002,organic_search_3,Organic Search,search,organic
+C0003,organic_search_4,Organic Search,search,organic
+C0100,paid_search_1,Paid Search,google,cpc
+C0101,paid_search_2,Paid Search,google,cpc
+C0102,paid_search_3,Paid Search,google,cpc
+C0103,paid_search_4,Paid Search,google,cpc
+C0200,paid_social_1,Paid Social,meta,paid_social
+C0201,paid_social_2,Paid Social,meta,paid_social
+C0202,paid_social_3,Paid Social,meta,paid_social
+C0203,paid_social_4,Paid Social,meta,paid_social
+C0300,direct_1,Direct,direct,none
+C0301,direct_2,Direct,direct,none
+C0302,direct_3,Direct,direct,none
+C0303,direct_4,Direct,direct,none
+C0400,referral_1,Referral,partner,referral
+C0401,referral_2,Referral,partner,referral
+C0402,referral_3,Referral,partner,referral
+C0403,referral_4,Referral,partner,referral
+C0500,email_1,Email,newsletter,email
+C0501,email_2,Email,newsletter,email
+C0502,email_3,Email,newsletter,email
+C0503,email_4,Email,newsletter,email
+C0600,display_1,Display,google,display
+C0601,display_2,Display,google,display
+C0602,display_3,Display,google,display
+C0603,display_4,Display,google,display
