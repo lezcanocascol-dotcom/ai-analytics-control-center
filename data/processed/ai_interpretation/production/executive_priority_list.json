@@ -1,0 +1,304 @@
+[
+  {
+    "incident_id": "6fd590a1003628850b3f",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0201",
+      "country": "NL",
+      "device": "mobile"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.9826630152,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "b7235dace26eb5c832eb",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "mobile"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.9798034601,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "e73bd2aa5ac0d94db927",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0201",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.93967417,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "9cf62b2e058df9a2a691",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.9272212018,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "46148135d1c4b13609e9",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0201",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.9152545699,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "7837ad6541bcb868c7e4",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0201",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8963659933,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "aee32762e9e6aef271cc",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpa",
+    "segment": {
+      "campaign": "C0203",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8772659605,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "04a00ef14d1e029135b1",
+    "source": "meta_ads_daily",
+    "kpi_id": "platform_roas",
+    "segment": {
+      "campaign": "C0203",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8755474102,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "6bd0571e28218eb392c1",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0201"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8620344484,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "950ad2d976ccfe575fa4",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpa",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8496393117,
+    "first_detection_date": "2026-03-29",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "42079dbd757eeb792c7c",
+    "source": "meta_ads_daily",
+    "kpi_id": "platform_roas",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8340381938,
+    "first_detection_date": "2026-03-29",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "fbf62e9639d9a04aed22",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpa",
+    "segment": {
+      "campaign": "C0201",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8316518077,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "c3b6d225a2f11bafba32",
+    "source": "meta_ads_daily",
+    "kpi_id": "platform_roas",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8289942028,
+    "first_detection_date": "2026-03-29",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "212ade1790f0b735136a",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpa",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.8168551045,
+    "first_detection_date": "2026-03-29",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "6d9db4b7fe0d53c5c6e1",
+    "source": "crm_subscriptions",
+    "kpi_id": "revenue",
+    "segment": {
+      "campaign": "C0101"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.7914383505,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "c79d3fa65625a584b22f",
+    "source": "meta_ads_daily",
+    "kpi_id": "platform_roas",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.7910382756,
+    "first_detection_date": "2026-03-30",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "ba514bade91ab6eb5814",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpa",
+    "segment": {
+      "campaign": "C0203",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "severity": "CRITICAL",
+    "priority": 0.7795126527,
+    "first_detection_date": "2026-03-29",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "a9c923e737f6bc10dcfc",
+    "source": "crm_subscriptions",
+    "kpi_id": "revenue",
+    "segment": {
+      "campaign": "C0503"
+    },
+    "severity": "HIGH",
+    "priority": 0.7722947767,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "8df6aab240119c86f657",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpa",
+    "segment": {
+      "campaign": "C0200",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "severity": "HIGH",
+    "priority": 0.7660426821,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "1789a278c8b0213a9590",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "severity": "HIGH",
+    "priority": 0.7445061064,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "31a936552e35d4d311dc",
+    "source": "meta_ads_daily",
+    "kpi_id": "cpc",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "severity": "HIGH",
+    "priority": 0.742596346,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  },
+  {
+    "incident_id": "9627cf83a7ed427bf580",
+    "source": "meta_ads_daily",
+    "kpi_id": "spend",
+    "segment": {
+      "campaign": "C0203",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "severity": "HIGH",
+    "priority": 0.7291456915,
+    "first_detection_date": "2026-03-31",
+    "status": "PRIORITIZED_NOT_HUMAN_CONFIRMED"
+  }
+]

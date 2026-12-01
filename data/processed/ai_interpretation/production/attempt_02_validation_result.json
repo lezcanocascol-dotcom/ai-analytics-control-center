@@ -1,0 +1,13 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "run_id: package metadata mismatch",
+    "Incident investigation coverage mismatch"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 6,
+  "numeric_errors": 0,
+  "valid_references": 66,
+  "invalid_references": 0,
+  "response_sha256": "cc219078dd8a369ab2f430fd87375a5810e0006d5fd32c52290b1a2ef508825c"
+}

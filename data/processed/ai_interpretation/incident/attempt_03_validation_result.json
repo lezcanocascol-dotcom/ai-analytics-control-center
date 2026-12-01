@@ -1,0 +1,15 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "Numerical prose outside typed claims",
+    "Numerical prose outside typed claims",
+    "Numerical prose outside typed claims",
+    "Numerical prose outside typed claims"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 17,
+  "numeric_errors": 0,
+  "valid_references": 52,
+  "invalid_references": 0,
+  "response_sha256": "59887749bfb98b5337daf75f34a731f54e6d3ef7f101ae7f7642d6d63e3bf59b"
+}

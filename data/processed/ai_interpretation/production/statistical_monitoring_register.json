@@ -1,0 +1,634 @@
+[
+  {
+    "signal_id": "d7939002779d867bc709",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {},
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "08015f917d2b254022d6",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {},
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "b8df6fdbd331471ab4c0",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {},
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e1d85407940c2b3578ac",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {},
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "5975ce55c08d81a45900",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "channel": "Paid Social"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e61bfe825cd77edbf5b8",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "channel": "Paid Social"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "816cb575c1958b569072",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {
+      "channel": "Paid Social"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "77897b3c2f1ef5c33f46",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "channel": "Paid Social"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e7266e433679149acbe8",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "603ecfa8aa1ff116a2e9",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "a50de014bc53eb0f1119",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "0eea87c219c81a2849d8",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "66a0761f47107423057b",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "040f6819407a7d695c39",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "1cd1eb8092509cea47a2",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "5b38386d5fe9d3f137c9",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "b0036421211e63b43876",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e4908a410cd785f09130",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "ES",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "bdc4de82c3ae11ce39a9",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "4eed3a4df8c59bc38e61",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "21d171d2123da9f7b84a",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "655166aa9550f6353790",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "NL",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "5b7d2fc56503a4688886",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "NL",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "d4af5caa19c86a4a3b24",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "NL",
+      "device": "tablet"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "40b4176cef00e1e6301d",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "7b839727ab72a18a55ef",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e57681121fbfff122923",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "fd67ebb54774954a828f",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "dbf3161cac5fe8587fc5",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "7645f0047364ea4e4ad5",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "NL",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "34cf82a9227188411c78",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "NL",
+      "device": "tablet"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "b855eb8ae736913b0d5c",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "696db4a11e225ff76307",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "36357193e6073e0bc400",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "b8c6f64305c7473f12a7",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "6ddb49659800a208eab5",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "b1bebc351787dd4afebf",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "1183690a968975e1191f",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "2cb697610302d16603db",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "NL",
+      "device": "tablet"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "028796aaebded193fe97",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "DE",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "af2a75823c0aa2751f57",
+    "kpi_id": "ctr",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "ES",
+      "device": "tablet"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "3fbe1b75c67c6ae44544",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "86628d7d0a2ab3836693",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "5638a8cbbec3e7bba41a",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "FR",
+      "device": "tablet"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "4fb36354842e2b4c57b0",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "NL",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "8183cc408da9a97f64c7",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0203",
+      "country": "NL",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "598edb2b71beecaa8462",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {},
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "ff9a32c218bbdfd7a13a",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "channel": "Paid Search"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "8d8cedb7f96c2d0b4411",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "channel": "Referral"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "c856ab8eff0b76a62c8e",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0101"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "55c99babd0112e3c34ca",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0102"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "2cb606decc1058cb4109",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0200"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "18acb15e8eaa17d64c19",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0203"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e7056093dc58f763e0c2",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0400"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "e405c6a33f86c00da2ee",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0503"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "950b7b6b9e2c792f6c4f",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0602"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "9ba7ab3223bfc9e14cba",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0603"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2026-03-31"
+  },
+  {
+    "signal_id": "745a5d8383ca724dfa7f",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "country": "DE"
+    },
+    "disposition": "MONITORING",
+    "date": "2026-03-31"
+  }
+]

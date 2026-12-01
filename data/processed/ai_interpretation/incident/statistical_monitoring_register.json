@@ -1,0 +1,640 @@
+[
+  {
+    "signal_id": "1df9d0a91c00f231012f",
+    "kpi_id": "spend",
+    "source": "google_ads_daily+meta_ads_daily",
+    "segment": {},
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "5d3506fe0d4861ccd4fb",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {},
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "578d7806ee13d385e190",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "channel": "Display"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "dcf46fd71a022ada5405",
+    "kpi_id": "cpc",
+    "source": "google_ads_daily",
+    "segment": {
+      "channel": "Paid Search"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "5d3bcf9b4b414276931f",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "channel": "Paid Search"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "7814873e0f127cfcc380",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0101"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "163c06f5e6843ad9d5fb",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0600"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "0b0a6d838da023237f9e",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0601"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "3a526129ca4e343a5c71",
+    "kpi_id": "cpa",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0100",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "89123639c9d638e8eabd",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0100",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "6d9505fee4aca1e93766",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0100",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "10d7dd597b145df3f73c",
+    "kpi_id": "cpc",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0101",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "8bc59da5596b3fb96b8e",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0101",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "771e454b3fac441ec5ff",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0101",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "b6cfaa7945ddf793f9ef",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0101",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "e1dff70347993ac37117",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0101",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "48cbe3b408601e548ed6",
+    "kpi_id": "cpc",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0102",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "3a3871ba465179c51a2c",
+    "kpi_id": "platform_roas",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0102",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "56f3fe7fbd15966cdab2",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0102",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "094457d75b2080471259",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0102",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "b2f49339316923e78fe6",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0600",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "38e160dae5bffa4f397b",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0600",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "8ea66a16690eb55116b4",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0600",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "2cf5e6c12a9e46032101",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0601",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "b68a174f07e9a0d82134",
+    "kpi_id": "cpa",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0601",
+      "country": "ES",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "1f425a7a3b56ab0b2ebe",
+    "kpi_id": "cpc",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0601",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "a8668d521eafefc74d4f",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0601",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "93ec52db38aad89497bb",
+    "kpi_id": "cpa",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0602",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "0f5530a5e18760082875",
+    "kpi_id": "platform_roas",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0602",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "ec18764df777be892fe9",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0602",
+      "country": "DE",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "1473a09bc8a8e7689e61",
+    "kpi_id": "spend",
+    "source": "google_ads_daily",
+    "segment": {
+      "campaign": "C0602",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "8e40736faff26b1c27c6",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "dad540820ed4094abb0a",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "b28f6c2426727ce82d96",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "0d1c4373abedaf0adc7a",
+    "kpi_id": "conversions",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "af914e02c56f17f08111",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "9d4c4357d51ed6e79fc0",
+    "kpi_id": "platform_roas",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "847d7410b5fd57473c2c",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0200",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "3c82e5b061999d333333",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "ccfc88a9052f2942a06d",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "364896c7f5ca62dc113f",
+    "kpi_id": "cpa",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "7705c84236619e2fe487",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "2344a1095ff7222e2eac",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "bdb9d99215909e5b3336",
+    "kpi_id": "cpc",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "95a55a6063caa87ecdf9",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "361edb8e1a43164bbc77",
+    "kpi_id": "spend",
+    "source": "meta_ads_daily",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "4ca9036ad4473d938e9e",
+    "kpi_id": "sessions",
+    "source": "ga4_daily",
+    "segment": {
+      "campaign": "C0100",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "0650bc2dbd5a1259d3eb",
+    "kpi_id": "sessions",
+    "source": "ga4_daily",
+    "segment": {
+      "campaign": "C0201",
+      "country": "FR",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "192990ccec12884c54d1",
+    "kpi_id": "sessions",
+    "source": "ga4_daily",
+    "segment": {
+      "campaign": "C0302",
+      "country": "DE",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "6bea66f740801f4c5af1",
+    "kpi_id": "sessions",
+    "source": "ga4_daily",
+    "segment": {
+      "campaign": "C0400",
+      "country": "ES",
+      "device": "mobile"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "4632322a8209094b45f8",
+    "kpi_id": "sessions",
+    "source": "ga4_daily",
+    "segment": {
+      "campaign": "C0500",
+      "country": "FR",
+      "device": "desktop"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "62af75c44e3f5e2bc745",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0100"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "2b5a40345c853c7a59cd",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "campaign": "C0102"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "55369c87575e71b3b12d",
+    "kpi_id": "revenue",
+    "source": "crm_subscriptions",
+    "segment": {
+      "country": "ES"
+    },
+    "disposition": "CANDIDATE",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "bdb34ed188b02efce7a7",
+    "kpi_id": "ga4_events_per_signup",
+    "source": "ga4_daily+crm_subscriptions",
+    "segment": {
+      "campaign": "C0202",
+      "country": "FR"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  },
+  {
+    "signal_id": "112611121c8d559e8fe6",
+    "kpi_id": "ga4_events_per_signup",
+    "source": "ga4_daily+crm_subscriptions",
+    "segment": {
+      "campaign": "C0602",
+      "country": "FR"
+    },
+    "disposition": "MONITORING",
+    "date": "2027-12-14"
+  }
+]

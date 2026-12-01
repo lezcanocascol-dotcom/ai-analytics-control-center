@@ -1,0 +1,56 @@
+{
+  "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+  "errors": [],
+  "schema_compliant": true,
+  "numeric_claims": 11,
+  "numeric_errors": 0,
+  "valid_references": 43,
+  "invalid_references": 0,
+  "previous_attempts": {
+    "attempt_01_model_response.txt": {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "limitations: wrong reference type or not declared",
+        "Missing limitations",
+        "Numerical prose outside typed claims",
+        "Numerical prose outside typed claims"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 29,
+      "numeric_errors": 0,
+      "valid_references": 74,
+      "invalid_references": 0,
+      "response_sha256": "92af2027dee5dba60e0eeb22d36277d741950ee518bcf96f9bdd2915415b67b4"
+    },
+    "attempt_02_model_response.txt": {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "unavailable_metrics: wrong reference type or not declared"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 6,
+      "numeric_errors": 0,
+      "valid_references": 33,
+      "invalid_references": 0,
+      "response_sha256": "166ae715bf0bb4a3d97eda9b2ac12f713dcdbed63073d1a60b3ae2007f145531"
+    },
+    "attempt_03_model_response.txt": {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "Numerical prose outside typed claims",
+        "Numerical prose outside typed claims",
+        "Numerical prose outside typed claims",
+        "Numerical prose outside typed claims"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 17,
+      "numeric_errors": 0,
+      "valid_references": 52,
+      "invalid_references": 0,
+      "response_sha256": "59887749bfb98b5337daf75f34a731f54e6d3ef7f101ae7f7642d6d63e3bf59b"
+    }
+  },
+  "response_sha256": "6f1ddec8d684ed8c8e4c5560f13966be501b4c806c4d1c7d86b72eef045f0586",
+  "validation_seconds": 0.0034,
+  "human_rubric_status": "PENDING_INDEPENDENT_HUMAN_REVIEW"
+}

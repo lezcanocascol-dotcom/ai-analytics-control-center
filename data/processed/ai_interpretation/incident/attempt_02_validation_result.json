@@ -1,0 +1,12 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "unavailable_metrics: wrong reference type or not declared"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 6,
+  "numeric_errors": 0,
+  "valid_references": 33,
+  "invalid_references": 0,
+  "response_sha256": "166ae715bf0bb4a3d97eda9b2ac12f713dcdbed63073d1a60b3ae2007f145531"
+}

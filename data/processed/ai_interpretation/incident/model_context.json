@@ -1,0 +1,742 @@
+{
+  "analysis_id": "A-5b23a6a38fe6a99c",
+  "run_id": "5b23a6a38fe6a99c",
+  "scenario": "incident",
+  "analysis_date": "2027-12-14",
+  "mode": "marketing_analysis",
+  "evidence": [
+    {
+      "evidence_id": "L-SYN",
+      "kind": "limitation",
+      "source": "phase06",
+      "status": "LIMITATION",
+      "limitations": [
+        "Synthetic data. This run supports explanation and supervised demonstration, not causal inference or external validity."
+      ]
+    },
+    {
+      "evidence_id": "L-MET",
+      "kind": "limitation",
+      "source": "phase06",
+      "status": "LIMITATION",
+      "limitations": [
+        "Advertising conversion value is not CRM revenue. Key events are not evidence of converted sessions. Zero, null and unavailable are different states."
+      ]
+    },
+    {
+      "evidence_id": "L-V3",
+      "kind": "limitation",
+      "source": "phase06",
+      "status": "LIMITATION",
+      "limitations": [
+        "Detector v3 is experimental with low held-out protocol precision. Detected and prioritized cases are not human-confirmed."
+      ]
+    },
+    {
+      "evidence_id": "K-spend",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 3875.24,
+      "previous_value": 3408.57,
+      "absolute_change": 466.67,
+      "percentage_change": 0.1369107866,
+      "unit": "EUR",
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 3408.57,
+          "absolute_change": 466.67,
+          "percentage_change": 0.1369107866,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 2963.99,
+          "absolute_change": 911.25,
+          "percentage_change": 0.3074403085,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-conversions",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "conversions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 433.0,
+      "previous_value": 395.0,
+      "absolute_change": 38.0,
+      "percentage_change": 0.0962025316,
+      "unit": "count",
+      "limitations": [
+        "Platform-attributed; conversion value is not CRM revenue."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 395.0,
+          "absolute_change": 38.0,
+          "percentage_change": 0.0962025316,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 411.0,
+          "absolute_change": 22.0,
+          "percentage_change": 0.0535279805,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-ctr",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "ctr",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.0429219776,
+      "previous_value": 0.0424410192,
+      "absolute_change": 0.0004809584,
+      "percentage_change": 0.0113323954,
+      "unit": "ratio",
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.0424410192,
+          "absolute_change": 0.0004809584,
+          "percentage_change": 0.0113323954,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.0415183867,
+          "absolute_change": 0.0014035909,
+          "percentage_change": 0.033806489,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-cpc",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "cpc",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 1.0897750281,
+      "previous_value": 1.0105455084,
+      "absolute_change": 0.0792295197,
+      "percentage_change": 0.0784027231,
+      "unit": "EUR",
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 1.0105455084,
+          "absolute_change": 0.0792295197,
+          "percentage_change": 0.0784027231,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.9623344156,
+          "absolute_change": 0.1274406125,
+          "percentage_change": 0.1324286137,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-cpa",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "cpa",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 8.9497459584,
+      "previous_value": 8.6292911392,
+      "absolute_change": 0.3204548192,
+      "percentage_change": 0.0371357061,
+      "unit": "EUR",
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 8.6292911392,
+          "absolute_change": 0.3204548192,
+          "percentage_change": 0.0371357061,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 7.2116545012,
+          "absolute_change": 1.7380914572,
+          "percentage_change": 0.2410114707,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-platform_roas",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily",
+      "kpi_id": "platform_roas",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 2.6816403629,
+      "previous_value": 2.7812249712,
+      "absolute_change": -0.0995846083,
+      "percentage_change": -0.0358060241,
+      "unit": "ratio",
+      "limitations": [
+        "Recomputed from platform operands; attributed value does not equal CRM revenue."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 2.7812249712,
+          "absolute_change": -0.0995846083,
+          "percentage_change": -0.0358060241,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 3.3279464506,
+          "absolute_change": -0.6463060876,
+          "percentage_change": -0.1942056753,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-sessions",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "sessions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 20446.0,
+      "previous_value": 19920.0,
+      "absolute_change": 526.0,
+      "percentage_change": 0.0264056225,
+      "unit": "count",
+      "limitations": [
+        ""
+      ],
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 19920.0,
+          "absolute_change": 526.0,
+          "percentage_change": 0.0264056225,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 19741.0,
+          "absolute_change": 705.0,
+          "percentage_change": 0.0357124766,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-key_events",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "key_events",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 1421.0,
+      "previous_value": 1396.0,
+      "absolute_change": 25.0,
+      "percentage_change": 0.0179083095,
+      "unit": "count",
+      "limitations": [
+        ""
+      ],
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 1396.0,
+          "absolute_change": 25.0,
+          "percentage_change": 0.0179083095,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 1165.0,
+          "absolute_change": 256.0,
+          "percentage_change": 0.2197424893,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-engagement_rate",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "engagement_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.6082363298,
+      "previous_value": 0.6057228916,
+      "absolute_change": 0.0025134383,
+      "percentage_change": 0.0041494854,
+      "unit": "ratio",
+      "limitations": [
+        ""
+      ],
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.6057228916,
+          "absolute_change": 0.0025134383,
+          "percentage_change": 0.0041494854,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.6157742769,
+          "absolute_change": -0.007537947,
+          "percentage_change": -0.0122414127,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-session_conversion_rate",
+      "kind": "kpi",
+      "source": "ga4_daily",
+      "kpi_id": "session_conversion_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "UNAVAILABLE",
+      "unit": "ratio",
+      "limitations": [
+        "No session-level conversion flag or independently identified converted sessions in the export.",
+        "No session-level conversion flag or independently identified converted sessions in the export."
+      ],
+      "data_quality_status": {
+        "ga4_daily": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        },
+        "WOW": {
+          "previous_value": null,
+          "absolute_change": null,
+          "percentage_change": null,
+          "previous_status": "UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-revenue",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "revenue",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 7827.72,
+      "previous_value": 9834.0,
+      "absolute_change": -2006.28,
+      "percentage_change": -0.2040146431,
+      "unit": "EUR",
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 9834.0,
+          "absolute_change": -2006.28,
+          "percentage_change": -0.2040146431,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 8298.0,
+          "absolute_change": -470.28,
+          "percentage_change": -0.0566738973,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-new_customers",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "new_customers",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 310.0,
+      "previous_value": 315.0,
+      "absolute_change": -5.0,
+      "percentage_change": -0.0158730159,
+      "unit": "count",
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 315.0,
+          "absolute_change": -5.0,
+          "percentage_change": -0.0158730159,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 248.0,
+          "absolute_change": 62.0,
+          "percentage_change": 0.25,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-new_subscriptions",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "new_subscriptions",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 310.0,
+      "previous_value": 315.0,
+      "absolute_change": -5.0,
+      "percentage_change": -0.0158730159,
+      "unit": "count",
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 315.0,
+          "absolute_change": -5.0,
+          "percentage_change": -0.0158730159,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 248.0,
+          "absolute_change": 62.0,
+          "percentage_change": 0.25,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-renewals",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "renewals",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 198.0,
+      "previous_value": 188.0,
+      "absolute_change": 10.0,
+      "percentage_change": 0.0531914894,
+      "unit": "count",
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 188.0,
+          "absolute_change": 10.0,
+          "percentage_change": 0.0531914894,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 192.0,
+          "absolute_change": 6.0,
+          "percentage_change": 0.03125,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-cancellations",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "cancellations",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 23.0,
+      "previous_value": 30.0,
+      "absolute_change": -7.0,
+      "percentage_change": -0.2333333333,
+      "unit": "count",
+      "limitations": [
+        "One synthetic subscription per signup; attributed to acquisition campaign, not device."
+      ],
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 30.0,
+          "absolute_change": -7.0,
+          "percentage_change": -0.2333333333,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 28.0,
+          "absolute_change": -5.0,
+          "percentage_change": -0.1785714286,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-churn_rate",
+      "kind": "kpi",
+      "source": "crm_subscriptions",
+      "kpi_id": "churn_rate",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 0.002209414,
+      "previous_value": 0.002962963,
+      "absolute_change": -0.0007535489,
+      "percentage_change": -0.2543227666,
+      "unit": "ratio",
+      "limitations": [
+        "Cancellations from the opening cohort divided by opening active customers. Excludes same-window signups."
+      ],
+      "data_quality_status": {
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 0.002962963,
+          "absolute_change": -0.0007535489,
+          "percentage_change": -0.2543227666,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 0.0032040279,
+          "absolute_change": -0.0009946139,
+          "percentage_change": -0.3104261013,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "K-cac",
+      "kind": "kpi",
+      "source": "google_ads_daily+meta_ads_daily+crm_subscriptions",
+      "kpi_id": "cac",
+      "segment": {
+        "scope": "ALL"
+      },
+      "status": "AVAILABLE",
+      "current_value": 30.7558730159,
+      "previous_value": 24.3469285714,
+      "absolute_change": 6.4089444444,
+      "percentage_change": 0.2632342074,
+      "unit": "EUR",
+      "limitations": [
+        "Paid acquisition spend divided by CRM signups attributed to the same paid campaign/date/country. Not incremental or fully loaded CAC."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED",
+        "meta_ads_daily": "PASSED",
+        "crm_subscriptions": "PASSED"
+      },
+      "comparisons": {
+        "DOD": {
+          "previous_value": 24.3469285714,
+          "absolute_change": 6.4089444444,
+          "percentage_change": 0.2632342074,
+          "previous_status": "AVAILABLE"
+        },
+        "WOW": {
+          "previous_value": 26.9453636364,
+          "absolute_change": 3.8105093795,
+          "percentage_change": 0.1414161423,
+          "previous_status": "AVAILABLE"
+        }
+      }
+    },
+    {
+      "evidence_id": "I-INDEX",
+      "kind": "queue_index",
+      "source": "detector_v3",
+      "status": "AVAILABLE",
+      "current_value": 34,
+      "limitations": [
+        "Full critical queue retained locally, with only a short sample sent to the model. Prioritized does not mean confirmed."
+      ],
+      "critical_count": 34
+    },
+    {
+      "evidence_id": "I1",
+      "kind": "incident",
+      "source": "google_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "campaign": "C0101"
+      },
+      "status": "AVAILABLE",
+      "current_value": 415.71,
+      "previous_value": 279.71,
+      "expected_value": 267.635,
+      "absolute_change": 148.075,
+      "percentage_change": 0.5532721803949409,
+      "historical_sample_size": 28,
+      "business_impact": 138.99,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 1.0,
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED"
+      },
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2027-12-13",
+        "business_rule": false,
+        "band_crossing": true,
+        "persistent": true
+      }
+    },
+    {
+      "evidence_id": "I2",
+      "kind": "incident",
+      "source": "google_ads_daily",
+      "kpi_id": "spend",
+      "status": "AVAILABLE",
+      "current_value": 2095.29,
+      "previous_value": 1709.52,
+      "expected_value": 1459.3,
+      "absolute_change": 635.99,
+      "percentage_change": 0.43581854313712054,
+      "historical_sample_size": 28,
+      "business_impact": 670.825,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.9995302755,
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED"
+      },
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2027-12-13",
+        "business_rule": false,
+        "band_crossing": true,
+        "persistent": true
+      }
+    },
+    {
+      "evidence_id": "I3",
+      "kind": "incident",
+      "source": "google_ads_daily",
+      "kpi_id": "spend",
+      "segment": {
+        "campaign": "C0102",
+        "country": "FR",
+        "device": "mobile"
+      },
+      "status": "AVAILABLE",
+      "current_value": 82.13,
+      "previous_value": 45.9,
+      "expected_value": 33.125,
+      "absolute_change": 49.004999999999995,
+      "percentage_change": 1.4793962264150942,
+      "historical_sample_size": 28,
+      "business_impact": 44.005,
+      "incident_severity": "CRITICAL",
+      "incident_priority": 0.9286204247,
+      "limitations": [
+        "Changes are versus the prior expectation, not the previous day. Impact is a proxy, not realized financial loss."
+      ],
+      "data_quality_status": {
+        "google_ads_daily": "PASSED"
+      },
+      "statistical_evidence": {
+        "method": "seasonal_mad",
+        "history_last": "2027-12-13",
+        "business_rule": false,
+        "band_crossing": true,
+        "persistent": true
+      }
+    }
+  ]
+}

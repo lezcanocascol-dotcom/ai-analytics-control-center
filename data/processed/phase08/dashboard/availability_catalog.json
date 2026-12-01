@@ -1,0 +1,2394 @@
+{
+  "schema_version": 1,
+  "dimensions": [
+    "analysis_date",
+    "scenario",
+    "source",
+    "channel",
+    "campaign",
+    "country",
+    "device",
+    "kpi_id",
+    "severity",
+    "current_status",
+    "run_id"
+  ],
+  "runs": [
+    {
+      "analysis_date": "2026-03-31",
+      "scenario": "production",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "reporting_mode": "daily"
+    },
+    {
+      "analysis_date": "2026-03-31",
+      "scenario": "baseline",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "reporting_mode": "daily"
+    },
+    {
+      "analysis_date": "2027-12-14",
+      "scenario": "incident",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "reporting_mode": "daily"
+    },
+    {
+      "analysis_date": "2026-03-15",
+      "scenario": "production",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "reporting_mode": "daily"
+    },
+    {
+      "analysis_date": "2026-03-29",
+      "scenario": "baseline",
+      "run_id": "805256e24432591e08e1-r0001",
+      "reporting_mode": "weekly"
+    }
+  ],
+  "availability": [
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "impressions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "impressions",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "impressions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "clicks",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "clicks",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "clicks",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "spend",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "spend",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "spend",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "conversions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "conversions",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "conversions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "ctr",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "ctr",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "ctr",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpc",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpc",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpc",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpm",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpm",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpm",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpa",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpa",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cpa",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "users",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "sessions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "engaged_sessions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "key_events",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "engagement_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "events_per_session",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "session_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10); No session-level conversion flag or independently identified converted sessions in the export."
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "revenue",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "new_customers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "new_subscriptions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "renewals",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cancellations",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "active_subscribers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "mrr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "arpu",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "churn_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cac",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cac",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-31",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "kpi_id": "cac",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "impressions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "impressions",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "impressions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "clicks",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "clicks",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "clicks",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "spend",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "spend",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "spend",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "conversions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "conversions",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "conversions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "ctr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "ctr",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "ctr",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpc",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpc",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpc",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpm",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpm",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpm",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpa",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpa",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cpa",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "users",
+      "scope": "ALL",
+      "status": "NOT_APPLICABLE",
+      "reason": "Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated."
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "sessions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "engaged_sessions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "key_events",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "engagement_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "events_per_session",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "session_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "No session-level conversion flag or independently identified converted sessions in the export."
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "revenue",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "new_customers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "new_subscriptions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "renewals",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cancellations",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "active_subscribers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "mrr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "arpu",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "churn_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cac",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cac",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-31",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "kpi_id": "cac",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "impressions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "impressions",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "impressions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "clicks",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "clicks",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "clicks",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "spend",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "spend",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "spend",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "conversions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "conversions",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "conversions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "ctr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "ctr",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "ctr",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpc",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpc",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpc",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpm",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpm",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpm",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpa",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpa",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cpa",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "users",
+      "scope": "ALL",
+      "status": "NOT_APPLICABLE",
+      "reason": "Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated."
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "sessions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "engaged_sessions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "key_events",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "engagement_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "events_per_session",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "session_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "No session-level conversion flag or independently identified converted sessions in the export."
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "revenue",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "new_customers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "new_subscriptions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "renewals",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cancellations",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "active_subscribers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "mrr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "arpu",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "churn_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cac",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cac",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "incident",
+      "analysis_date": "2027-12-14",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "kpi_id": "cac",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "impressions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "impressions",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "impressions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "clicks",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "clicks",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "clicks",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "spend",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "spend",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "spend",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "conversions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "conversions",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "conversions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "ctr",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "ctr",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "ctr",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpc",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpc",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpc",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpm",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpm",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpm",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpa",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpa",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cpa",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "users",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "sessions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "engaged_sessions",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "key_events",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "engagement_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "events_per_session",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "session_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "ga4_daily: FAILED (DQ04; DQ10); No session-level conversion flag or independently identified converted sessions in the export."
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "revenue",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "new_customers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "new_subscriptions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "renewals",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cancellations",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "active_subscribers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "mrr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "arpu",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "churn_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cac",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cac",
+      "scope": "google_ads_daily",
+      "status": "UNAVAILABLE",
+      "reason": "google_ads_daily: FAILED (DQ03; DQ18)"
+    },
+    {
+      "scenario": "production",
+      "analysis_date": "2026-03-15",
+      "run_id": "22bcbe814a394e067f30-r0001",
+      "kpi_id": "cac",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "impressions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "impressions",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "impressions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "clicks",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "clicks",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "clicks",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "spend",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "spend",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "spend",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "conversions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "conversions",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "conversions",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "conversion_value",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "ctr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "ctr",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "ctr",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpc",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpc",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpc",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpm",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpm",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpm",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpa",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpa",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cpa",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "ad_conversion_rate",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "platform_roas",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "users",
+      "scope": "ALL",
+      "status": "NOT_APPLICABLE",
+      "reason": "Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated."
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "sessions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "engaged_sessions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "key_events",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "engagement_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "events_per_session",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "session_conversion_rate",
+      "scope": "ALL",
+      "status": "UNAVAILABLE",
+      "reason": "No session-level conversion flag or independently identified converted sessions in the export."
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "revenue",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "new_customers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "new_subscriptions",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "renewals",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cancellations",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "active_subscribers",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "mrr",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "arpu",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "churn_rate",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cac",
+      "scope": "ALL",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cac",
+      "scope": "google_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    },
+    {
+      "scenario": "baseline",
+      "analysis_date": "2026-03-29",
+      "run_id": "805256e24432591e08e1-r0001",
+      "kpi_id": "cac",
+      "scope": "meta_ads_daily",
+      "status": "AVAILABLE",
+      "reason": ""
+    }
+  ],
+  "notes": [
+    "Null dimension means not exposed at that grain; no imputations.",
+    "incident is experimental evaluation data; never combine scenario totals."
+  ]
+}

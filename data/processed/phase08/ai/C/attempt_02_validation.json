@@ -1,0 +1,20 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "Unavailable KPI cited as verified performance"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 14,
+  "numeric_errors": 0,
+  "valid_references": 45,
+  "invalid_references": 0,
+  "ordinal": 2,
+  "state": "RETRY_AVAILABLE",
+  "simulation_fixture": false,
+  "response_sha256": "e80ec8d1ffe88e75eb25a572e2853d81400e38f1855afa9a9ac970cb9a4a5f1b",
+  "scenario": "incident",
+  "run_id": "3d83f159929639bb44ea-r0001",
+  "validation_seconds": 0.000835,
+  "delegation_wall_seconds": 31.256,
+  "human_semantic_review": "PENDING"
+}

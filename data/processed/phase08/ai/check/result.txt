@@ -1,0 +1,11 @@
+Prueba independiente completada: **SUCCESS**, código de salida 0. No se usó IA, no se envió correo ni se programó ninguna tarea, y la prueba escribió en una carpeta nueva.
+
+- Escenario: `incident`; fecha de análisis: `2027-12-14`.
+- Los ocho pasos ejecutados terminaron en `SUCCESS`: validación de entradas, calidad de datos, control de calidad, cálculo de KPI, detección híbrida, paquete de evidencia, generación del informe y registro de auditoría.
+- `audit.json` confirma `execution_status: SUCCESS`, sin errores ni advertencias; el estado de publicación es `HUMAN_REVIEW_REQUIRED`.
+- El HTML existe y no está vacío: `deliverables/report.html`.
+
+Carpeta del resultado: `/workspace/ce9b71bb-dd5a-42bf-bfe4-5dc6a01daa44/tasks/091de6e7-fb8a-4a4e-9a96-af804e37204d/.nod/runs/ad95139a-6ebe-4302-ae59-cf476e1ce994/incident-independent-test/e3ef716bb67e04ec6ea5/r0001`
+
+Auditoría: `/workspace/ce9b71bb-dd5a-42bf-bfe4-5dc6a01daa44/tasks/091de6e7-fb8a-4a4e-9a96-af804e37204d/.nod/runs/ad95139a-6ebe-4302-ae59-cf476e1ce994/incident-independent-test/e3ef716bb67e04ec6ea5/r0001/audit.json`  
+Informe HTML: `/workspace/ce9b71bb-dd5a-42bf-bfe4-5dc6a01daa44/tasks/091de6e7-fb8a-4a4e-9a96-af804e37204d/.nod/runs/ad95139a-6ebe-4302-ae59-cf476e1ce994/incident-independent-test/e3ef716bb67e04ec6ea5/r0001/deliverables/report.html`

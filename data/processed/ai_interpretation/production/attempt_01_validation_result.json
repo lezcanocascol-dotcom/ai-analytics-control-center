@@ -1,0 +1,12 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "Unterminated string starting at: line 1 column 7939 (char 7938)"
+  ],
+  "schema_compliant": false,
+  "numeric_claims": 0,
+  "numeric_errors": 0,
+  "valid_references": 0,
+  "invalid_references": 0,
+  "response_sha256": "f2243adf5251c8e1909d57dd8d0489c77e7640428f6b99784cc457d3cb47ea4d"
+}

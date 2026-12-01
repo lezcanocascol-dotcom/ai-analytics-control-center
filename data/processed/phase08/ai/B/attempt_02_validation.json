@@ -1,0 +1,18 @@
+{
+  "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+  "errors": [],
+  "schema_compliant": true,
+  "numeric_claims": 0,
+  "numeric_errors": 0,
+  "valid_references": 29,
+  "invalid_references": 0,
+  "ordinal": 2,
+  "state": "ACCEPTED_DRAFT",
+  "simulation_fixture": false,
+  "response_sha256": "ed80d22d1875038dace6fe1d0eb71afd87552e17134c2c5586a869d9f5002ef0",
+  "scenario": "baseline",
+  "run_id": "bb23c87235066ab5bf43-r0001",
+  "validation_seconds": 0.000652,
+  "delegation_wall_seconds": 24.885,
+  "human_semantic_review": "PENDING"
+}

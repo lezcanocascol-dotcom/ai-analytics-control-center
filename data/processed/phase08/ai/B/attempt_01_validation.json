@@ -1,0 +1,23 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "limitations: wrong reference type or not declared",
+    "executive_priorities: wrong reference type or not declared",
+    "Missing limitations",
+    "Unknown evidence reference"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 12,
+  "numeric_errors": 0,
+  "valid_references": 40,
+  "invalid_references": 1,
+  "ordinal": 1,
+  "state": "RETRY_AVAILABLE",
+  "simulation_fixture": false,
+  "response_sha256": "e9881a172467472ff4ac155b783a6a05dc1152990bfaf63993e9e31e819afad0",
+  "scenario": "baseline",
+  "run_id": "bb23c87235066ab5bf43-r0001",
+  "validation_seconds": 0.000795,
+  "delegation_wall_seconds": 24.517,
+  "human_semantic_review": "PENDING"
+}

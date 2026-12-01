@@ -1,0 +1,26 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "Finding reference not declared",
+    "Finding reference not declared",
+    "Hypothesis reference not declared",
+    "Hypothesis reference not declared",
+    "unavailable_metrics: wrong reference type or not declared",
+    "data_quality_warnings: wrong reference type or not declared",
+    "executive_priorities: wrong reference type or not declared"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 6,
+  "numeric_errors": 0,
+  "valid_references": 47,
+  "invalid_references": 0,
+  "ordinal": 2,
+  "state": "RETRY_AVAILABLE",
+  "simulation_fixture": false,
+  "response_sha256": "a2f7e7eeb913d1fca1f85fb1b6bf0847b7ebc5c4e6e362f4635b121eb6d1be83",
+  "scenario": "production",
+  "run_id": "66762d5cfb80e038fe56-r0001",
+  "validation_seconds": 0.001051,
+  "delegation_wall_seconds": 44.909,
+  "human_semantic_review": "PENDING"
+}

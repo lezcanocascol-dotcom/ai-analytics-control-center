@@ -1,0 +1,52 @@
+[
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "data_status": "PARTIAL_SUCCESS",
+    "release_status": "HUMAN_REVIEW_REQUIRED",
+    "critical_count": 17,
+    "summary": "Synthetic production snapshot, 2026-03-31 through 2026-03-31. Data status: PARTIAL_SUCCESS. 21 available KPI/scope records; 17 critical prioritized episodes overlap the period. None are human-confirmed."
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "data_status": "SUCCESS",
+    "release_status": "HUMAN_REVIEW_REQUIRED",
+    "critical_count": 36,
+    "summary": "Synthetic baseline snapshot, 2026-03-31 through 2026-03-31. Data status: SUCCESS. 50 available KPI/scope records; 36 critical prioritized episodes overlap the period. None are human-confirmed."
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "data_status": "SUCCESS",
+    "release_status": "HUMAN_REVIEW_REQUIRED",
+    "critical_count": 30,
+    "summary": "Synthetic incident snapshot, 2027-12-14 through 2027-12-14. Data status: SUCCESS. 50 available KPI/scope records; 30 critical prioritized episodes overlap the period. None are human-confirmed."
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "data_status": "PARTIAL_SUCCESS",
+    "release_status": "AI_VALIDATION_FAILED",
+    "critical_count": 3,
+    "summary": "Synthetic production snapshot, 2026-03-15 through 2026-03-15. Data status: PARTIAL_SUCCESS. 21 available KPI/scope records; 3 critical prioritized episodes overlap the period. None are human-confirmed."
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "data_status": "SUCCESS",
+    "release_status": "HUMAN_REVIEW_REQUIRED",
+    "critical_count": 195,
+    "summary": "Synthetic baseline snapshot, 2026-03-23 through 2026-03-29. Data status: SUCCESS. 50 available KPI/scope records; 195 critical prioritized episodes overlap the period. None are human-confirmed."
+  }
+]

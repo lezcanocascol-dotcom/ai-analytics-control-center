@@ -1,0 +1,53 @@
+scenario,run_id,quality_run_id,kpi_id,scope,period_start,period_end,numerator,denominator,value,status,reason,unit,period_completeness
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,impressions,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,impressions,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,impressions,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,count,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,clicks,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,clicks,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,clicks,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,count,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,spend,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,spend,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,spend,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,EUR,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversions,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversions,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversions,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,count,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversion_value,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversion_value,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversion_value,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,EUR,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ctr,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ctr,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ctr,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,ratio,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpc,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpc,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpc,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,EUR,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpm,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR per 1000,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpm,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR per 1000,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpm,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,EUR per 1000,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpa,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpa,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpa,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,EUR,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ad_conversion_rate,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ad_conversion_rate,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ad_conversion_rate,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,ratio,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,platform_roas,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,platform_roas,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,platform_roas,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,ratio,INCOMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,users,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,sessions,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,engaged_sessions,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,key_events,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10),count,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,engagement_rate,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,events_per_session,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10),ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,session_conversion_rate,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10); No session-level conversion flag or independently identified converted sessions in the export.,ratio,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,revenue,ALL,2026-01-01,2026-03-31,1838103.0000000000,,1838103.0000000000,AVAILABLE,,EUR,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,new_customers,ALL,2026-01-01,2026-03-31,54274.0000000000,,54274.0000000000,AVAILABLE,,count,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,new_subscriptions,ALL,2026-01-01,2026-03-31,54274.0000000000,,54274.0000000000,AVAILABLE,,count,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,renewals,ALL,2026-01-01,2026-03-31,43588.0000000000,,43588.0000000000,AVAILABLE,,count,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cancellations,ALL,2026-01-01,2026-03-31,5284.0000000000,,5284.0000000000,AVAILABLE,,count,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,active_subscribers,ALL,2026-01-01,2026-03-31,48990.0000000000,,48990.0000000000,AVAILABLE,,count,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,mrr,ALL,2026-01-01,2026-03-31,923445.0000000000,,923445.0000000000,AVAILABLE,,EUR,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,arpu,ALL,2026-01-01,2026-03-31,1838103.0000000000,54274.0000000000,33.8671002690,AVAILABLE,,EUR,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,churn_rate,ALL,2026-01-01,2026-03-31,0.0000000000,0.0000000000,,ZERO_DENOMINATOR,observed denominator is zero,ratio,COMPLETE
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cac,ALL,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cac,google_ads_daily,2026-01-01,2026-03-31,,,,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18),EUR,NOT_EVALUATED
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cac,meta_ads_daily,2026-01-01,2026-03-31,,,,INCOMPLETE_PERIOD,source has a documented coverage gap in this window,EUR,INCOMPLETE

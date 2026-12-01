@@ -1,0 +1,15 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "limitations: wrong reference type or not declared",
+    "Missing limitations",
+    "Numerical prose outside typed claims",
+    "Numerical prose outside typed claims"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 29,
+  "numeric_errors": 0,
+  "valid_references": 74,
+  "invalid_references": 0,
+  "response_sha256": "92af2027dee5dba60e0eeb22d36277d741950ee518bcf96f9bdd2915415b67b4"
+}

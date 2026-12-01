@@ -1,0 +1,92 @@
+[
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+    "errors": [],
+    "schema_compliant": true,
+    "numeric_claims": 8,
+    "numeric_errors": 0,
+    "valid_references": 32,
+    "invalid_references": 0,
+    "ordinal": 1,
+    "state": "ACCEPTED_DRAFT",
+    "simulation_fixture": false,
+    "response_sha256": "457dfc16069089ad94abb8c4e87fdf5efe748128668dc725b7289544d4a2fcfb"
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "status": "PENDING_REVIEW",
+    "errors": [
+      "Expecting value: line 1 column 15 (char 14)"
+    ],
+    "schema_compliant": false,
+    "numeric_claims": 0,
+    "numeric_errors": 0,
+    "valid_references": 0,
+    "invalid_references": 0,
+    "ordinal": 1,
+    "state": "RETRY_AVAILABLE",
+    "simulation_fixture": true,
+    "response_sha256": "47d0d0186960a26c4100ea71a8e592a25f8dcf35b8216a6f6e41c5a6801b8e90"
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "status": "PENDING_REVIEW",
+    "errors": [
+      "$.analysis_date: required",
+      "$.data_quality_warnings: required",
+      "$.executive_priorities: required",
+      "$.executive_summary: required",
+      "$.human_review_required: required",
+      "$.hypotheses: required",
+      "$.incident_investigations: required",
+      "$.limitations: required",
+      "$.mode: required",
+      "$.recommended_actions: required",
+      "$.referenced_evidence: required",
+      "$.run_id: required",
+      "$.scenario: required",
+      "$.unavailable_metrics: required",
+      "$.unresolved_questions: required",
+      "$.verified_findings: required",
+      "$.simulation: unexpected"
+    ],
+    "schema_compliant": false,
+    "numeric_claims": 0,
+    "numeric_errors": 0,
+    "valid_references": 0,
+    "invalid_references": 0,
+    "ordinal": 2,
+    "state": "RETRY_AVAILABLE",
+    "simulation_fixture": true,
+    "response_sha256": "da314fc1de0e8032c6d60d0cc6f9a20fdaa9346a32dded8001fe14601dd3f7e3"
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "status": "PENDING_REVIEW",
+    "errors": [
+      "Expecting value: line 1 column 15 (char 14)"
+    ],
+    "schema_compliant": false,
+    "numeric_claims": 0,
+    "numeric_errors": 0,
+    "valid_references": 0,
+    "invalid_references": 0,
+    "ordinal": 3,
+    "state": "FALLBACK",
+    "simulation_fixture": true,
+    "response_sha256": "47d0d0186960a26c4100ea71a8e592a25f8dcf35b8216a6f6e41c5a6801b8e90"
+  }
+]

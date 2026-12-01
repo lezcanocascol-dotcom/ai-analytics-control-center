@@ -1,0 +1,452 @@
+[
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "input_validation",
+    "status": "SUCCESS",
+    "seconds": 1.132625
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "data_quality",
+    "status": "SUCCESS",
+    "seconds": 4.241311
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "quality_gate",
+    "status": "SUCCESS",
+    "seconds": 3.5e-05
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "kpi_calculation",
+    "status": "SUCCESS",
+    "seconds": 6.635594
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "hybrid_detection",
+    "status": "SUCCESS",
+    "seconds": 3.899116
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "evidence_package",
+    "status": "SUCCESS",
+    "seconds": 0.365308
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "report_generation",
+    "status": "SUCCESS",
+    "seconds": 0.081027
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "step": "audit_logging",
+    "status": "SUCCESS",
+    "seconds": 0.050191
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "input_validation",
+    "status": "SUCCESS",
+    "seconds": 1.102292
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "data_quality",
+    "status": "SUCCESS",
+    "seconds": 4.091701
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "quality_gate",
+    "status": "SUCCESS",
+    "seconds": 1.6e-05
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "kpi_calculation",
+    "status": "SUCCESS",
+    "seconds": 10.056874
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "hybrid_detection",
+    "status": "SUCCESS",
+    "seconds": 15.565209
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "evidence_package",
+    "status": "SUCCESS",
+    "seconds": 0.299703
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "report_generation",
+    "status": "SUCCESS",
+    "seconds": 0.095212
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "audit_logging",
+    "status": "SUCCESS",
+    "seconds": 0.15117
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_output_validation",
+    "status": "SUCCESS",
+    "seconds": 0.001519
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_interpretation",
+    "status": "EXTERNAL_NOD_RESPONSE_RECEIVED",
+    "seconds": null
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "step": "report_generation_after_ai",
+    "status": "SUCCESS",
+    "seconds": 0.090494
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "input_validation",
+    "status": "SUCCESS",
+    "seconds": 0.509126
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "data_quality",
+    "status": "SUCCESS",
+    "seconds": 0.85735
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "quality_gate",
+    "status": "SUCCESS",
+    "seconds": 1.1e-05
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "kpi_calculation",
+    "status": "SUCCESS",
+    "seconds": 3.183123
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "hybrid_detection",
+    "status": "SUCCESS",
+    "seconds": 2.965343
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "evidence_package",
+    "status": "SUCCESS",
+    "seconds": 0.28021
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "report_generation",
+    "status": "SUCCESS",
+    "seconds": 0.075581
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "step": "audit_logging",
+    "status": "SUCCESS",
+    "seconds": 0.022549
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "input_validation",
+    "status": "SUCCESS",
+    "seconds": 1.112941
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "data_quality",
+    "status": "SUCCESS",
+    "seconds": 3.309995
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "quality_gate",
+    "status": "SUCCESS",
+    "seconds": 1.4e-05
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "kpi_calculation",
+    "status": "SUCCESS",
+    "seconds": 4.831762
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "hybrid_detection",
+    "status": "SUCCESS",
+    "seconds": 2.951444
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "evidence_package",
+    "status": "SUCCESS",
+    "seconds": 0.3727
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "report_generation",
+    "status": "SUCCESS",
+    "seconds": 0.067038
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "audit_logging",
+    "status": "SUCCESS",
+    "seconds": 0.043967
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_output_validation",
+    "status": "SUCCESS",
+    "seconds": 0.001136
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_interpretation",
+    "status": "FIXTURE",
+    "seconds": null
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_output_validation",
+    "status": "SUCCESS",
+    "seconds": 0.001394
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_interpretation",
+    "status": "FIXTURE",
+    "seconds": null
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_output_validation",
+    "status": "SUCCESS",
+    "seconds": 0.002634
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "ai_interpretation",
+    "status": "FIXTURE",
+    "seconds": null
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "step": "report_generation_after_ai",
+    "status": "SUCCESS",
+    "seconds": 0.061397
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "input_validation",
+    "status": "SUCCESS",
+    "seconds": 1.172386
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "data_quality",
+    "status": "SUCCESS",
+    "seconds": 4.093661
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "quality_gate",
+    "status": "SUCCESS",
+    "seconds": 1.2e-05
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "kpi_calculation",
+    "status": "SUCCESS",
+    "seconds": 10.014565
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "hybrid_detection",
+    "status": "SUCCESS",
+    "seconds": 14.968062
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "evidence_package",
+    "status": "SUCCESS",
+    "seconds": 0.272628
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "report_generation",
+    "status": "SUCCESS",
+    "seconds": 0.258274
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "step": "audit_logging",
+    "status": "SUCCESS",
+    "seconds": 0.144741
+  }
+]

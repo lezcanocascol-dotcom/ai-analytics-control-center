@@ -1,0 +1,13 @@
+{
+  "status": "PENDING_REVIEW",
+  "errors": [
+    "executive_priorities: wrong reference type or not declared",
+    "Unknown evidence reference"
+  ],
+  "schema_compliant": true,
+  "numeric_claims": 18,
+  "numeric_errors": 0,
+  "valid_references": 48,
+  "invalid_references": 2,
+  "response_sha256": "4129fccd46b8f2854edb23c7c447028970c0dd8baf2ebc21ddbe7630771ef79b"
+}

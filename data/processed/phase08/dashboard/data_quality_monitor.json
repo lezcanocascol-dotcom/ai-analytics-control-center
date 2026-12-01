@@ -1,0 +1,324 @@
+[
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "source": "ga4_daily",
+    "state": "FAILED",
+    "input_rows": 90721,
+    "processed_rows": 0,
+    "issues": [
+      {
+        "issue_id": "c359d72c90f04a6c346c-000001",
+        "source": "ga4_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ04",
+        "affected_date": "2026-01-08",
+        "recommended_action": "Investigate all members of each duplicate key."
+      },
+      {
+        "issue_id": "c359d72c90f04a6c346c-000002",
+        "source": "ga4_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ04",
+        "affected_date": "2026-01-08",
+        "recommended_action": "Investigate all members of each duplicate key."
+      },
+      {
+        "issue_id": "c359d72c90f04a6c346c-000003",
+        "source": "ga4_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ10",
+        "affected_date": "2026-01-26",
+        "recommended_action": "Verify attribution mapping; do not guess an unknown UTM."
+      }
+    ]
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "source": "google_ads_daily",
+    "state": "FAILED",
+    "input_rows": 8592,
+    "processed_rows": 0,
+    "issues": [
+      {
+        "issue_id": "c359d72c90f04a6c346c-000004",
+        "source": "google_ads_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ03",
+        "affected_date": "2026-01-14",
+        "recommended_action": "Retrieve original field values; do not impute."
+      },
+      {
+        "issue_id": "c359d72c90f04a6c346c-000005",
+        "source": "google_ads_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ18",
+        "affected_date": "2026-03-15",
+        "recommended_action": "Block the source until daily coverage is restored."
+      }
+    ]
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "source": "meta_ads_daily",
+    "state": "PASSED_WITH_WARNINGS",
+    "input_rows": 8639,
+    "processed_rows": 8639,
+    "issues": [
+      {
+        "issue_id": "c359d72c90f04a6c346c-000006",
+        "source": "meta_ads_daily",
+        "severity": "WARNING",
+        "rule_id": "DQ17",
+        "affected_date": "2026-01-20",
+        "recommended_action": "Reload the affected date and combinations."
+      }
+    ]
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "production",
+    "run_id": "66762d5cfb80e038fe56-r0001",
+    "reporting_mode": "daily",
+    "source": "crm_subscriptions",
+    "state": "PASSED",
+    "input_rows": 103146,
+    "processed_rows": 103146,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "source": "ga4_daily",
+    "state": "PASSED",
+    "input_rows": 90720,
+    "processed_rows": 90720,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "source": "google_ads_daily",
+    "state": "PASSED",
+    "input_rows": 8640,
+    "processed_rows": 8640,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "source": "meta_ads_daily",
+    "state": "PASSED",
+    "input_rows": 8640,
+    "processed_rows": 8640,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-31",
+    "scenario": "baseline",
+    "run_id": "bb23c87235066ab5bf43-r0001",
+    "reporting_mode": "daily",
+    "source": "crm_subscriptions",
+    "state": "PASSED",
+    "input_rows": 103146,
+    "processed_rows": 103146,
+    "issues": []
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "source": "ga4_daily",
+    "state": "PASSED",
+    "input_rows": 16632,
+    "processed_rows": 16632,
+    "issues": []
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "source": "google_ads_daily",
+    "state": "PASSED",
+    "input_rows": 1584,
+    "processed_rows": 1584,
+    "issues": []
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "source": "meta_ads_daily",
+    "state": "PASSED",
+    "input_rows": 1584,
+    "processed_rows": 1584,
+    "issues": []
+  },
+  {
+    "analysis_date": "2027-12-14",
+    "scenario": "incident",
+    "run_id": "3d83f159929639bb44ea-r0001",
+    "reporting_mode": "daily",
+    "source": "crm_subscriptions",
+    "state": "PASSED",
+    "input_rows": 14660,
+    "processed_rows": 14660,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "source": "ga4_daily",
+    "state": "FAILED",
+    "input_rows": 74593,
+    "processed_rows": 0,
+    "issues": [
+      {
+        "issue_id": "e14cd27135c96b8ad9df-000001",
+        "source": "ga4_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ04",
+        "affected_date": "2026-01-08",
+        "recommended_action": "Investigate all members of each duplicate key."
+      },
+      {
+        "issue_id": "e14cd27135c96b8ad9df-000002",
+        "source": "ga4_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ04",
+        "affected_date": "2026-01-08",
+        "recommended_action": "Investigate all members of each duplicate key."
+      },
+      {
+        "issue_id": "e14cd27135c96b8ad9df-000003",
+        "source": "ga4_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ10",
+        "affected_date": "2026-01-26",
+        "recommended_action": "Verify attribution mapping; do not guess an unknown UTM."
+      }
+    ]
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "source": "google_ads_daily",
+    "state": "FAILED",
+    "input_rows": 7056,
+    "processed_rows": 0,
+    "issues": [
+      {
+        "issue_id": "e14cd27135c96b8ad9df-000004",
+        "source": "google_ads_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ03",
+        "affected_date": "2026-01-14",
+        "recommended_action": "Retrieve original field values; do not impute."
+      },
+      {
+        "issue_id": "e14cd27135c96b8ad9df-000005",
+        "source": "google_ads_daily",
+        "severity": "CRITICAL",
+        "rule_id": "DQ18",
+        "affected_date": "2026-03-15",
+        "recommended_action": "Block the source until daily coverage is restored."
+      }
+    ]
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "source": "meta_ads_daily",
+    "state": "PASSED_WITH_WARNINGS",
+    "input_rows": 7103,
+    "processed_rows": 7103,
+    "issues": [
+      {
+        "issue_id": "e14cd27135c96b8ad9df-000006",
+        "source": "meta_ads_daily",
+        "severity": "WARNING",
+        "rule_id": "DQ17",
+        "affected_date": "2026-01-20",
+        "recommended_action": "Reload the affected date and combinations."
+      }
+    ]
+  },
+  {
+    "analysis_date": "2026-03-15",
+    "scenario": "production",
+    "run_id": "22bcbe814a394e067f30-r0001",
+    "reporting_mode": "daily",
+    "source": "crm_subscriptions",
+    "state": "PASSED",
+    "input_rows": 73714,
+    "processed_rows": 73714,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "source": "ga4_daily",
+    "state": "PASSED",
+    "input_rows": 88704,
+    "processed_rows": 88704,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "source": "google_ads_daily",
+    "state": "PASSED",
+    "input_rows": 8448,
+    "processed_rows": 8448,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "source": "meta_ads_daily",
+    "state": "PASSED",
+    "input_rows": 8448,
+    "processed_rows": 8448,
+    "issues": []
+  },
+  {
+    "analysis_date": "2026-03-29",
+    "scenario": "baseline",
+    "run_id": "805256e24432591e08e1-r0001",
+    "reporting_mode": "weekly",
+    "source": "crm_subscriptions",
+    "state": "PASSED",
+    "input_rows": 99608,
+    "processed_rows": 99608,
+    "issues": []
+  }
+]

@@ -1,0 +1,53 @@
+scenario,run_id,quality_run_id,kpi_id,scope,availability_status,available_daily_values,available_native_values,period_status,reason
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,impressions,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,impressions,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,impressions,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,clicks,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,clicks,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,clicks,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,spend,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,spend,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,spend,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversions,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversions,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversions,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversion_value,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversion_value,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,conversion_value,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ctr,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ctr,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ctr,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpc,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpc,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpc,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpm,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpm,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpm,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpa,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpa,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cpa,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ad_conversion_rate,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ad_conversion_rate,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,ad_conversion_rate,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,platform_roas,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,platform_roas,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,platform_roas,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,users,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,sessions,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,engaged_sessions,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,key_events,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,engagement_rate,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,events_per_session,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,session_conversion_rate,ALL,UNAVAILABLE,0,0,UNAVAILABLE,ga4_daily: FAILED (DQ04; DQ10); No session-level conversion flag or independently identified converted sessions in the export.
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,revenue,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,new_customers,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,new_subscriptions,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,renewals,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cancellations,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,active_subscribers,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,mrr,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,arpu,ALL,AVAILABLE,90,0,AVAILABLE,
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,churn_rate,ALL,AVAILABLE,89,0,ZERO_DENOMINATOR,observed denominator is zero
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cac,ALL,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cac,google_ads_daily,UNAVAILABLE,0,0,UNAVAILABLE,google_ads_daily: FAILED (DQ03; DQ18)
+production,78236aaf2459215269dd,c359d72c90f04a6c346c,cac,meta_ads_daily,AVAILABLE,89,0,INCOMPLETE_PERIOD,source has a documented coverage gap in this window

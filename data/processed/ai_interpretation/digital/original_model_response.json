@@ -1,0 +1,13 @@
+{
+ "analysis_id":"A-28c75d3dc2216133","run_id":"28c75d3dc2216133","analysis_date":"2026-03-31","scenario":"baseline","mode":"digital_analytics",
+ "executive_summary":"Sessions increased while the engagement rate and key event count declined from the prior day. The channel and landing page breakdowns provide starting points for review, not evidence that tracking changed.",
+ "verified_findings":[
+  {"finding_id":"F1","statement":"Sessions increased from the prior day, but key events fell and the engagement rate was lower.","evidence_ids":["K-sessions","K-key_events","K-engagement_rate"],"numeric_claims":[{"evidence_id":"K-sessions","field":"current_value","value":52985},{"evidence_id":"K-sessions","field":"previous_value","value":51558},{"evidence_id":"K-key_events","field":"current_value","value":3488},{"evidence_id":"K-key_events","field":"previous_value","value":3542},{"evidence_id":"K-engagement_rate","field":"current_value","value":0.608304237}]},
+  {"finding_id":"F2","statement":"Email and organic search both contributed substantial session volume. The home and pricing pages were close in observed sessions.","evidence_ids":["W-channel-1","W-channel-2","W-landing_page-1","W-landing_page-2"],"numeric_claims":[{"evidence_id":"W-channel-1","field":"current_value","value":8030},{"evidence_id":"W-channel-2","field":"current_value","value":7967},{"evidence_id":"W-landing_page-1","field":"current_value","value":17721},{"evidence_id":"W-landing_page-2","field":"current_value","value":17713}]}
+ ],
+ "referenced_evidence":["K-sessions","K-key_events","K-engagement_rate","W-channel-1","W-channel-2","W-landing_page-1","W-landing_page-2","K-session_conversion_rate","L-SYN","L-MET","L-BASE"],
+ "hypotheses":[{"statement":"Hypothesis: A change in the mix of traffic could partly account for the difference between session and engagement movements.","evidence_ids":["K-sessions","K-engagement_rate","W-channel-1"],"missing_information":"Comparable historical channel mix and event definitions are not included."}],
+ "recommended_actions":[{"action_id":"R1","action":"Compare same-grain sessions and event counts by channel and landing page before investigating a possible tracking change.","finding_ids":["F1","F2"],"limitation_ids":["L-MET"],"suggested_team":"Digital Analytics"}],
+ "unavailable_metrics":["K-session_conversion_rate"],"data_quality_warnings":[],"unresolved_questions":["Does the engagement change persist when comparing channels and landing pages over equivalent periods?"],
+ "limitations":["L-SYN","L-MET","L-BASE"],"executive_priorities":["K-sessions","K-engagement_rate","K-key_events"],"incident_investigations":[],"human_review_required":true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+  "errors": [],
+  "schema_compliant": true,
+  "numeric_claims": 9,
+  "numeric_errors": 0,
+  "valid_references": 38,
+  "invalid_references": 0,
+  "previous_attempts": {
+    "attempt_03_model_response.txt": {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "executive_priorities: wrong reference type or not declared",
+        "Unknown evidence reference"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 18,
+      "numeric_errors": 0,
+      "valid_references": 48,
+      "invalid_references": 2,
+      "response_sha256": "4129fccd46b8f2854edb23c7c447028970c0dd8baf2ebc21ddbe7630771ef79b"
+    }
+  },
+  "response_sha256": "88a70c725a9198ebf5f10a93b498d9f5930bed5cf58f8200bc2a2aa46bfaadd5",
+  "validation_seconds": 0.0013,
+  "human_rubric_status": "PENDING_INDEPENDENT_HUMAN_REVIEW"
+}

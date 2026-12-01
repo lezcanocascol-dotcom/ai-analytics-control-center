@@ -1,0 +1,4 @@
+_input_row,_rule_ids,date,landing_page,source,medium,campaign,channel,device,country,users,sessions,engaged_sessions,key_events
+7058,DQ04,2026-01-08,/,search,organic,organic_search_1,Organic Search,mobile,ES,64,70,47,3
+25202,DQ10,2026-01-26,/,search,UTM_unmapped,organic_search_1,Organic Search,mobile,ES,56,64,37,7
+90722,DQ04,2026-01-08,/,search,organic,organic_search_1,Organic Search,mobile,ES,64,70,47,3
