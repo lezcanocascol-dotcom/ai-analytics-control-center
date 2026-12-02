@@ -1,0 +1,13 @@
+split,detector,scope,true_positives,false_positives,false_negatives,precision,recall,f1,unit,expected,evaluable,coverage,volume,mean_delay_days,no_injection_day_volume
+holdout,detector_v3_sensitive,critical_labels_alert,12,5529,0,0.0021656741,1.0000000000,0.0043219881,alert,12,12,1.0000000000,5541,0.0833333333,3880
+holdout,detector_v3_sensitive,critical_labels_incident,12,4086,0,0.0029282577,1.0000000000,0.0058394161,incident,12,12,1.0000000000,4098,0.0833333333,2943
+holdout,detector_v3_sensitive,critical_labels_actionable,12,1132,0,0.0104895105,1.0000000000,0.0207612457,actionable,12,12,1.0000000000,1144,0.0833333333,810
+holdout,detector_v3_sensitive,critical_queue_only,9,608,3,0.0145867099,0.7500000000,0.0286168521,actionable,12,12,1.0000000000,617,0.1111111111,441
+holdout,detector_v1,critical_labels_alert,7,4845,1,0.0014427040,0.8750000000,0.0028806584,alert,12,8,0.6666666667,4852,0.0000000000,3569
+holdout,detector_v1,critical_labels_incident,7,3769,1,0.0018538136,0.8750000000,0.0036997886,incident,12,8,0.6666666667,3776,0.0000000000,2772
+holdout,detector_v1,critical_labels_actionable,7,3769,1,0.0018538136,0.8750000000,0.0036997886,actionable,12,8,0.6666666667,3776,0.0000000000,2772
+holdout,detector_v1,critical_queue_only,2,215,6,0.0092165899,0.2500000000,0.0177777778,actionable,12,8,0.6666666667,217,0.5000000000,158
+holdout,detector_v2,critical_labels_alert,4,148,4,0.0263157895,0.5000000000,0.0500000000,alert,12,8,0.6666666667,152,0.5000000000,92
+holdout,detector_v2,critical_labels_incident,4,129,4,0.0300751880,0.5000000000,0.0567375887,incident,12,8,0.6666666667,133,0.5000000000,86
+holdout,detector_v2,critical_labels_actionable,4,129,4,0.0300751880,0.5000000000,0.0567375887,actionable,12,8,0.6666666667,133,0.5000000000,86
+holdout,detector_v2,critical_queue_only,2,9,6,0.1818181818,0.2500000000,0.2105263158,actionable,12,8,0.6666666667,11,0.5000000000,3

@@ -1,0 +1,110 @@
+{
+  "scenario": "baseline",
+  "run_id": "41055527694f20447459",
+  "quality_run_id": "38ac24031ce82433c66d",
+  "quality_sources": [
+    {
+      "source": "ga4_daily",
+      "input_rows": 34020,
+      "validated_rows": 34020,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "NOT_APPLICABLE",
+      "input_accounting": "PARSED_ROWS",
+      "reason": ""
+    },
+    {
+      "source": "google_ads_daily",
+      "input_rows": 3240,
+      "validated_rows": 3240,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "NOT_APPLICABLE",
+      "input_accounting": "PARSED_ROWS",
+      "reason": ""
+    },
+    {
+      "source": "meta_ads_daily",
+      "input_rows": 3240,
+      "validated_rows": 3240,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "NOT_APPLICABLE",
+      "input_accounting": "PARSED_ROWS",
+      "reason": ""
+    },
+    {
+      "source": "crm_subscriptions",
+      "input_rows": 43972,
+      "validated_rows": 43972,
+      "quarantine_rows": 0,
+      "affected_rows": 0,
+      "balanced": true,
+      "gate": "PASSED",
+      "source_blocked": false,
+      "source_blocker_ids": "",
+      "kpi_eligible": true,
+      "correction_count": 0,
+      "issue_count": 0,
+      "cross_source_check": "APPLIED",
+      "input_accounting": "PARSED_ROWS",
+      "reason": ""
+    }
+  ],
+  "input_sha256": {
+    "ga4_daily": "7dd2caec2cefdc3d1a0d7beaae560e87dfe50bc4d7ac17db5f3e852d4796eff3",
+    "google_ads_daily": "5a2d34704be7596dd74e569af4ab6b0aaea1e11d7f02c078ce063f3de562dd31",
+    "meta_ads_daily": "77501a94f8f831fb959910799160947e15907630a9a6aad022e6b619b07f1f2f",
+    "crm_subscriptions": "4bc8bb6693662f362df72d367c6024750a57a16a72426bfcaa236647fa1d083e"
+  },
+  "rows_processed": {
+    "ga4_daily": 34020,
+    "google_ads_daily": 3240,
+    "meta_ads_daily": 3240,
+    "crm_subscriptions": 43972
+  },
+  "coverage_gaps": {
+    "ga4_daily": [],
+    "google_ads_daily": [],
+    "meta_ads_daily": [],
+    "crm_subscriptions": []
+  },
+  "defined_kpis": 28,
+  "calculated_unique_kpis": 27,
+  "full_period_available_kpis": 25,
+  "grain_rows": {
+    "daily": 4680,
+    "weekly": 728,
+    "monthly": 156
+  },
+  "reconciliation_checks": 26,
+  "split": "calibration",
+  "synthetic_seed": 317,
+  "source_hashes": {
+    "ga4_daily": "7dd2caec2cefdc3d1a0d7beaae560e87dfe50bc4d7ac17db5f3e852d4796eff3",
+    "google_ads_daily": "5a2d34704be7596dd74e569af4ab6b0aaea1e11d7f02c078ce063f3de562dd31",
+    "meta_ads_daily": "77501a94f8f831fb959910799160947e15907630a9a6aad022e6b619b07f1f2f",
+    "crm_subscriptions": "4bc8bb6693662f362df72d367c6024750a57a16a72426bfcaa236647fa1d083e"
+  }
+}

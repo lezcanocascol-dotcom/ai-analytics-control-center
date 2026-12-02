@@ -1,0 +1,379 @@
+split,detector,event_id,kpi_id,intensity,unit,evaluable,matched_id,delay_days,reason
+development,detector_v1,development-01,conversions,MEDIUM,alert,True,9615d54c625ef28641a6,0.0000000000,matched
+development,detector_v1,development-02,revenue,LOW,alert,True,,,no matching detection
+development,detector_v1,development-03,revenue,HIGH,alert,True,c63b52f7ba6b77358928,0.0000000000,matched
+development,detector_v1,development-04,platform_roas,LOW,alert,True,,,no matching detection
+development,detector_v1,development-05,ctr,LOW,alert,True,,,no matching detection
+development,detector_v1,development-06,platform_roas,MEDIUM,alert,True,d3eba6595b53a3304e7d,0.0000000000,matched
+development,detector_v1,development-07,conversions,LOW,alert,False,,,NOT_APPLICABLE
+development,detector_v1,development-08,platform_roas,HIGH,alert,True,b797281fc7ad3ed97319,0.0000000000,matched
+development,detector_v1,development-09,conversions,HIGH,alert,False,,,NOT_APPLICABLE
+development,detector_v1,development-10,spend,MEDIUM,alert,True,f4150c4a8c827af8a367,0.0000000000,matched
+development,detector_v1,development-11,cpc,MEDIUM,alert,False,,,not monitored
+development,detector_v1,development-12,spend,LOW,alert,True,9163dea0e2dea9c0561e,0.0000000000,matched
+development,detector_v1,development-13,cpa,LOW,alert,True,,,no matching detection
+development,detector_v1,development-14,ctr,HIGH,alert,True,12758302babd48f86256,0.0000000000,matched
+development,detector_v1,development-15,cpc,LOW,alert,False,,,not monitored
+development,detector_v1,development-16,cpa,MEDIUM,alert,False,,,NOT_APPLICABLE
+development,detector_v1,development-17,cpa,HIGH,alert,True,a9afdfafe87c1bd99ad8,1.0000000000,matched
+development,detector_v1,development-18,revenue,MEDIUM,alert,True,153c14d26915450248e6,0.0000000000,matched
+development,detector_v1,development-19,spend,HIGH,alert,True,4e0feec81c8736a95358,0.0000000000,matched
+development,detector_v1,development-20,cpc,HIGH,alert,False,,,not monitored
+development,detector_v1,development-21,ctr,MEDIUM,alert,True,87b102c4eb4a6d60ac65,0.0000000000,matched
+development,detector_v1,development-01,conversions,MEDIUM,incident,True,b8808c2dd6a63400cec8,0.0000000000,matched
+development,detector_v1,development-02,revenue,LOW,incident,True,,,no matching detection
+development,detector_v1,development-03,revenue,HIGH,incident,True,c116d970ff7dc933eec3,0.0000000000,matched
+development,detector_v1,development-04,platform_roas,LOW,incident,True,,,no matching detection
+development,detector_v1,development-05,ctr,LOW,incident,True,,,no matching detection
+development,detector_v1,development-06,platform_roas,MEDIUM,incident,True,f1755842c35034984df0,0.0000000000,matched
+development,detector_v1,development-07,conversions,LOW,incident,False,,,NOT_APPLICABLE
+development,detector_v1,development-08,platform_roas,HIGH,incident,True,8f8a0c07eb45b61287e4,0.0000000000,matched
+development,detector_v1,development-09,conversions,HIGH,incident,False,,,NOT_APPLICABLE
+development,detector_v1,development-10,spend,MEDIUM,incident,True,afc2f21ae71bc5bcaa9d,0.0000000000,matched
+development,detector_v1,development-11,cpc,MEDIUM,incident,False,,,not monitored
+development,detector_v1,development-12,spend,LOW,incident,True,46b26f091c0fdc1ca5e4,0.0000000000,matched
+development,detector_v1,development-13,cpa,LOW,incident,True,,,no matching detection
+development,detector_v1,development-14,ctr,HIGH,incident,True,9b06db9fee238595e399,0.0000000000,matched
+development,detector_v1,development-15,cpc,LOW,incident,False,,,not monitored
+development,detector_v1,development-16,cpa,MEDIUM,incident,False,,,NOT_APPLICABLE
+development,detector_v1,development-17,cpa,HIGH,incident,True,0619c17d7cfec076bb51,1.0000000000,matched
+development,detector_v1,development-18,revenue,MEDIUM,incident,True,2eeb9bdd8fea7319a7de,0.0000000000,matched
+development,detector_v1,development-19,spend,HIGH,incident,True,2b18ee81594845f00b3c,0.0000000000,matched
+development,detector_v1,development-20,cpc,HIGH,incident,False,,,not monitored
+development,detector_v1,development-21,ctr,MEDIUM,incident,True,8cfe12e2e2b2915ad676,0.0000000000,matched
+development,detector_v1,development-01,conversions,MEDIUM,actionable,True,b8808c2dd6a63400cec8,0.0000000000,matched
+development,detector_v1,development-02,revenue,LOW,actionable,True,,,no matching detection
+development,detector_v1,development-03,revenue,HIGH,actionable,True,c116d970ff7dc933eec3,0.0000000000,matched
+development,detector_v1,development-04,platform_roas,LOW,actionable,True,,,no matching detection
+development,detector_v1,development-05,ctr,LOW,actionable,True,,,no matching detection
+development,detector_v1,development-06,platform_roas,MEDIUM,actionable,True,f1755842c35034984df0,0.0000000000,matched
+development,detector_v1,development-07,conversions,LOW,actionable,False,,,NOT_APPLICABLE
+development,detector_v1,development-08,platform_roas,HIGH,actionable,True,8f8a0c07eb45b61287e4,0.0000000000,matched
+development,detector_v1,development-09,conversions,HIGH,actionable,False,,,NOT_APPLICABLE
+development,detector_v1,development-10,spend,MEDIUM,actionable,True,afc2f21ae71bc5bcaa9d,0.0000000000,matched
+development,detector_v1,development-11,cpc,MEDIUM,actionable,False,,,not monitored
+development,detector_v1,development-12,spend,LOW,actionable,True,46b26f091c0fdc1ca5e4,0.0000000000,matched
+development,detector_v1,development-13,cpa,LOW,actionable,True,,,no matching detection
+development,detector_v1,development-14,ctr,HIGH,actionable,True,9b06db9fee238595e399,0.0000000000,matched
+development,detector_v1,development-15,cpc,LOW,actionable,False,,,not monitored
+development,detector_v1,development-16,cpa,MEDIUM,actionable,False,,,NOT_APPLICABLE
+development,detector_v1,development-17,cpa,HIGH,actionable,True,0619c17d7cfec076bb51,1.0000000000,matched
+development,detector_v1,development-18,revenue,MEDIUM,actionable,True,2eeb9bdd8fea7319a7de,0.0000000000,matched
+development,detector_v1,development-19,spend,HIGH,actionable,True,2b18ee81594845f00b3c,0.0000000000,matched
+development,detector_v1,development-20,cpc,HIGH,actionable,False,,,not monitored
+development,detector_v1,development-21,ctr,MEDIUM,actionable,True,8cfe12e2e2b2915ad676,0.0000000000,matched
+development,seasonal_balanced,development-01,conversions,MEDIUM,alert,True,,,no matching detection
+development,seasonal_balanced,development-02,revenue,LOW,alert,True,,,no matching detection
+development,seasonal_balanced,development-03,revenue,HIGH,alert,True,ac3f4308b133688a0b39,0.0000000000,matched
+development,seasonal_balanced,development-04,platform_roas,LOW,alert,True,,,no matching detection
+development,seasonal_balanced,development-05,ctr,LOW,alert,True,,,no matching detection
+development,seasonal_balanced,development-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+development,seasonal_balanced,development-07,conversions,LOW,alert,True,,,no matching detection
+development,seasonal_balanced,development-08,platform_roas,HIGH,alert,True,3311b4e05c742170fc50,0.0000000000,matched
+development,seasonal_balanced,development-09,conversions,HIGH,alert,True,,,no matching detection
+development,seasonal_balanced,development-10,spend,MEDIUM,alert,True,a77a6d071fe135442bca,0.0000000000,matched
+development,seasonal_balanced,development-11,cpc,MEDIUM,alert,True,8b4768a44d2300f348cf,0.0000000000,matched
+development,seasonal_balanced,development-12,spend,LOW,alert,True,360f41873d7e6fbc4536,0.0000000000,matched
+development,seasonal_balanced,development-13,cpa,LOW,alert,True,,,no matching detection
+development,seasonal_balanced,development-14,ctr,HIGH,alert,True,8d8a95cbdbfef63d4801,0.0000000000,matched
+development,seasonal_balanced,development-15,cpc,LOW,alert,True,bde0cb3e2f2afb095844,0.0000000000,matched
+development,seasonal_balanced,development-16,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+development,seasonal_balanced,development-17,cpa,HIGH,alert,True,2bd88d5bf3aae1e17475,1.0000000000,matched
+development,seasonal_balanced,development-18,revenue,MEDIUM,alert,True,3ce26b923e45f5026fc3,0.0000000000,matched
+development,seasonal_balanced,development-19,spend,HIGH,alert,True,e9da779db474a67d64b2,0.0000000000,matched
+development,seasonal_balanced,development-20,cpc,HIGH,alert,True,37ebf8e7ac597dc514a5,0.0000000000,matched
+development,seasonal_balanced,development-21,ctr,MEDIUM,alert,True,757bb4e22d74b37c789b,0.0000000000,matched
+development,seasonal_balanced,development-01,conversions,MEDIUM,incident,True,,,no matching detection
+development,seasonal_balanced,development-02,revenue,LOW,incident,True,,,no matching detection
+development,seasonal_balanced,development-03,revenue,HIGH,incident,True,3a67e47ab2a2df5ef770,0.0000000000,matched
+development,seasonal_balanced,development-04,platform_roas,LOW,incident,True,,,no matching detection
+development,seasonal_balanced,development-05,ctr,LOW,incident,True,,,no matching detection
+development,seasonal_balanced,development-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+development,seasonal_balanced,development-07,conversions,LOW,incident,True,,,no matching detection
+development,seasonal_balanced,development-08,platform_roas,HIGH,incident,True,fde556f22fc4a652bdc3,0.0000000000,matched
+development,seasonal_balanced,development-09,conversions,HIGH,incident,True,,,no matching detection
+development,seasonal_balanced,development-10,spend,MEDIUM,incident,True,432ca6e6cdca29b09345,0.0000000000,matched
+development,seasonal_balanced,development-11,cpc,MEDIUM,incident,True,b3991e109ab432e6044c,0.0000000000,matched
+development,seasonal_balanced,development-12,spend,LOW,incident,True,f4a756757b0949804ce5,0.0000000000,matched
+development,seasonal_balanced,development-13,cpa,LOW,incident,True,,,no matching detection
+development,seasonal_balanced,development-14,ctr,HIGH,incident,True,80387781a51718d90fc1,0.0000000000,matched
+development,seasonal_balanced,development-15,cpc,LOW,incident,True,dfdd271ddd1c46a9e1d1,0.0000000000,matched
+development,seasonal_balanced,development-16,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+development,seasonal_balanced,development-17,cpa,HIGH,incident,True,7374fbdc5e133eb0733d,1.0000000000,matched
+development,seasonal_balanced,development-18,revenue,MEDIUM,incident,True,a9a02c17318dbdfca841,0.0000000000,matched
+development,seasonal_balanced,development-19,spend,HIGH,incident,True,4e27207fdc87f4fb3080,0.0000000000,matched
+development,seasonal_balanced,development-20,cpc,HIGH,incident,True,31314b19ad541b217c3e,0.0000000000,matched
+development,seasonal_balanced,development-21,ctr,MEDIUM,incident,True,dd9ef53ed4b400ffde23,0.0000000000,matched
+development,seasonal_balanced,development-01,conversions,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_balanced,development-02,revenue,LOW,actionable,True,,,no matching detection
+development,seasonal_balanced,development-03,revenue,HIGH,actionable,True,3a67e47ab2a2df5ef770,0.0000000000,matched
+development,seasonal_balanced,development-04,platform_roas,LOW,actionable,True,,,no matching detection
+development,seasonal_balanced,development-05,ctr,LOW,actionable,True,,,no matching detection
+development,seasonal_balanced,development-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_balanced,development-07,conversions,LOW,actionable,True,,,no matching detection
+development,seasonal_balanced,development-08,platform_roas,HIGH,actionable,True,fde556f22fc4a652bdc3,0.0000000000,matched
+development,seasonal_balanced,development-09,conversions,HIGH,actionable,True,,,no matching detection
+development,seasonal_balanced,development-10,spend,MEDIUM,actionable,True,432ca6e6cdca29b09345,0.0000000000,matched
+development,seasonal_balanced,development-11,cpc,MEDIUM,actionable,True,b3991e109ab432e6044c,0.0000000000,matched
+development,seasonal_balanced,development-12,spend,LOW,actionable,True,f4a756757b0949804ce5,0.0000000000,matched
+development,seasonal_balanced,development-13,cpa,LOW,actionable,True,,,no matching detection
+development,seasonal_balanced,development-14,ctr,HIGH,actionable,True,80387781a51718d90fc1,0.0000000000,matched
+development,seasonal_balanced,development-15,cpc,LOW,actionable,True,dfdd271ddd1c46a9e1d1,0.0000000000,matched
+development,seasonal_balanced,development-16,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+development,seasonal_balanced,development-17,cpa,HIGH,actionable,True,7374fbdc5e133eb0733d,1.0000000000,matched
+development,seasonal_balanced,development-18,revenue,MEDIUM,actionable,True,a9a02c17318dbdfca841,0.0000000000,matched
+development,seasonal_balanced,development-19,spend,HIGH,actionable,True,4e27207fdc87f4fb3080,0.0000000000,matched
+development,seasonal_balanced,development-20,cpc,HIGH,actionable,True,31314b19ad541b217c3e,0.0000000000,matched
+development,seasonal_balanced,development-21,ctr,MEDIUM,actionable,True,dd9ef53ed4b400ffde23,0.0000000000,matched
+development,seasonal_sensitive,development-01,conversions,MEDIUM,alert,True,,,no matching detection
+development,seasonal_sensitive,development-02,revenue,LOW,alert,True,,,no matching detection
+development,seasonal_sensitive,development-03,revenue,HIGH,alert,True,6b75008fff626165d0b4,0.0000000000,matched
+development,seasonal_sensitive,development-04,platform_roas,LOW,alert,True,,,no matching detection
+development,seasonal_sensitive,development-05,ctr,LOW,alert,True,,,no matching detection
+development,seasonal_sensitive,development-06,platform_roas,MEDIUM,alert,True,095dd439c6f56df5e133,0.0000000000,matched
+development,seasonal_sensitive,development-07,conversions,LOW,alert,True,,,no matching detection
+development,seasonal_sensitive,development-08,platform_roas,HIGH,alert,True,fe0366b2b61567db4042,0.0000000000,matched
+development,seasonal_sensitive,development-09,conversions,HIGH,alert,True,,,no matching detection
+development,seasonal_sensitive,development-10,spend,MEDIUM,alert,True,108f52bae807237b32d2,0.0000000000,matched
+development,seasonal_sensitive,development-11,cpc,MEDIUM,alert,True,77379dd0ad5f6159920d,0.0000000000,matched
+development,seasonal_sensitive,development-12,spend,LOW,alert,True,bb57ecc0a9fffcd6b649,0.0000000000,matched
+development,seasonal_sensitive,development-13,cpa,LOW,alert,True,,,no matching detection
+development,seasonal_sensitive,development-14,ctr,HIGH,alert,True,3b3c9e780ba363c69105,0.0000000000,matched
+development,seasonal_sensitive,development-15,cpc,LOW,alert,True,8736a99faa13a9d31fbb,0.0000000000,matched
+development,seasonal_sensitive,development-16,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+development,seasonal_sensitive,development-17,cpa,HIGH,alert,True,e8f88e860f0275298467,1.0000000000,matched
+development,seasonal_sensitive,development-18,revenue,MEDIUM,alert,True,761c894fd97bb49407a0,0.0000000000,matched
+development,seasonal_sensitive,development-19,spend,HIGH,alert,True,4f977cfe43753d2edc9f,0.0000000000,matched
+development,seasonal_sensitive,development-20,cpc,HIGH,alert,True,54f354de9241eac518fb,0.0000000000,matched
+development,seasonal_sensitive,development-21,ctr,MEDIUM,alert,True,12e4dd89b81c45dc40f4,0.0000000000,matched
+development,seasonal_sensitive,development-01,conversions,MEDIUM,incident,True,,,no matching detection
+development,seasonal_sensitive,development-02,revenue,LOW,incident,True,,,no matching detection
+development,seasonal_sensitive,development-03,revenue,HIGH,incident,True,18013c5c51cd459c09f0,0.0000000000,matched
+development,seasonal_sensitive,development-04,platform_roas,LOW,incident,True,,,no matching detection
+development,seasonal_sensitive,development-05,ctr,LOW,incident,True,,,no matching detection
+development,seasonal_sensitive,development-06,platform_roas,MEDIUM,incident,True,f7272323a4d3f9cdfb07,0.0000000000,matched
+development,seasonal_sensitive,development-07,conversions,LOW,incident,True,,,no matching detection
+development,seasonal_sensitive,development-08,platform_roas,HIGH,incident,True,ddefc71c8d89f8faf8da,0.0000000000,matched
+development,seasonal_sensitive,development-09,conversions,HIGH,incident,True,,,no matching detection
+development,seasonal_sensitive,development-10,spend,MEDIUM,incident,True,34ca2950c5c7f169746e,0.0000000000,matched
+development,seasonal_sensitive,development-11,cpc,MEDIUM,incident,True,417933920e5348249553,0.0000000000,matched
+development,seasonal_sensitive,development-12,spend,LOW,incident,True,782161d3014f9b6a37c3,0.0000000000,matched
+development,seasonal_sensitive,development-13,cpa,LOW,incident,True,,,no matching detection
+development,seasonal_sensitive,development-14,ctr,HIGH,incident,True,a6f60c709e6ee1665327,0.0000000000,matched
+development,seasonal_sensitive,development-15,cpc,LOW,incident,True,ecd4539f94db5128cab6,0.0000000000,matched
+development,seasonal_sensitive,development-16,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+development,seasonal_sensitive,development-17,cpa,HIGH,incident,True,b840de59829fa2a1c4cd,1.0000000000,matched
+development,seasonal_sensitive,development-18,revenue,MEDIUM,incident,True,bdad7f9c23038e7d0ee2,0.0000000000,matched
+development,seasonal_sensitive,development-19,spend,HIGH,incident,True,3525916316396dcc58a7,0.0000000000,matched
+development,seasonal_sensitive,development-20,cpc,HIGH,incident,True,e8b74c19c148c0186850,0.0000000000,matched
+development,seasonal_sensitive,development-21,ctr,MEDIUM,incident,True,c6a070598f8249172d47,0.0000000000,matched
+development,seasonal_sensitive,development-01,conversions,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-02,revenue,LOW,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-03,revenue,HIGH,actionable,True,18013c5c51cd459c09f0,0.0000000000,matched
+development,seasonal_sensitive,development-04,platform_roas,LOW,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-05,ctr,LOW,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-06,platform_roas,MEDIUM,actionable,True,f7272323a4d3f9cdfb07,0.0000000000,matched
+development,seasonal_sensitive,development-07,conversions,LOW,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-08,platform_roas,HIGH,actionable,True,ddefc71c8d89f8faf8da,0.0000000000,matched
+development,seasonal_sensitive,development-09,conversions,HIGH,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-10,spend,MEDIUM,actionable,True,34ca2950c5c7f169746e,0.0000000000,matched
+development,seasonal_sensitive,development-11,cpc,MEDIUM,actionable,True,417933920e5348249553,0.0000000000,matched
+development,seasonal_sensitive,development-12,spend,LOW,actionable,True,782161d3014f9b6a37c3,0.0000000000,matched
+development,seasonal_sensitive,development-13,cpa,LOW,actionable,True,,,no matching detection
+development,seasonal_sensitive,development-14,ctr,HIGH,actionable,True,a6f60c709e6ee1665327,0.0000000000,matched
+development,seasonal_sensitive,development-15,cpc,LOW,actionable,True,ecd4539f94db5128cab6,0.0000000000,matched
+development,seasonal_sensitive,development-16,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+development,seasonal_sensitive,development-17,cpa,HIGH,actionable,True,b840de59829fa2a1c4cd,1.0000000000,matched
+development,seasonal_sensitive,development-18,revenue,MEDIUM,actionable,True,bdad7f9c23038e7d0ee2,0.0000000000,matched
+development,seasonal_sensitive,development-19,spend,HIGH,actionable,True,3525916316396dcc58a7,0.0000000000,matched
+development,seasonal_sensitive,development-20,cpc,HIGH,actionable,True,e8b74c19c148c0186850,0.0000000000,matched
+development,seasonal_sensitive,development-21,ctr,MEDIUM,actionable,True,c6a070598f8249172d47,0.0000000000,matched
+development,seasonal_conservative,development-01,conversions,MEDIUM,alert,True,,,no matching detection
+development,seasonal_conservative,development-02,revenue,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-03,revenue,HIGH,alert,True,,,no matching detection
+development,seasonal_conservative,development-04,platform_roas,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-05,ctr,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+development,seasonal_conservative,development-07,conversions,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-08,platform_roas,HIGH,alert,True,,,no matching detection
+development,seasonal_conservative,development-09,conversions,HIGH,alert,True,,,no matching detection
+development,seasonal_conservative,development-10,spend,MEDIUM,alert,True,,,no matching detection
+development,seasonal_conservative,development-11,cpc,MEDIUM,alert,True,d3c90371f2206ac31852,0.0000000000,matched
+development,seasonal_conservative,development-12,spend,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-13,cpa,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-14,ctr,HIGH,alert,True,8953d24fab008eda2596,0.0000000000,matched
+development,seasonal_conservative,development-15,cpc,LOW,alert,True,,,no matching detection
+development,seasonal_conservative,development-16,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+development,seasonal_conservative,development-17,cpa,HIGH,alert,True,d227de1e3d3518afd277,1.0000000000,matched
+development,seasonal_conservative,development-18,revenue,MEDIUM,alert,True,,,no matching detection
+development,seasonal_conservative,development-19,spend,HIGH,alert,True,35360318421e2988f4c7,0.0000000000,matched
+development,seasonal_conservative,development-20,cpc,HIGH,alert,True,a482405fcd75d788f505,0.0000000000,matched
+development,seasonal_conservative,development-21,ctr,MEDIUM,alert,True,,,no matching detection
+development,seasonal_conservative,development-01,conversions,MEDIUM,incident,True,,,no matching detection
+development,seasonal_conservative,development-02,revenue,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-03,revenue,HIGH,incident,True,,,no matching detection
+development,seasonal_conservative,development-04,platform_roas,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-05,ctr,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+development,seasonal_conservative,development-07,conversions,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-08,platform_roas,HIGH,incident,True,,,no matching detection
+development,seasonal_conservative,development-09,conversions,HIGH,incident,True,,,no matching detection
+development,seasonal_conservative,development-10,spend,MEDIUM,incident,True,,,no matching detection
+development,seasonal_conservative,development-11,cpc,MEDIUM,incident,True,7d04dfef24e9322f5780,0.0000000000,matched
+development,seasonal_conservative,development-12,spend,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-13,cpa,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-14,ctr,HIGH,incident,True,1c09a164fe0853395868,0.0000000000,matched
+development,seasonal_conservative,development-15,cpc,LOW,incident,True,,,no matching detection
+development,seasonal_conservative,development-16,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+development,seasonal_conservative,development-17,cpa,HIGH,incident,True,c840c6affedd6285ceaf,1.0000000000,matched
+development,seasonal_conservative,development-18,revenue,MEDIUM,incident,True,,,no matching detection
+development,seasonal_conservative,development-19,spend,HIGH,incident,True,87de6e76957bcc95c876,0.0000000000,matched
+development,seasonal_conservative,development-20,cpc,HIGH,incident,True,eb19565f80ee8d5c6dbe,0.0000000000,matched
+development,seasonal_conservative,development-21,ctr,MEDIUM,incident,True,,,no matching detection
+development,seasonal_conservative,development-01,conversions,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_conservative,development-02,revenue,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-03,revenue,HIGH,actionable,True,,,no matching detection
+development,seasonal_conservative,development-04,platform_roas,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-05,ctr,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_conservative,development-07,conversions,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-08,platform_roas,HIGH,actionable,True,,,no matching detection
+development,seasonal_conservative,development-09,conversions,HIGH,actionable,True,,,no matching detection
+development,seasonal_conservative,development-10,spend,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_conservative,development-11,cpc,MEDIUM,actionable,True,7d04dfef24e9322f5780,0.0000000000,matched
+development,seasonal_conservative,development-12,spend,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-13,cpa,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-14,ctr,HIGH,actionable,True,1c09a164fe0853395868,0.0000000000,matched
+development,seasonal_conservative,development-15,cpc,LOW,actionable,True,,,no matching detection
+development,seasonal_conservative,development-16,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+development,seasonal_conservative,development-17,cpa,HIGH,actionable,True,c840c6affedd6285ceaf,1.0000000000,matched
+development,seasonal_conservative,development-18,revenue,MEDIUM,actionable,True,,,no matching detection
+development,seasonal_conservative,development-19,spend,HIGH,actionable,True,87de6e76957bcc95c876,0.0000000000,matched
+development,seasonal_conservative,development-20,cpc,HIGH,actionable,True,eb19565f80ee8d5c6dbe,0.0000000000,matched
+development,seasonal_conservative,development-21,ctr,MEDIUM,actionable,True,,,no matching detection
+development,ewma_balanced,development-01,conversions,MEDIUM,alert,True,,,no matching detection
+development,ewma_balanced,development-02,revenue,LOW,alert,True,,,no matching detection
+development,ewma_balanced,development-03,revenue,HIGH,alert,True,5c618b41eaf4c4b654e6,0.0000000000,matched
+development,ewma_balanced,development-04,platform_roas,LOW,alert,True,,,no matching detection
+development,ewma_balanced,development-05,ctr,LOW,alert,True,,,no matching detection
+development,ewma_balanced,development-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+development,ewma_balanced,development-07,conversions,LOW,alert,True,,,no matching detection
+development,ewma_balanced,development-08,platform_roas,HIGH,alert,True,,,no matching detection
+development,ewma_balanced,development-09,conversions,HIGH,alert,True,,,no matching detection
+development,ewma_balanced,development-10,spend,MEDIUM,alert,True,34122a61d25c6f911ab6,0.0000000000,matched
+development,ewma_balanced,development-11,cpc,MEDIUM,alert,True,1ebbd1dd406edc712853,0.0000000000,matched
+development,ewma_balanced,development-12,spend,LOW,alert,True,92525291e9fa0bf5e7a0,0.0000000000,matched
+development,ewma_balanced,development-13,cpa,LOW,alert,True,,,no matching detection
+development,ewma_balanced,development-14,ctr,HIGH,alert,True,2a179f296b7c1ce2e870,0.0000000000,matched
+development,ewma_balanced,development-15,cpc,LOW,alert,True,,,no matching detection
+development,ewma_balanced,development-16,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+development,ewma_balanced,development-17,cpa,HIGH,alert,True,59cfde294c44835733c8,1.0000000000,matched
+development,ewma_balanced,development-18,revenue,MEDIUM,alert,True,,,no matching detection
+development,ewma_balanced,development-19,spend,HIGH,alert,True,285299d27f925f85dfbc,0.0000000000,matched
+development,ewma_balanced,development-20,cpc,HIGH,alert,True,2163677dd6389a322a04,0.0000000000,matched
+development,ewma_balanced,development-21,ctr,MEDIUM,alert,True,23894e5364812b4614ae,0.0000000000,matched
+development,ewma_balanced,development-01,conversions,MEDIUM,incident,True,,,no matching detection
+development,ewma_balanced,development-02,revenue,LOW,incident,True,,,no matching detection
+development,ewma_balanced,development-03,revenue,HIGH,incident,True,8375ea3c55af6d168633,0.0000000000,matched
+development,ewma_balanced,development-04,platform_roas,LOW,incident,True,,,no matching detection
+development,ewma_balanced,development-05,ctr,LOW,incident,True,,,no matching detection
+development,ewma_balanced,development-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+development,ewma_balanced,development-07,conversions,LOW,incident,True,,,no matching detection
+development,ewma_balanced,development-08,platform_roas,HIGH,incident,True,,,no matching detection
+development,ewma_balanced,development-09,conversions,HIGH,incident,True,,,no matching detection
+development,ewma_balanced,development-10,spend,MEDIUM,incident,True,7f0e0247e4df5ae145fc,0.0000000000,matched
+development,ewma_balanced,development-11,cpc,MEDIUM,incident,True,64c7971656d2066c26ca,0.0000000000,matched
+development,ewma_balanced,development-12,spend,LOW,incident,True,36d6c6982ee2085b072f,0.0000000000,matched
+development,ewma_balanced,development-13,cpa,LOW,incident,True,,,no matching detection
+development,ewma_balanced,development-14,ctr,HIGH,incident,True,060db140fa885f43a3f1,0.0000000000,matched
+development,ewma_balanced,development-15,cpc,LOW,incident,True,,,no matching detection
+development,ewma_balanced,development-16,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+development,ewma_balanced,development-17,cpa,HIGH,incident,True,d49295920eb77233dd65,1.0000000000,matched
+development,ewma_balanced,development-18,revenue,MEDIUM,incident,True,,,no matching detection
+development,ewma_balanced,development-19,spend,HIGH,incident,True,07c34f6929c8473e4eda,0.0000000000,matched
+development,ewma_balanced,development-20,cpc,HIGH,incident,True,78285c7ce3a0022ce396,0.0000000000,matched
+development,ewma_balanced,development-21,ctr,MEDIUM,incident,True,c9fc96c723164384a2b2,0.0000000000,matched
+development,ewma_balanced,development-01,conversions,MEDIUM,actionable,True,,,no matching detection
+development,ewma_balanced,development-02,revenue,LOW,actionable,True,,,no matching detection
+development,ewma_balanced,development-03,revenue,HIGH,actionable,True,8375ea3c55af6d168633,0.0000000000,matched
+development,ewma_balanced,development-04,platform_roas,LOW,actionable,True,,,no matching detection
+development,ewma_balanced,development-05,ctr,LOW,actionable,True,,,no matching detection
+development,ewma_balanced,development-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+development,ewma_balanced,development-07,conversions,LOW,actionable,True,,,no matching detection
+development,ewma_balanced,development-08,platform_roas,HIGH,actionable,True,,,no matching detection
+development,ewma_balanced,development-09,conversions,HIGH,actionable,True,,,no matching detection
+development,ewma_balanced,development-10,spend,MEDIUM,actionable,True,7f0e0247e4df5ae145fc,0.0000000000,matched
+development,ewma_balanced,development-11,cpc,MEDIUM,actionable,True,64c7971656d2066c26ca,0.0000000000,matched
+development,ewma_balanced,development-12,spend,LOW,actionable,True,36d6c6982ee2085b072f,0.0000000000,matched
+development,ewma_balanced,development-13,cpa,LOW,actionable,True,,,no matching detection
+development,ewma_balanced,development-14,ctr,HIGH,actionable,True,060db140fa885f43a3f1,0.0000000000,matched
+development,ewma_balanced,development-15,cpc,LOW,actionable,True,,,no matching detection
+development,ewma_balanced,development-16,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+development,ewma_balanced,development-17,cpa,HIGH,actionable,True,d49295920eb77233dd65,1.0000000000,matched
+development,ewma_balanced,development-18,revenue,MEDIUM,actionable,True,,,no matching detection
+development,ewma_balanced,development-19,spend,HIGH,actionable,True,07c34f6929c8473e4eda,0.0000000000,matched
+development,ewma_balanced,development-20,cpc,HIGH,actionable,True,78285c7ce3a0022ce396,0.0000000000,matched
+development,ewma_balanced,development-21,ctr,MEDIUM,actionable,True,c9fc96c723164384a2b2,0.0000000000,matched
+development,median_balanced,development-01,conversions,MEDIUM,alert,True,,,no matching detection
+development,median_balanced,development-02,revenue,LOW,alert,True,,,no matching detection
+development,median_balanced,development-03,revenue,HIGH,alert,True,,,no matching detection
+development,median_balanced,development-04,platform_roas,LOW,alert,True,,,no matching detection
+development,median_balanced,development-05,ctr,LOW,alert,True,,,no matching detection
+development,median_balanced,development-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+development,median_balanced,development-07,conversions,LOW,alert,True,,,no matching detection
+development,median_balanced,development-08,platform_roas,HIGH,alert,True,,,no matching detection
+development,median_balanced,development-09,conversions,HIGH,alert,True,,,no matching detection
+development,median_balanced,development-10,spend,MEDIUM,alert,True,d3930409f2af1944f9c6,0.0000000000,matched
+development,median_balanced,development-11,cpc,MEDIUM,alert,True,d04494c77241fbc8a13f,0.0000000000,matched
+development,median_balanced,development-12,spend,LOW,alert,True,ff6dbdc00f09dc89c58d,0.0000000000,matched
+development,median_balanced,development-13,cpa,LOW,alert,True,,,no matching detection
+development,median_balanced,development-14,ctr,HIGH,alert,True,515aec05f9b0e1047598,0.0000000000,matched
+development,median_balanced,development-15,cpc,LOW,alert,True,,,no matching detection
+development,median_balanced,development-16,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+development,median_balanced,development-17,cpa,HIGH,alert,True,622726a1132fc1e34b35,1.0000000000,matched
+development,median_balanced,development-18,revenue,MEDIUM,alert,True,,,no matching detection
+development,median_balanced,development-19,spend,HIGH,alert,True,d22ff5b16ddfa0176abf,0.0000000000,matched
+development,median_balanced,development-20,cpc,HIGH,alert,True,1217b0cfbb3b44db8234,0.0000000000,matched
+development,median_balanced,development-21,ctr,MEDIUM,alert,True,4b2e6014032c91392968,0.0000000000,matched
+development,median_balanced,development-01,conversions,MEDIUM,incident,True,,,no matching detection
+development,median_balanced,development-02,revenue,LOW,incident,True,,,no matching detection
+development,median_balanced,development-03,revenue,HIGH,incident,True,,,no matching detection
+development,median_balanced,development-04,platform_roas,LOW,incident,True,,,no matching detection
+development,median_balanced,development-05,ctr,LOW,incident,True,,,no matching detection
+development,median_balanced,development-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+development,median_balanced,development-07,conversions,LOW,incident,True,,,no matching detection
+development,median_balanced,development-08,platform_roas,HIGH,incident,True,,,no matching detection
+development,median_balanced,development-09,conversions,HIGH,incident,True,,,no matching detection
+development,median_balanced,development-10,spend,MEDIUM,incident,True,92c4ca6b86fc0be00d58,0.0000000000,matched
+development,median_balanced,development-11,cpc,MEDIUM,incident,True,54bf1acf178861d489c5,0.0000000000,matched
+development,median_balanced,development-12,spend,LOW,incident,True,614f44da9b3a9dfd8fe1,0.0000000000,matched
+development,median_balanced,development-13,cpa,LOW,incident,True,,,no matching detection
+development,median_balanced,development-14,ctr,HIGH,incident,True,06167467d1d3233a467c,0.0000000000,matched
+development,median_balanced,development-15,cpc,LOW,incident,True,,,no matching detection
+development,median_balanced,development-16,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+development,median_balanced,development-17,cpa,HIGH,incident,True,591257c5fe23e178251e,1.0000000000,matched
+development,median_balanced,development-18,revenue,MEDIUM,incident,True,,,no matching detection
+development,median_balanced,development-19,spend,HIGH,incident,True,a6205a4113480c35cd6a,0.0000000000,matched
+development,median_balanced,development-20,cpc,HIGH,incident,True,a2b2f10b4ab811d64dd7,0.0000000000,matched
+development,median_balanced,development-21,ctr,MEDIUM,incident,True,4f3383a8e42fd103c2fd,0.0000000000,matched
+development,median_balanced,development-01,conversions,MEDIUM,actionable,True,,,no matching detection
+development,median_balanced,development-02,revenue,LOW,actionable,True,,,no matching detection
+development,median_balanced,development-03,revenue,HIGH,actionable,True,,,no matching detection
+development,median_balanced,development-04,platform_roas,LOW,actionable,True,,,no matching detection
+development,median_balanced,development-05,ctr,LOW,actionable,True,,,no matching detection
+development,median_balanced,development-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+development,median_balanced,development-07,conversions,LOW,actionable,True,,,no matching detection
+development,median_balanced,development-08,platform_roas,HIGH,actionable,True,,,no matching detection
+development,median_balanced,development-09,conversions,HIGH,actionable,True,,,no matching detection
+development,median_balanced,development-10,spend,MEDIUM,actionable,True,92c4ca6b86fc0be00d58,0.0000000000,matched
+development,median_balanced,development-11,cpc,MEDIUM,actionable,True,54bf1acf178861d489c5,0.0000000000,matched
+development,median_balanced,development-12,spend,LOW,actionable,True,614f44da9b3a9dfd8fe1,0.0000000000,matched
+development,median_balanced,development-13,cpa,LOW,actionable,True,,,no matching detection
+development,median_balanced,development-14,ctr,HIGH,actionable,True,06167467d1d3233a467c,0.0000000000,matched
+development,median_balanced,development-15,cpc,LOW,actionable,True,,,no matching detection
+development,median_balanced,development-16,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+development,median_balanced,development-17,cpa,HIGH,actionable,True,591257c5fe23e178251e,1.0000000000,matched
+development,median_balanced,development-18,revenue,MEDIUM,actionable,True,,,no matching detection
+development,median_balanced,development-19,spend,HIGH,actionable,True,a6205a4113480c35cd6a,0.0000000000,matched
+development,median_balanced,development-20,cpc,HIGH,actionable,True,a2b2f10b4ab811d64dd7,0.0000000000,matched
+development,median_balanced,development-21,ctr,MEDIUM,actionable,True,4f3383a8e42fd103c2fd,0.0000000000,matched

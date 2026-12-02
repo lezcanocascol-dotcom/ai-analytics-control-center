@@ -1,0 +1,127 @@
+split,detector,event_id,kpi_id,intensity,unit,evaluable,matched_id,delay_days,reason
+holdout,detector_v1,holdout-01,cpc,HIGH,alert,False,,,not monitored
+holdout,detector_v1,holdout-02,cpa,HIGH,alert,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-03,conversions,LOW,alert,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-04,ctr,LOW,alert,True,9adc33c94ba8f1db6e8f,0.0000000000,matched
+holdout,detector_v1,holdout-05,ctr,HIGH,alert,True,cfbee9b278616b88f2f3,0.0000000000,matched
+holdout,detector_v1,holdout-06,spend,MEDIUM,alert,True,34ff62e35a6d0ed204a0,0.0000000000,matched
+holdout,detector_v1,holdout-07,revenue,LOW,alert,True,,,no matching detection
+holdout,detector_v1,holdout-08,platform_roas,HIGH,alert,True,38718c4298c5f27ec417,0.0000000000,matched
+holdout,detector_v1,holdout-09,spend,HIGH,alert,True,b3d43370dd32e1f65ec6,0.0000000000,matched
+holdout,detector_v1,holdout-10,revenue,MEDIUM,alert,True,b8278cbfa1c76a1e562d,0.0000000000,matched
+holdout,detector_v1,holdout-11,ctr,MEDIUM,alert,True,4acf98f838789f775051,0.0000000000,matched
+holdout,detector_v1,holdout-12,spend,LOW,alert,True,a15046e44287534ecb1e,0.0000000000,matched
+holdout,detector_v1,holdout-13,conversions,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v1,holdout-14,cpc,LOW,alert,False,,,not monitored
+holdout,detector_v1,holdout-15,conversions,HIGH,alert,True,cbf2f91dd09be89095b4,0.0000000000,matched
+holdout,detector_v1,holdout-16,cpa,MEDIUM,alert,True,1109a892f7e4f1cb0ffd,0.0000000000,matched
+holdout,detector_v1,holdout-17,platform_roas,LOW,alert,True,,,no matching detection
+holdout,detector_v1,holdout-18,platform_roas,MEDIUM,alert,True,4f5c2d36b1e08ed069ec,0.0000000000,matched
+holdout,detector_v1,holdout-19,revenue,HIGH,alert,True,8038729ec1d370c62008,0.0000000000,matched
+holdout,detector_v1,holdout-20,cpa,LOW,alert,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-21,cpc,MEDIUM,alert,False,,,not monitored
+holdout,detector_v1,holdout-01,cpc,HIGH,incident,False,,,not monitored
+holdout,detector_v1,holdout-02,cpa,HIGH,incident,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-03,conversions,LOW,incident,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-04,ctr,LOW,incident,True,be0fe33f5c728dd98709,0.0000000000,matched
+holdout,detector_v1,holdout-05,ctr,HIGH,incident,True,b99a209d1b8a1ac2eb25,0.0000000000,matched
+holdout,detector_v1,holdout-06,spend,MEDIUM,incident,True,b434e82a08c711a48f3e,0.0000000000,matched
+holdout,detector_v1,holdout-07,revenue,LOW,incident,True,,,no matching detection
+holdout,detector_v1,holdout-08,platform_roas,HIGH,incident,True,f4d0d51c00d4517e0c53,0.0000000000,matched
+holdout,detector_v1,holdout-09,spend,HIGH,incident,True,2da44c86f56101b8fad8,0.0000000000,matched
+holdout,detector_v1,holdout-10,revenue,MEDIUM,incident,True,92c5551a1ebe05de1eee,0.0000000000,matched
+holdout,detector_v1,holdout-11,ctr,MEDIUM,incident,True,bd58a3d9677682fd4506,0.0000000000,matched
+holdout,detector_v1,holdout-12,spend,LOW,incident,True,b9629f952088dac66aca,0.0000000000,matched
+holdout,detector_v1,holdout-13,conversions,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v1,holdout-14,cpc,LOW,incident,False,,,not monitored
+holdout,detector_v1,holdout-15,conversions,HIGH,incident,True,ec5343fcb1e9ca470e85,0.0000000000,matched
+holdout,detector_v1,holdout-16,cpa,MEDIUM,incident,True,cffb7ba5499bdd3a4cd2,0.0000000000,matched
+holdout,detector_v1,holdout-17,platform_roas,LOW,incident,True,,,no matching detection
+holdout,detector_v1,holdout-18,platform_roas,MEDIUM,incident,True,b43c0abe4b508a584bfd,0.0000000000,matched
+holdout,detector_v1,holdout-19,revenue,HIGH,incident,True,fa55da8062166df86176,0.0000000000,matched
+holdout,detector_v1,holdout-20,cpa,LOW,incident,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-21,cpc,MEDIUM,incident,False,,,not monitored
+holdout,detector_v1,holdout-01,cpc,HIGH,actionable,False,,,not monitored
+holdout,detector_v1,holdout-02,cpa,HIGH,actionable,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-03,conversions,LOW,actionable,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-04,ctr,LOW,actionable,True,be0fe33f5c728dd98709,0.0000000000,matched
+holdout,detector_v1,holdout-05,ctr,HIGH,actionable,True,b99a209d1b8a1ac2eb25,0.0000000000,matched
+holdout,detector_v1,holdout-06,spend,MEDIUM,actionable,True,b434e82a08c711a48f3e,0.0000000000,matched
+holdout,detector_v1,holdout-07,revenue,LOW,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-08,platform_roas,HIGH,actionable,True,f4d0d51c00d4517e0c53,0.0000000000,matched
+holdout,detector_v1,holdout-09,spend,HIGH,actionable,True,2da44c86f56101b8fad8,0.0000000000,matched
+holdout,detector_v1,holdout-10,revenue,MEDIUM,actionable,True,92c5551a1ebe05de1eee,0.0000000000,matched
+holdout,detector_v1,holdout-11,ctr,MEDIUM,actionable,True,bd58a3d9677682fd4506,0.0000000000,matched
+holdout,detector_v1,holdout-12,spend,LOW,actionable,True,b9629f952088dac66aca,0.0000000000,matched
+holdout,detector_v1,holdout-13,conversions,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-14,cpc,LOW,actionable,False,,,not monitored
+holdout,detector_v1,holdout-15,conversions,HIGH,actionable,True,ec5343fcb1e9ca470e85,0.0000000000,matched
+holdout,detector_v1,holdout-16,cpa,MEDIUM,actionable,True,cffb7ba5499bdd3a4cd2,0.0000000000,matched
+holdout,detector_v1,holdout-17,platform_roas,LOW,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-18,platform_roas,MEDIUM,actionable,True,b43c0abe4b508a584bfd,0.0000000000,matched
+holdout,detector_v1,holdout-19,revenue,HIGH,actionable,True,fa55da8062166df86176,0.0000000000,matched
+holdout,detector_v1,holdout-20,cpa,LOW,actionable,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-21,cpc,MEDIUM,actionable,False,,,not monitored
+holdout,seasonal_conservative,holdout-01,cpc,HIGH,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-02,cpa,HIGH,alert,False,,,LOW_VOLUME
+holdout,seasonal_conservative,holdout-03,conversions,LOW,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-04,ctr,LOW,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-05,ctr,HIGH,alert,True,c2089f46441e54d50527,0.0000000000,matched
+holdout,seasonal_conservative,holdout-06,spend,MEDIUM,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-07,revenue,LOW,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-08,platform_roas,HIGH,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-09,spend,HIGH,alert,True,b61f35c2c2809c13df0a,0.0000000000,matched
+holdout,seasonal_conservative,holdout-10,revenue,MEDIUM,alert,True,f1a5cfc59e5328cf524f,0.0000000000,matched
+holdout,seasonal_conservative,holdout-11,ctr,MEDIUM,alert,True,5dd8b393b7603f780f3e,0.0000000000,matched
+holdout,seasonal_conservative,holdout-12,spend,LOW,alert,True,3f48f4134e76a3a685bb,0.0000000000,matched
+holdout,seasonal_conservative,holdout-13,conversions,MEDIUM,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-14,cpc,LOW,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-15,conversions,HIGH,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-16,cpa,MEDIUM,alert,True,66a1c71269fabb23bd74,0.0000000000,matched
+holdout,seasonal_conservative,holdout-17,platform_roas,LOW,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-18,platform_roas,MEDIUM,alert,True,,,no matching detection
+holdout,seasonal_conservative,holdout-19,revenue,HIGH,alert,True,8d9fd880fe8270132928,0.0000000000,matched
+holdout,seasonal_conservative,holdout-20,cpa,LOW,alert,False,,,LOW_VOLUME
+holdout,seasonal_conservative,holdout-21,cpc,MEDIUM,alert,True,1bbcd4301cc4b03c442f,0.0000000000,matched
+holdout,seasonal_conservative,holdout-01,cpc,HIGH,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-02,cpa,HIGH,incident,False,,,LOW_VOLUME
+holdout,seasonal_conservative,holdout-03,conversions,LOW,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-04,ctr,LOW,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-05,ctr,HIGH,incident,True,4e33871cb0d4cbc86cd2,0.0000000000,matched
+holdout,seasonal_conservative,holdout-06,spend,MEDIUM,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-07,revenue,LOW,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-08,platform_roas,HIGH,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-09,spend,HIGH,incident,True,527e6ee7dd387eeeba2c,0.0000000000,matched
+holdout,seasonal_conservative,holdout-10,revenue,MEDIUM,incident,True,67b9acd5fb8a58c6bb51,0.0000000000,matched
+holdout,seasonal_conservative,holdout-11,ctr,MEDIUM,incident,True,661792c66f8d78019c73,0.0000000000,matched
+holdout,seasonal_conservative,holdout-12,spend,LOW,incident,True,8f2d3498928a45182b30,0.0000000000,matched
+holdout,seasonal_conservative,holdout-13,conversions,MEDIUM,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-14,cpc,LOW,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-15,conversions,HIGH,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-16,cpa,MEDIUM,incident,True,4072f6a7ff47b0860974,0.0000000000,matched
+holdout,seasonal_conservative,holdout-17,platform_roas,LOW,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-18,platform_roas,MEDIUM,incident,True,,,no matching detection
+holdout,seasonal_conservative,holdout-19,revenue,HIGH,incident,True,a871bfce3c4858770488,0.0000000000,matched
+holdout,seasonal_conservative,holdout-20,cpa,LOW,incident,False,,,LOW_VOLUME
+holdout,seasonal_conservative,holdout-21,cpc,MEDIUM,incident,True,28e96f3e7a4e0609f8f0,0.0000000000,matched
+holdout,seasonal_conservative,holdout-01,cpc,HIGH,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-02,cpa,HIGH,actionable,False,,,LOW_VOLUME
+holdout,seasonal_conservative,holdout-03,conversions,LOW,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-04,ctr,LOW,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-05,ctr,HIGH,actionable,True,4e33871cb0d4cbc86cd2,0.0000000000,matched
+holdout,seasonal_conservative,holdout-06,spend,MEDIUM,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-07,revenue,LOW,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-08,platform_roas,HIGH,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-09,spend,HIGH,actionable,True,527e6ee7dd387eeeba2c,0.0000000000,matched
+holdout,seasonal_conservative,holdout-10,revenue,MEDIUM,actionable,True,67b9acd5fb8a58c6bb51,0.0000000000,matched
+holdout,seasonal_conservative,holdout-11,ctr,MEDIUM,actionable,True,661792c66f8d78019c73,0.0000000000,matched
+holdout,seasonal_conservative,holdout-12,spend,LOW,actionable,True,8f2d3498928a45182b30,0.0000000000,matched
+holdout,seasonal_conservative,holdout-13,conversions,MEDIUM,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-14,cpc,LOW,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-15,conversions,HIGH,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-16,cpa,MEDIUM,actionable,True,4072f6a7ff47b0860974,0.0000000000,matched
+holdout,seasonal_conservative,holdout-17,platform_roas,LOW,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-18,platform_roas,MEDIUM,actionable,True,,,no matching detection
+holdout,seasonal_conservative,holdout-19,revenue,HIGH,actionable,True,a871bfce3c4858770488,0.0000000000,matched
+holdout,seasonal_conservative,holdout-20,cpa,LOW,actionable,False,,,LOW_VOLUME
+holdout,seasonal_conservative,holdout-21,cpc,MEDIUM,actionable,True,28e96f3e7a4e0609f8f0,0.0000000000,matched

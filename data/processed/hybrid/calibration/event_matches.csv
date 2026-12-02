@@ -1,0 +1,406 @@
+split,detector,event_id,kpi_id,intensity,unit,evaluable,matched_id,delay_days,reason
+calibration,detector_v3_balanced,calibration-01,cpa,MEDIUM,alert,True,cb933e030b7291ba9452,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-02,spend,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-03,ctr,LOW,alert,True,6b4def09a62a075e238c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-04,conversions,HIGH,alert,True,16ba036e89d171ca9e54,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-05,ctr,HIGH,alert,True,d25bd6fec63e1613ec6c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-06,revenue,HIGH,alert,True,3471dce0c30e1359bbb5,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-07,spend,LOW,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-08,platform_roas,LOW,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-09,cpc,HIGH,alert,True,663a883199af2a3e1d65,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-10,cpc,MEDIUM,alert,True,ca3672388cfdeccb71e5,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-11,conversions,MEDIUM,alert,True,5eec6166432bb61d9491,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-12,cpa,HIGH,alert,True,5aa8e09cc9fb010dade4,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-13,cpa,LOW,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-14,platform_roas,HIGH,alert,True,7e26529418a841deb86b,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-15,ctr,MEDIUM,alert,True,29b0357cf6718873e101,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-16,revenue,MEDIUM,alert,True,1eb8ab128913160b808b,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-17,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-18,cpc,LOW,alert,True,6a2d65e1167b77de833f,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-19,platform_roas,MEDIUM,alert,True,d4e6ada2fa274c4c19c9,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-20,conversions,LOW,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-21,spend,HIGH,alert,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-H01,revenue,CRITICAL,alert,True,7a8f7bba87ad5bb59ab2,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H02,conversions,HIGH,alert,True,3efd6825fd0fa4f3c26c,1.0000000000,matched
+calibration,detector_v3_balanced,calibration-H03,sessions,HIGH,alert,True,c3a7cb2b83651328d63b,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H04,ga4_events_per_signup,HIGH,alert,True,ead33da334a9b1bcd46e,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H05,ctr,HIGH,alert,True,8366c74c1778f9ea0284,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H06,revenue,LOW,alert,True,872662e5276d55225223,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-01,cpa,MEDIUM,incident,True,4b586b700f3c2e25ecf6,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-02,spend,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-03,ctr,LOW,incident,True,0bf9032aa666aa71af2c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-04,conversions,HIGH,incident,True,932a1fba7f1accaf3da8,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-05,ctr,HIGH,incident,True,3aea2601ce0e0ff70dcf,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-06,revenue,HIGH,incident,True,fcec871dbbc42163b6f2,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-07,spend,LOW,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-08,platform_roas,LOW,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-09,cpc,HIGH,incident,True,123cae476e973545c035,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-10,cpc,MEDIUM,incident,True,ca1a52c745614cca2c5a,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-11,conversions,MEDIUM,incident,True,9850599f3fa9e08daf5c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-12,cpa,HIGH,incident,True,095f7915c085aab68535,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-13,cpa,LOW,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-14,platform_roas,HIGH,incident,True,7d266c4b777df8cd9e9e,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-15,ctr,MEDIUM,incident,True,31d7e599a9530b18825d,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-16,revenue,MEDIUM,incident,True,5729120ca650c43ea48a,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-17,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-18,cpc,LOW,incident,True,c53bf6ce3a6d250f57f2,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-19,platform_roas,MEDIUM,incident,True,d936ff42309baaa22b1c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-20,conversions,LOW,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-21,spend,HIGH,incident,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-H01,revenue,CRITICAL,incident,True,f762d4b6725452d86d73,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H02,conversions,HIGH,incident,True,f938066c5fa2db6b932d,1.0000000000,matched
+calibration,detector_v3_balanced,calibration-H03,sessions,HIGH,incident,True,db8a6300ade1c50f02af,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H04,ga4_events_per_signup,HIGH,incident,True,a9faecf13f3b50248fc9,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H05,ctr,HIGH,incident,True,31dd48cb519555ff9f8c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H06,revenue,LOW,incident,True,83a1440303ee73167805,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-01,cpa,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-02,spend,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-03,ctr,LOW,actionable,True,0bf9032aa666aa71af2c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-04,conversions,HIGH,actionable,True,932a1fba7f1accaf3da8,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-05,ctr,HIGH,actionable,True,3aea2601ce0e0ff70dcf,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-06,revenue,HIGH,actionable,True,fcec871dbbc42163b6f2,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-07,spend,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-08,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-09,cpc,HIGH,actionable,True,123cae476e973545c035,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-10,cpc,MEDIUM,actionable,True,ca1a52c745614cca2c5a,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-11,conversions,MEDIUM,actionable,True,9850599f3fa9e08daf5c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-12,cpa,HIGH,actionable,True,095f7915c085aab68535,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-13,cpa,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-14,platform_roas,HIGH,actionable,True,7d266c4b777df8cd9e9e,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-15,ctr,MEDIUM,actionable,True,31d7e599a9530b18825d,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-16,revenue,MEDIUM,actionable,True,5729120ca650c43ea48a,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-17,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-18,cpc,LOW,actionable,True,c53bf6ce3a6d250f57f2,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-19,platform_roas,MEDIUM,actionable,True,d936ff42309baaa22b1c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-20,conversions,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-21,spend,HIGH,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-H01,revenue,CRITICAL,actionable,True,f762d4b6725452d86d73,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H02,conversions,HIGH,actionable,True,f938066c5fa2db6b932d,1.0000000000,matched
+calibration,detector_v3_balanced,calibration-H03,sessions,HIGH,actionable,True,db8a6300ade1c50f02af,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H04,ga4_events_per_signup,HIGH,actionable,True,,,no matching detection
+calibration,detector_v3_balanced,calibration-H05,ctr,HIGH,actionable,True,31dd48cb519555ff9f8c,0.0000000000,matched
+calibration,detector_v3_balanced,calibration-H06,revenue,LOW,actionable,True,83a1440303ee73167805,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-01,cpa,MEDIUM,alert,True,32c3c181f503a330461e,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-02,spend,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-03,ctr,LOW,alert,True,932dc68e60e6606150ec,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-04,conversions,HIGH,alert,True,ac1ca525f08eaa8674e0,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-05,ctr,HIGH,alert,True,6c5a848152348637ff4a,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-06,revenue,HIGH,alert,True,7452e1604c6edd1789f3,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-07,spend,LOW,alert,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-08,platform_roas,LOW,alert,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-09,cpc,HIGH,alert,True,b8c3000442c3d5b96441,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-10,cpc,MEDIUM,alert,True,085e1fd35a31f8d4af6f,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-11,conversions,MEDIUM,alert,True,ea7fb678f9ae5505291e,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-12,cpa,HIGH,alert,True,74f4c82014d7db9b4672,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-13,cpa,LOW,alert,True,e42388aa9de0b749c207,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-14,platform_roas,HIGH,alert,True,0f754c3f4f211a3a0f46,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-15,ctr,MEDIUM,alert,True,447a8adb98aacd7592f4,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-16,revenue,MEDIUM,alert,True,e08db8341013ba274b49,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-17,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-18,cpc,LOW,alert,True,64681da3ecc2aa8339ce,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-19,platform_roas,MEDIUM,alert,True,560d0c43d2e3f8f24fac,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-20,conversions,LOW,alert,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-21,spend,HIGH,alert,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-H01,revenue,CRITICAL,alert,True,68a6cc7a8ed03f97f57e,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H02,conversions,HIGH,alert,True,796e0149f4853f615d4d,1.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H03,sessions,HIGH,alert,True,7da78c3d92302af07791,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H04,ga4_events_per_signup,HIGH,alert,True,a8d5f6acdc9d2d547bc1,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H05,ctr,HIGH,alert,True,72c563cc8b52f445aa90,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H06,revenue,LOW,alert,True,463b5bee125718cf0f6c,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-01,cpa,MEDIUM,incident,True,895494f28cadcadcb4f0,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-02,spend,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-03,ctr,LOW,incident,True,f3f5e8c3632910f24fb6,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-04,conversions,HIGH,incident,True,5a4b30d41c01cffd9567,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-05,ctr,HIGH,incident,True,f6f935b05aad56055339,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-06,revenue,HIGH,incident,True,5304259df2f047e345b3,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-07,spend,LOW,incident,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-08,platform_roas,LOW,incident,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-09,cpc,HIGH,incident,True,88459cf23a6b673450ab,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-10,cpc,MEDIUM,incident,True,ca80d42ace6134101ebc,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-11,conversions,MEDIUM,incident,True,34bae336cbce7380c32c,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-12,cpa,HIGH,incident,True,7afa17f922bc73e06f1c,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-13,cpa,LOW,incident,True,dfa88b22b986a0e8f14b,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-14,platform_roas,HIGH,incident,True,34a1578feb252c3dcd35,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-15,ctr,MEDIUM,incident,True,dc834abed901877d0082,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-16,revenue,MEDIUM,incident,True,1ae4b8676989b28b4d9f,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-17,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-18,cpc,LOW,incident,True,ed1026a4bc2286e886d6,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-19,platform_roas,MEDIUM,incident,True,19e57ccd91ec170d9db8,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-20,conversions,LOW,incident,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-21,spend,HIGH,incident,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-H01,revenue,CRITICAL,incident,True,4d6579bcd5ff5dc72c92,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H02,conversions,HIGH,incident,True,c75f8c84597e74686958,1.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H03,sessions,HIGH,incident,True,e7395414dcec962f7fe5,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H04,ga4_events_per_signup,HIGH,incident,True,f217c5b9789c7d14f11e,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H05,ctr,HIGH,incident,True,87c64d8cb6fcc339e77e,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H06,revenue,LOW,incident,True,18caecc242f4cb0240d6,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-01,cpa,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-02,spend,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-03,ctr,LOW,actionable,True,f3f5e8c3632910f24fb6,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-04,conversions,HIGH,actionable,True,5a4b30d41c01cffd9567,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-05,ctr,HIGH,actionable,True,f6f935b05aad56055339,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-06,revenue,HIGH,actionable,True,5304259df2f047e345b3,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-07,spend,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-08,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-09,cpc,HIGH,actionable,True,88459cf23a6b673450ab,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-10,cpc,MEDIUM,actionable,True,ca80d42ace6134101ebc,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-11,conversions,MEDIUM,actionable,True,34bae336cbce7380c32c,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-12,cpa,HIGH,actionable,True,7afa17f922bc73e06f1c,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-13,cpa,LOW,actionable,True,dfa88b22b986a0e8f14b,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-14,platform_roas,HIGH,actionable,True,34a1578feb252c3dcd35,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-15,ctr,MEDIUM,actionable,True,dc834abed901877d0082,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-16,revenue,MEDIUM,actionable,True,1ae4b8676989b28b4d9f,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-17,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-18,cpc,LOW,actionable,True,ed1026a4bc2286e886d6,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-19,platform_roas,MEDIUM,actionable,True,19e57ccd91ec170d9db8,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-20,conversions,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-21,spend,HIGH,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-H01,revenue,CRITICAL,actionable,True,4d6579bcd5ff5dc72c92,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H02,conversions,HIGH,actionable,True,c75f8c84597e74686958,1.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H03,sessions,HIGH,actionable,True,e7395414dcec962f7fe5,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H04,ga4_events_per_signup,HIGH,actionable,True,,,no matching detection
+calibration,detector_v3_sensitive,calibration-H05,ctr,HIGH,actionable,True,87c64d8cb6fcc339e77e,0.0000000000,matched
+calibration,detector_v3_sensitive,calibration-H06,revenue,LOW,actionable,True,18caecc242f4cb0240d6,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-01,cpa,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-02,spend,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-03,ctr,LOW,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-04,conversions,HIGH,alert,True,bf781f70f2966b547884,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-05,ctr,HIGH,alert,True,8a32d4f414340ae9272f,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-06,revenue,HIGH,alert,True,f462645cc051da9470fb,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-07,spend,LOW,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-08,platform_roas,LOW,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-09,cpc,HIGH,alert,True,9f5d40ff4262ef2001d3,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-10,cpc,MEDIUM,alert,True,86f215aece782dec3cd0,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-11,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-12,cpa,HIGH,alert,True,2444d3822a83a5b98f9e,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-13,cpa,LOW,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-14,platform_roas,HIGH,alert,True,ac8798b42ce4d17f9e1f,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-15,ctr,MEDIUM,alert,True,fa45b8d696333693181c,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-16,revenue,MEDIUM,alert,True,4c6087eeaca481d2533f,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-17,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-18,cpc,LOW,alert,True,aea7a7e7067bd6ad0848,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-19,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-20,conversions,LOW,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-21,spend,HIGH,alert,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-H01,revenue,CRITICAL,alert,True,1fdcee3527302db496ec,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H02,conversions,HIGH,alert,True,f7143de34f379346dba6,2.0000000000,matched
+calibration,detector_v3_guarded,calibration-H03,sessions,HIGH,alert,True,4225dfe59d781f98f57d,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H04,ga4_events_per_signup,HIGH,alert,True,887c33e12fca48b00973,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H05,ctr,HIGH,alert,True,d5cfe255c66a85eaba9b,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H06,revenue,LOW,alert,True,7c65f5fc0a97aa276fa9,2.0000000000,matched
+calibration,detector_v3_guarded,calibration-01,cpa,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-02,spend,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-03,ctr,LOW,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-04,conversions,HIGH,incident,True,a9d6fdfcbcc2f2b2549c,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-05,ctr,HIGH,incident,True,bfbed3d2073c50066159,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-06,revenue,HIGH,incident,True,7da831d3ddd7f28701c7,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-07,spend,LOW,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-08,platform_roas,LOW,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-09,cpc,HIGH,incident,True,94d9a613c1a3010b70f0,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-10,cpc,MEDIUM,incident,True,759110f8fa02ec0ac4ec,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-11,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-12,cpa,HIGH,incident,True,5013c17fb849bb3cc75b,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-13,cpa,LOW,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-14,platform_roas,HIGH,incident,True,19e66f4839ac45d0f7e5,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-15,ctr,MEDIUM,incident,True,5301164e7eeb5d4d57d1,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-16,revenue,MEDIUM,incident,True,4dd03a5746e37275ebab,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-17,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-18,cpc,LOW,incident,True,c242ecd5acb76bf26537,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-19,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-20,conversions,LOW,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-21,spend,HIGH,incident,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-H01,revenue,CRITICAL,incident,True,7be9c8d5b26005dee0af,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H02,conversions,HIGH,incident,True,5d0e85318afd38dfe2b9,2.0000000000,matched
+calibration,detector_v3_guarded,calibration-H03,sessions,HIGH,incident,True,499c29593254e2023bd6,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H04,ga4_events_per_signup,HIGH,incident,True,68448c035b98fe2d4d3c,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H05,ctr,HIGH,incident,True,66cd384a68195457cc60,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H06,revenue,LOW,incident,True,33bc9e9e3d722fd2ba07,2.0000000000,matched
+calibration,detector_v3_guarded,calibration-01,cpa,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-02,spend,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-03,ctr,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-04,conversions,HIGH,actionable,True,a9d6fdfcbcc2f2b2549c,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-05,ctr,HIGH,actionable,True,bfbed3d2073c50066159,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-06,revenue,HIGH,actionable,True,7da831d3ddd7f28701c7,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-07,spend,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-08,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-09,cpc,HIGH,actionable,True,94d9a613c1a3010b70f0,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-10,cpc,MEDIUM,actionable,True,759110f8fa02ec0ac4ec,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-11,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-12,cpa,HIGH,actionable,True,5013c17fb849bb3cc75b,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-13,cpa,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-14,platform_roas,HIGH,actionable,True,19e66f4839ac45d0f7e5,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-15,ctr,MEDIUM,actionable,True,5301164e7eeb5d4d57d1,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-16,revenue,MEDIUM,actionable,True,4dd03a5746e37275ebab,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-17,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-18,cpc,LOW,actionable,True,c242ecd5acb76bf26537,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-19,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-20,conversions,LOW,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-21,spend,HIGH,actionable,True,,,no matching detection
+calibration,detector_v3_guarded,calibration-H01,revenue,CRITICAL,actionable,True,7be9c8d5b26005dee0af,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H02,conversions,HIGH,actionable,True,5d0e85318afd38dfe2b9,2.0000000000,matched
+calibration,detector_v3_guarded,calibration-H03,sessions,HIGH,actionable,True,499c29593254e2023bd6,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H04,ga4_events_per_signup,HIGH,actionable,True,68448c035b98fe2d4d3c,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H05,ctr,HIGH,actionable,True,66cd384a68195457cc60,0.0000000000,matched
+calibration,detector_v3_guarded,calibration-H06,revenue,LOW,actionable,True,33bc9e9e3d722fd2ba07,2.0000000000,matched
+calibration,detector_v1,calibration-01,cpa,MEDIUM,alert,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-02,spend,MEDIUM,alert,True,7eb3a01280e0fe610007,0.0000000000,matched
+calibration,detector_v1,calibration-03,ctr,LOW,alert,True,37b048eec30126e4494c,0.0000000000,matched
+calibration,detector_v1,calibration-04,conversions,HIGH,alert,True,8e42209e9a0475f236ec,0.0000000000,matched
+calibration,detector_v1,calibration-05,ctr,HIGH,alert,True,068b6845891e089fa89e,0.0000000000,matched
+calibration,detector_v1,calibration-06,revenue,HIGH,alert,True,e469e824de8b34817bc5,0.0000000000,matched
+calibration,detector_v1,calibration-07,spend,LOW,alert,True,56bbbfff0d93266956fe,0.0000000000,matched
+calibration,detector_v1,calibration-08,platform_roas,LOW,alert,True,,,no matching detection
+calibration,detector_v1,calibration-09,cpc,HIGH,alert,False,,,not monitored
+calibration,detector_v1,calibration-10,cpc,MEDIUM,alert,False,,,not monitored
+calibration,detector_v1,calibration-11,conversions,MEDIUM,alert,True,f1abc4344e9e75259fd8,0.0000000000,matched
+calibration,detector_v1,calibration-12,cpa,HIGH,alert,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-13,cpa,LOW,alert,True,f50bd3ca080b61a7eeb5,0.0000000000,matched
+calibration,detector_v1,calibration-14,platform_roas,HIGH,alert,True,8a7532f9f9cf89e382b6,0.0000000000,matched
+calibration,detector_v1,calibration-15,ctr,MEDIUM,alert,True,5c309c1f2b35f1205e04,0.0000000000,matched
+calibration,detector_v1,calibration-16,revenue,MEDIUM,alert,True,d3117ee80c57c35409ae,0.0000000000,matched
+calibration,detector_v1,calibration-17,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v1,calibration-18,cpc,LOW,alert,False,,,not monitored
+calibration,detector_v1,calibration-19,platform_roas,MEDIUM,alert,True,59f083725eb1ecaf1357,0.0000000000,matched
+calibration,detector_v1,calibration-20,conversions,LOW,alert,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-21,spend,HIGH,alert,True,19a79fe3fda636553a6b,0.0000000000,matched
+calibration,detector_v1,calibration-H01,revenue,CRITICAL,alert,True,23723e27ba68e2411fa0,0.0000000000,matched
+calibration,detector_v1,calibration-H02,conversions,HIGH,alert,False,,,not monitored
+calibration,detector_v1,calibration-H03,sessions,HIGH,alert,True,4906f10b1e9707a6c122,0.0000000000,matched
+calibration,detector_v1,calibration-H04,ga4_events_per_signup,HIGH,alert,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-H05,ctr,HIGH,alert,False,,,not monitored
+calibration,detector_v1,calibration-H06,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v1,calibration-01,cpa,MEDIUM,incident,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-02,spend,MEDIUM,incident,True,0f28439a87ddb2388415,0.0000000000,matched
+calibration,detector_v1,calibration-03,ctr,LOW,incident,True,8b104cef8c6c669dccd6,0.0000000000,matched
+calibration,detector_v1,calibration-04,conversions,HIGH,incident,True,26389ae5d79a3248cd9b,0.0000000000,matched
+calibration,detector_v1,calibration-05,ctr,HIGH,incident,True,89d4fba25763b4b21fdd,0.0000000000,matched
+calibration,detector_v1,calibration-06,revenue,HIGH,incident,True,80f0bc50b65039fbe47d,0.0000000000,matched
+calibration,detector_v1,calibration-07,spend,LOW,incident,True,4dfab4892024c7a5a21e,0.0000000000,matched
+calibration,detector_v1,calibration-08,platform_roas,LOW,incident,True,,,no matching detection
+calibration,detector_v1,calibration-09,cpc,HIGH,incident,False,,,not monitored
+calibration,detector_v1,calibration-10,cpc,MEDIUM,incident,False,,,not monitored
+calibration,detector_v1,calibration-11,conversions,MEDIUM,incident,True,18ca6174ca071c888202,0.0000000000,matched
+calibration,detector_v1,calibration-12,cpa,HIGH,incident,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-13,cpa,LOW,incident,True,7cf75e51c496c660eac8,0.0000000000,matched
+calibration,detector_v1,calibration-14,platform_roas,HIGH,incident,True,51229be9ae72f66ce5da,0.0000000000,matched
+calibration,detector_v1,calibration-15,ctr,MEDIUM,incident,True,96895348930de462a833,0.0000000000,matched
+calibration,detector_v1,calibration-16,revenue,MEDIUM,incident,True,989d4d8b7cdea14c39b5,0.0000000000,matched
+calibration,detector_v1,calibration-17,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v1,calibration-18,cpc,LOW,incident,False,,,not monitored
+calibration,detector_v1,calibration-19,platform_roas,MEDIUM,incident,True,772a0a0bc6320bb4d529,0.0000000000,matched
+calibration,detector_v1,calibration-20,conversions,LOW,incident,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-21,spend,HIGH,incident,True,48599521fb1c48a9d752,0.0000000000,matched
+calibration,detector_v1,calibration-H01,revenue,CRITICAL,incident,True,133c875cfeb7a81d942e,0.0000000000,matched
+calibration,detector_v1,calibration-H02,conversions,HIGH,incident,False,,,not monitored
+calibration,detector_v1,calibration-H03,sessions,HIGH,incident,True,0b3eb1d4aff82d181d3f,0.0000000000,matched
+calibration,detector_v1,calibration-H04,ga4_events_per_signup,HIGH,incident,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-H05,ctr,HIGH,incident,False,,,not monitored
+calibration,detector_v1,calibration-H06,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v1,calibration-01,cpa,MEDIUM,actionable,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-02,spend,MEDIUM,actionable,True,0f28439a87ddb2388415,0.0000000000,matched
+calibration,detector_v1,calibration-03,ctr,LOW,actionable,True,8b104cef8c6c669dccd6,0.0000000000,matched
+calibration,detector_v1,calibration-04,conversions,HIGH,actionable,True,26389ae5d79a3248cd9b,0.0000000000,matched
+calibration,detector_v1,calibration-05,ctr,HIGH,actionable,True,89d4fba25763b4b21fdd,0.0000000000,matched
+calibration,detector_v1,calibration-06,revenue,HIGH,actionable,True,80f0bc50b65039fbe47d,0.0000000000,matched
+calibration,detector_v1,calibration-07,spend,LOW,actionable,True,4dfab4892024c7a5a21e,0.0000000000,matched
+calibration,detector_v1,calibration-08,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,detector_v1,calibration-09,cpc,HIGH,actionable,False,,,not monitored
+calibration,detector_v1,calibration-10,cpc,MEDIUM,actionable,False,,,not monitored
+calibration,detector_v1,calibration-11,conversions,MEDIUM,actionable,True,18ca6174ca071c888202,0.0000000000,matched
+calibration,detector_v1,calibration-12,cpa,HIGH,actionable,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-13,cpa,LOW,actionable,True,7cf75e51c496c660eac8,0.0000000000,matched
+calibration,detector_v1,calibration-14,platform_roas,HIGH,actionable,True,51229be9ae72f66ce5da,0.0000000000,matched
+calibration,detector_v1,calibration-15,ctr,MEDIUM,actionable,True,96895348930de462a833,0.0000000000,matched
+calibration,detector_v1,calibration-16,revenue,MEDIUM,actionable,True,989d4d8b7cdea14c39b5,0.0000000000,matched
+calibration,detector_v1,calibration-17,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v1,calibration-18,cpc,LOW,actionable,False,,,not monitored
+calibration,detector_v1,calibration-19,platform_roas,MEDIUM,actionable,True,772a0a0bc6320bb4d529,0.0000000000,matched
+calibration,detector_v1,calibration-20,conversions,LOW,actionable,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-21,spend,HIGH,actionable,True,48599521fb1c48a9d752,0.0000000000,matched
+calibration,detector_v1,calibration-H01,revenue,CRITICAL,actionable,True,133c875cfeb7a81d942e,0.0000000000,matched
+calibration,detector_v1,calibration-H02,conversions,HIGH,actionable,False,,,not monitored
+calibration,detector_v1,calibration-H03,sessions,HIGH,actionable,True,0b3eb1d4aff82d181d3f,0.0000000000,matched
+calibration,detector_v1,calibration-H04,ga4_events_per_signup,HIGH,actionable,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-H05,ctr,HIGH,actionable,False,,,not monitored
+calibration,detector_v1,calibration-H06,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-01,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+calibration,detector_v2,calibration-02,spend,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v2,calibration-03,ctr,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-04,conversions,HIGH,alert,True,,,no matching detection
+calibration,detector_v2,calibration-05,ctr,HIGH,alert,True,7d15966aed606002fe4c,0.0000000000,matched
+calibration,detector_v2,calibration-06,revenue,HIGH,alert,True,,,no matching detection
+calibration,detector_v2,calibration-07,spend,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-08,platform_roas,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-09,cpc,HIGH,alert,True,279d6091c3315c61d082,0.0000000000,matched
+calibration,detector_v2,calibration-10,cpc,MEDIUM,alert,True,98331da6da024dabaa4b,0.0000000000,matched
+calibration,detector_v2,calibration-11,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v2,calibration-12,cpa,HIGH,alert,True,8a67c8f8780387b9aee8,1.0000000000,matched
+calibration,detector_v2,calibration-13,cpa,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-14,platform_roas,HIGH,alert,True,,,no matching detection
+calibration,detector_v2,calibration-15,ctr,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v2,calibration-16,revenue,MEDIUM,alert,True,93063eb7c93259583ee4,0.0000000000,matched
+calibration,detector_v2,calibration-17,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-18,cpc,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-19,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,detector_v2,calibration-20,conversions,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-21,spend,HIGH,alert,True,a96b879808ca22f0e338,0.0000000000,matched
+calibration,detector_v2,calibration-H01,revenue,CRITICAL,alert,False,,,not monitored
+calibration,detector_v2,calibration-H02,conversions,HIGH,alert,False,,,not monitored
+calibration,detector_v2,calibration-H03,sessions,HIGH,alert,True,c9f29151392aa90b0daa,0.0000000000,matched
+calibration,detector_v2,calibration-H04,ga4_events_per_signup,HIGH,alert,False,,,not monitored
+calibration,detector_v2,calibration-H05,ctr,HIGH,alert,False,,,not monitored
+calibration,detector_v2,calibration-H06,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v2,calibration-01,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+calibration,detector_v2,calibration-02,spend,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v2,calibration-03,ctr,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-04,conversions,HIGH,incident,True,,,no matching detection
+calibration,detector_v2,calibration-05,ctr,HIGH,incident,True,22a06ffb3aee0cc8bf10,0.0000000000,matched
+calibration,detector_v2,calibration-06,revenue,HIGH,incident,True,,,no matching detection
+calibration,detector_v2,calibration-07,spend,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-08,platform_roas,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-09,cpc,HIGH,incident,True,26971e6cc9579c972658,0.0000000000,matched
+calibration,detector_v2,calibration-10,cpc,MEDIUM,incident,True,5fa737f6c0ed81388036,0.0000000000,matched
+calibration,detector_v2,calibration-11,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v2,calibration-12,cpa,HIGH,incident,True,edc7ce7e3b26281c3e63,1.0000000000,matched
+calibration,detector_v2,calibration-13,cpa,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-14,platform_roas,HIGH,incident,True,,,no matching detection
+calibration,detector_v2,calibration-15,ctr,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v2,calibration-16,revenue,MEDIUM,incident,True,dd1907bfb4f9b427d2b6,0.0000000000,matched
+calibration,detector_v2,calibration-17,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-18,cpc,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-19,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,detector_v2,calibration-20,conversions,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-21,spend,HIGH,incident,True,dab0138ac5b95e3a49ca,0.0000000000,matched
+calibration,detector_v2,calibration-H01,revenue,CRITICAL,incident,False,,,not monitored
+calibration,detector_v2,calibration-H02,conversions,HIGH,incident,False,,,not monitored
+calibration,detector_v2,calibration-H03,sessions,HIGH,incident,True,e8d2fb24dc87c6ae9017,0.0000000000,matched
+calibration,detector_v2,calibration-H04,ga4_events_per_signup,HIGH,incident,False,,,not monitored
+calibration,detector_v2,calibration-H05,ctr,HIGH,incident,False,,,not monitored
+calibration,detector_v2,calibration-H06,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v2,calibration-01,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+calibration,detector_v2,calibration-02,spend,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-03,ctr,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-04,conversions,HIGH,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-05,ctr,HIGH,actionable,True,22a06ffb3aee0cc8bf10,0.0000000000,matched
+calibration,detector_v2,calibration-06,revenue,HIGH,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-07,spend,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-08,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-09,cpc,HIGH,actionable,True,26971e6cc9579c972658,0.0000000000,matched
+calibration,detector_v2,calibration-10,cpc,MEDIUM,actionable,True,5fa737f6c0ed81388036,0.0000000000,matched
+calibration,detector_v2,calibration-11,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-12,cpa,HIGH,actionable,True,edc7ce7e3b26281c3e63,1.0000000000,matched
+calibration,detector_v2,calibration-13,cpa,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-14,platform_roas,HIGH,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-15,ctr,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-16,revenue,MEDIUM,actionable,True,dd1907bfb4f9b427d2b6,0.0000000000,matched
+calibration,detector_v2,calibration-17,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-18,cpc,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-19,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-20,conversions,LOW,actionable,True,,,no matching detection
+calibration,detector_v2,calibration-21,spend,HIGH,actionable,True,dab0138ac5b95e3a49ca,0.0000000000,matched
+calibration,detector_v2,calibration-H01,revenue,CRITICAL,actionable,False,,,not monitored
+calibration,detector_v2,calibration-H02,conversions,HIGH,actionable,False,,,not monitored
+calibration,detector_v2,calibration-H03,sessions,HIGH,actionable,True,e8d2fb24dc87c6ae9017,0.0000000000,matched
+calibration,detector_v2,calibration-H04,ga4_events_per_signup,HIGH,actionable,False,,,not monitored
+calibration,detector_v2,calibration-H05,ctr,HIGH,actionable,False,,,not monitored
+calibration,detector_v2,calibration-H06,revenue,LOW,actionable,True,,,no matching detection

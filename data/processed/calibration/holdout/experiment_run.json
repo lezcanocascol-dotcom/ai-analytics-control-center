@@ -1,0 +1,97 @@
+{
+  "split": "holdout",
+  "seed": 829,
+  "quality_gate": {
+    "ga4_daily": "PASSED",
+    "google_ads_daily": "PASSED",
+    "meta_ads_daily": "PASSED",
+    "crm_subscriptions": "PASSED"
+  },
+  "input_hashes": {
+    "ga4_daily": "6642085c722129a723015c92df224c4d7077026d8160fba1542ea8d74e144bfb",
+    "google_ads_daily": "669ce3fbac27f85a28edcc2b574989a831897f51125909847103e8ed9be36929",
+    "meta_ads_daily": "0d70c1a295006817767f13c019486a123d30205da1063a6b14af75b0bd0039d6",
+    "crm_subscriptions": "9c20b9e399d8985de2be3513be325f89534b6820765c21105b332992d765e626"
+  },
+  "label_sha256": "cd6e0e6664981f7bac477e81c0c8a6e843491e90edf41e18efaa2d86c2feaa15",
+  "seconds": 34.074,
+  "detector_v1": {
+    "scenario": "calibration_holdout_v1",
+    "run_id": "6e16f30001f4b74c9508",
+    "kpi_run_id": "f65c449a39ac11a9f749",
+    "quality_run_id": "73dd1edfad3dc4a2fbe2",
+    "input_hashes": {
+      "marketing": "b988ba52fecaf2cbffaaf12e2fb25408eb558f943e4ecfc52fdc4dbce4a269bd",
+      "digital": "218529d228e80de0eeb5327889c97a7dd0e0ddd30ea1f44c8404e0562e0f1982",
+      "business": "01d82bbdf72b760800e3963590e843e9e1b1f26e36e344d6f6aedf17957eacd8",
+      "daily": "5968ebd8918fe5e586a46e57d68bd6764933a6fb1522957ec67748a0fb3e4f0f"
+    },
+    "monitored_kpis": [
+      "ad_conversion_rate",
+      "cancellations",
+      "conversions",
+      "cpa",
+      "ctr",
+      "engagement_rate",
+      "events_per_session",
+      "key_events",
+      "new_subscriptions",
+      "platform_roas",
+      "renewals",
+      "revenue",
+      "sessions",
+      "spend"
+    ],
+    "not_evaluable_kpis": [
+      "active_subscribers",
+      "arpu",
+      "cac",
+      "churn_rate",
+      "clicks",
+      "conversion_value",
+      "cpc",
+      "cpm",
+      "engaged_sessions",
+      "impressions",
+      "mrr",
+      "new_customers",
+      "session_conversion_rate",
+      "users"
+    ],
+    "cross_metrics_evaluated": [
+      "ga4_events_per_signup",
+      "platform_conversions_per_signup",
+      "revenue_per_paid_eur"
+    ],
+    "alerts": 3327,
+    "incidents": 2630,
+    "severity": {
+      "HIGH": 2034,
+      "MEDIUM": 1109,
+      "CRITICAL": 184
+    },
+    "availability": {
+      "NORMAL": 41424,
+      "NOT_APPLICABLE": 13177,
+      "INSUFFICIENT_HISTORY": 4179,
+      "ANOMALY": 3327,
+      "KPI_UNAVAILABLE": 353
+    },
+    "seconds": 17.85
+  },
+  "variants": [
+    {
+      "candidate": "seasonal_conservative",
+      "signals": 163,
+      "candidates": 70,
+      "incidents": 59,
+      "actionable": 59,
+      "critical_incidents": 7,
+      "critical_preserved": 7,
+      "daily_mean": 0.6555555555555556,
+      "daily_peak": 3,
+      "days_with_review": 38,
+      "days_at_least_three": 4
+    }
+  ]
+}

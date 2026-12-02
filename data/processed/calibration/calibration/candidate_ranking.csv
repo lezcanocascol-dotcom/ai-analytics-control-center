@@ -1,0 +1,6 @@
+split,detector,true_positives,false_positives,false_negatives,precision,recall,f1,unit,expected,evaluable,coverage,volume,mean_delay_days,no_injection_day_volume,daily_mean,meets_constraints
+calibration,seasonal_conservative,4,54,13,0.0689655172,0.2352941176,0.1066666667,incident,21,17,0.8095238095,58,0.5000000000,40,0.6444444444,False
+calibration,ewma_balanced,5,119,13,0.0403225806,0.2777777778,0.0704225352,incident,21,18,0.8571428571,124,0.2000000000,77,1.3777777778,False
+calibration,seasonal_balanced,7,206,11,0.0328638498,0.3888888889,0.0606060606,incident,21,18,0.8571428571,213,0.2857142857,125,2.3555555556,False
+calibration,median_balanced,5,162,13,0.0299401198,0.2777777778,0.0540540541,incident,21,18,0.8571428571,167,0.2000000000,106,1.8555555556,False
+calibration,seasonal_sensitive,10,367,8,0.0265251989,0.5555555556,0.0506329114,incident,21,18,0.8571428571,377,0.0000000000,230,4.0555555556,False

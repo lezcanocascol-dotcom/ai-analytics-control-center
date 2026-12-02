@@ -1,0 +1,53 @@
+{
+  "split": "holdout",
+  "seed": 1907,
+  "label_sha256": "4d09b7b159860666d7379fa7ca26306b247dba23c76b84c92424806b3e00c6e2",
+  "raw_hashes": {
+    "ga4_daily": "552f7d5c1e8f2467f43fc66c4eafa19036e9f5100a498ccd65d8ac746176edc1",
+    "google_ads_daily": "739eb4bc053500f63afd8333f8e933c31282ae545ece89258df1b76651cdf021",
+    "meta_ads_daily": "0f2b1bb1094ec9befb64e5a9a008b886c8a93f643fa173c2d880789967734a61",
+    "crm_subscriptions": "b175596dbc0f1a787c210baa0aed39b1db8264f7cb0a2331b2f8178e209349de"
+  },
+  "quality_run_id": "1102bfe81ef77d558b00",
+  "kpi_run_id": "5034e91c0358a11f2732",
+  "gates": {
+    "ga4_daily": "PASSED",
+    "google_ads_daily": "PASSED",
+    "meta_ads_daily": "PASSED",
+    "crm_subscriptions": "PASSED"
+  },
+  "burden": {
+    "detector_v3_sensitive": {
+      "candidates": 5541,
+      "incidents": 4098,
+      "actionable": 1144,
+      "critical": 617,
+      "critical_preserved": 617,
+      "daily_mean": 9.533333333333333,
+      "daily_peak": 32,
+      "zero_review_days": 15
+    },
+    "detector_v1": {
+      "candidates": 4852,
+      "incidents": 3776,
+      "actionable": 3776,
+      "critical": 217,
+      "critical_preserved": 217,
+      "daily_mean": 31.466666666666665,
+      "daily_peak": 46,
+      "zero_review_days": 6
+    },
+    "detector_v2": {
+      "candidates": 152,
+      "incidents": 133,
+      "actionable": 133,
+      "critical": 11,
+      "critical_preserved": 11,
+      "daily_mean": 1.1083333333333334,
+      "daily_peak": 6,
+      "zero_review_days": 52
+    }
+  },
+  "seconds": 58.995,
+  "detector_v1_run_id": "9d4af88cd35778af0f2c"
+}

@@ -1,0 +1,244 @@
+split,detector,event_id,kpi_id,intensity,unit,evaluable,matched_id,delay_days,reason
+holdout,detector_v3_sensitive,holdout-01,cpc,HIGH,alert,True,47edc47b0e4b6580dabf,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-02,platform_roas,HIGH,alert,True,f6ded8875c25626a01a3,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-03,spend,LOW,alert,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-04,revenue,HIGH,alert,True,96d74726b96c6031a081,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-05,cpc,MEDIUM,alert,True,82db4acaa5fed09ff8bd,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-06,revenue,MEDIUM,alert,True,55369c87575e71b3b12d,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-07,conversions,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-08,spend,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-09,cpa,MEDIUM,alert,True,b0b4c51bbe112d6933d7,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-10,conversions,HIGH,alert,True,bcfd0219cc4212f4c79c,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-11,ctr,LOW,alert,True,310f1bd4dc595367569b,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-12,revenue,LOW,alert,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-13,platform_roas,LOW,alert,True,bfac52d737bd6039d6d1,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-14,cpc,LOW,alert,True,7271e67c4265abb35433,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-15,cpa,LOW,alert,True,c614ff3b713ad7f679d5,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-16,ctr,MEDIUM,alert,True,055dd058e8d3dc028058,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-17,cpa,HIGH,alert,True,3e0a78ecb4394961194a,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-18,ctr,HIGH,alert,True,d09d15e568b1e31753a0,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-19,spend,HIGH,alert,True,973f6cd8027810c0db01,1.0000000000,matched
+holdout,detector_v3_sensitive,holdout-20,conversions,LOW,alert,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-21,platform_roas,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-H01,revenue,CRITICAL,alert,True,6fdbc42b5a49e30cb942,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H02,conversions,HIGH,alert,True,63b4014eccf57a95d6d5,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H03,sessions,HIGH,alert,True,d5827f0be27604719d12,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H04,ga4_events_per_signup,HIGH,alert,True,8fe0b605eab48c0bb4d1,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H05,ctr,HIGH,alert,True,aea312ec71abd2ee1e73,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H06,revenue,LOW,alert,True,c0de13176fefd5464d19,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-01,cpc,HIGH,incident,True,2973c05e82c14ec396b9,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-02,platform_roas,HIGH,incident,True,2178c45421f3e8489862,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-03,spend,LOW,incident,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-04,revenue,HIGH,incident,True,4d6e23e11d5466d5a26f,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-05,cpc,MEDIUM,incident,True,3e36d0a3fd7224931300,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-06,revenue,MEDIUM,incident,True,91b599525f6841a2f730,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-07,conversions,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-08,spend,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-09,cpa,MEDIUM,incident,True,15c2f952d60629255f16,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-10,conversions,HIGH,incident,True,e551f9f3490b91660a75,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-11,ctr,LOW,incident,True,481391f0839c7b26a2b8,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-12,revenue,LOW,incident,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-13,platform_roas,LOW,incident,True,59181d7d45eba9a683d4,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-14,cpc,LOW,incident,True,e34958ed97095b0ebe24,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-15,cpa,LOW,incident,True,82bdaefe964d3add1bb5,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-16,ctr,MEDIUM,incident,True,f4eed4ab7d6bfc16c663,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-17,cpa,HIGH,incident,True,8f9282e1c4f70c635d45,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-18,ctr,HIGH,incident,True,7b96d2a512e0ce1ee2d6,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-19,spend,HIGH,incident,True,4100f52b0aaf6f73d555,1.0000000000,matched
+holdout,detector_v3_sensitive,holdout-20,conversions,LOW,incident,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-21,platform_roas,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-H01,revenue,CRITICAL,incident,True,7d75e0a951264a1b5cb6,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H02,conversions,HIGH,incident,True,bf0ea491dde58afdfff1,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H03,sessions,HIGH,incident,True,fab80c7f2262384a03a0,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H04,ga4_events_per_signup,HIGH,incident,True,765d627525d4a9409104,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H05,ctr,HIGH,incident,True,ce3e86fa6ad7a951d41a,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H06,revenue,LOW,incident,True,1da25ec5b3ccf0106fb7,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-01,cpc,HIGH,actionable,True,2973c05e82c14ec396b9,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-02,platform_roas,HIGH,actionable,True,2178c45421f3e8489862,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-03,spend,LOW,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-04,revenue,HIGH,actionable,True,4d6e23e11d5466d5a26f,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-05,cpc,MEDIUM,actionable,True,3e36d0a3fd7224931300,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-06,revenue,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-07,conversions,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-08,spend,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-09,cpa,MEDIUM,actionable,True,15c2f952d60629255f16,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-10,conversions,HIGH,actionable,True,e551f9f3490b91660a75,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-11,ctr,LOW,actionable,True,481391f0839c7b26a2b8,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-12,revenue,LOW,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-13,platform_roas,LOW,actionable,True,59181d7d45eba9a683d4,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-14,cpc,LOW,actionable,True,e34958ed97095b0ebe24,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-15,cpa,LOW,actionable,True,82bdaefe964d3add1bb5,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-16,ctr,MEDIUM,actionable,True,f4eed4ab7d6bfc16c663,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-17,cpa,HIGH,actionable,True,8f9282e1c4f70c635d45,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-18,ctr,HIGH,actionable,True,7b96d2a512e0ce1ee2d6,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-19,spend,HIGH,actionable,True,4100f52b0aaf6f73d555,1.0000000000,matched
+holdout,detector_v3_sensitive,holdout-20,conversions,LOW,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-21,platform_roas,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v3_sensitive,holdout-H01,revenue,CRITICAL,actionable,True,7d75e0a951264a1b5cb6,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H02,conversions,HIGH,actionable,True,bf0ea491dde58afdfff1,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H03,sessions,HIGH,actionable,True,fab80c7f2262384a03a0,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H04,ga4_events_per_signup,HIGH,actionable,True,765d627525d4a9409104,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H05,ctr,HIGH,actionable,True,ce3e86fa6ad7a951d41a,0.0000000000,matched
+holdout,detector_v3_sensitive,holdout-H06,revenue,LOW,actionable,True,1da25ec5b3ccf0106fb7,0.0000000000,matched
+holdout,detector_v1,holdout-01,cpc,HIGH,alert,False,,,not monitored
+holdout,detector_v1,holdout-02,platform_roas,HIGH,alert,True,00227a18b69cc5780522,0.0000000000,matched
+holdout,detector_v1,holdout-03,spend,LOW,alert,True,533d48fd9ceaafa722bf,0.0000000000,matched
+holdout,detector_v1,holdout-04,revenue,HIGH,alert,True,9b8cbd03f0f2d63c67de,0.0000000000,matched
+holdout,detector_v1,holdout-05,cpc,MEDIUM,alert,False,,,not monitored
+holdout,detector_v1,holdout-06,revenue,MEDIUM,alert,True,04110e6d45848f416a7c,0.0000000000,matched
+holdout,detector_v1,holdout-07,conversions,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v1,holdout-08,spend,MEDIUM,alert,True,b31856f6fc7b6e56b851,0.0000000000,matched
+holdout,detector_v1,holdout-09,cpa,MEDIUM,alert,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-10,conversions,HIGH,alert,True,4066a5b881a8fd082526,0.0000000000,matched
+holdout,detector_v1,holdout-11,ctr,LOW,alert,True,e02bc1b878c9cf17ad83,0.0000000000,matched
+holdout,detector_v1,holdout-12,revenue,LOW,alert,True,,,no matching detection
+holdout,detector_v1,holdout-13,platform_roas,LOW,alert,True,a004391158e25df4932e,0.0000000000,matched
+holdout,detector_v1,holdout-14,cpc,LOW,alert,False,,,not monitored
+holdout,detector_v1,holdout-15,cpa,LOW,alert,True,f6842cca226ef371c28b,0.0000000000,matched
+holdout,detector_v1,holdout-16,ctr,MEDIUM,alert,True,57726004320153b35d06,0.0000000000,matched
+holdout,detector_v1,holdout-17,cpa,HIGH,alert,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-18,ctr,HIGH,alert,True,65e2bed2f9bb8c24a370,0.0000000000,matched
+holdout,detector_v1,holdout-19,spend,HIGH,alert,True,9a398132447ef4aea52e,0.0000000000,matched
+holdout,detector_v1,holdout-20,conversions,LOW,alert,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-21,platform_roas,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v1,holdout-H01,revenue,CRITICAL,alert,True,b6edb537b2b54743a9b8,0.0000000000,matched
+holdout,detector_v1,holdout-H02,conversions,HIGH,alert,False,,,not monitored
+holdout,detector_v1,holdout-H03,sessions,HIGH,alert,True,e8d8ca0cf199a61fb642,0.0000000000,matched
+holdout,detector_v1,holdout-H04,ga4_events_per_signup,HIGH,alert,True,,,no matching detection
+holdout,detector_v1,holdout-H05,ctr,HIGH,alert,False,,,not monitored
+holdout,detector_v1,holdout-H06,revenue,LOW,alert,True,,,no matching detection
+holdout,detector_v1,holdout-01,cpc,HIGH,incident,False,,,not monitored
+holdout,detector_v1,holdout-02,platform_roas,HIGH,incident,True,9a1624a1ca74f283cd12,0.0000000000,matched
+holdout,detector_v1,holdout-03,spend,LOW,incident,True,bc7259a9f674261177a2,0.0000000000,matched
+holdout,detector_v1,holdout-04,revenue,HIGH,incident,True,c0f834910000193b9301,0.0000000000,matched
+holdout,detector_v1,holdout-05,cpc,MEDIUM,incident,False,,,not monitored
+holdout,detector_v1,holdout-06,revenue,MEDIUM,incident,True,f4ec779f46a0574cc878,0.0000000000,matched
+holdout,detector_v1,holdout-07,conversions,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v1,holdout-08,spend,MEDIUM,incident,True,f7c94bfab027ca3f2957,0.0000000000,matched
+holdout,detector_v1,holdout-09,cpa,MEDIUM,incident,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-10,conversions,HIGH,incident,True,6f23ed45d67d53eb2092,0.0000000000,matched
+holdout,detector_v1,holdout-11,ctr,LOW,incident,True,1f0c7551e2b817f9a171,0.0000000000,matched
+holdout,detector_v1,holdout-12,revenue,LOW,incident,True,,,no matching detection
+holdout,detector_v1,holdout-13,platform_roas,LOW,incident,True,2ae7a9c95a9a2eb8e655,0.0000000000,matched
+holdout,detector_v1,holdout-14,cpc,LOW,incident,False,,,not monitored
+holdout,detector_v1,holdout-15,cpa,LOW,incident,True,4c0dd7b0a1ed1f96ff3d,0.0000000000,matched
+holdout,detector_v1,holdout-16,ctr,MEDIUM,incident,True,47b8a5a71ffcadd18447,0.0000000000,matched
+holdout,detector_v1,holdout-17,cpa,HIGH,incident,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-18,ctr,HIGH,incident,True,79b5ffbb6a48fdd1ed3a,0.0000000000,matched
+holdout,detector_v1,holdout-19,spend,HIGH,incident,True,94ed35dceb36e4340e8e,0.0000000000,matched
+holdout,detector_v1,holdout-20,conversions,LOW,incident,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-21,platform_roas,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v1,holdout-H01,revenue,CRITICAL,incident,True,d61b98e0309a8b2d5272,0.0000000000,matched
+holdout,detector_v1,holdout-H02,conversions,HIGH,incident,False,,,not monitored
+holdout,detector_v1,holdout-H03,sessions,HIGH,incident,True,9a97cfc6a49d46e6a110,0.0000000000,matched
+holdout,detector_v1,holdout-H04,ga4_events_per_signup,HIGH,incident,True,,,no matching detection
+holdout,detector_v1,holdout-H05,ctr,HIGH,incident,False,,,not monitored
+holdout,detector_v1,holdout-H06,revenue,LOW,incident,True,,,no matching detection
+holdout,detector_v1,holdout-01,cpc,HIGH,actionable,False,,,not monitored
+holdout,detector_v1,holdout-02,platform_roas,HIGH,actionable,True,9a1624a1ca74f283cd12,0.0000000000,matched
+holdout,detector_v1,holdout-03,spend,LOW,actionable,True,bc7259a9f674261177a2,0.0000000000,matched
+holdout,detector_v1,holdout-04,revenue,HIGH,actionable,True,c0f834910000193b9301,0.0000000000,matched
+holdout,detector_v1,holdout-05,cpc,MEDIUM,actionable,False,,,not monitored
+holdout,detector_v1,holdout-06,revenue,MEDIUM,actionable,True,f4ec779f46a0574cc878,0.0000000000,matched
+holdout,detector_v1,holdout-07,conversions,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-08,spend,MEDIUM,actionable,True,f7c94bfab027ca3f2957,0.0000000000,matched
+holdout,detector_v1,holdout-09,cpa,MEDIUM,actionable,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-10,conversions,HIGH,actionable,True,6f23ed45d67d53eb2092,0.0000000000,matched
+holdout,detector_v1,holdout-11,ctr,LOW,actionable,True,1f0c7551e2b817f9a171,0.0000000000,matched
+holdout,detector_v1,holdout-12,revenue,LOW,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-13,platform_roas,LOW,actionable,True,2ae7a9c95a9a2eb8e655,0.0000000000,matched
+holdout,detector_v1,holdout-14,cpc,LOW,actionable,False,,,not monitored
+holdout,detector_v1,holdout-15,cpa,LOW,actionable,True,4c0dd7b0a1ed1f96ff3d,0.0000000000,matched
+holdout,detector_v1,holdout-16,ctr,MEDIUM,actionable,True,47b8a5a71ffcadd18447,0.0000000000,matched
+holdout,detector_v1,holdout-17,cpa,HIGH,actionable,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-18,ctr,HIGH,actionable,True,79b5ffbb6a48fdd1ed3a,0.0000000000,matched
+holdout,detector_v1,holdout-19,spend,HIGH,actionable,True,94ed35dceb36e4340e8e,0.0000000000,matched
+holdout,detector_v1,holdout-20,conversions,LOW,actionable,False,,,NOT_APPLICABLE
+holdout,detector_v1,holdout-21,platform_roas,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-H01,revenue,CRITICAL,actionable,True,d61b98e0309a8b2d5272,0.0000000000,matched
+holdout,detector_v1,holdout-H02,conversions,HIGH,actionable,False,,,not monitored
+holdout,detector_v1,holdout-H03,sessions,HIGH,actionable,True,9a97cfc6a49d46e6a110,0.0000000000,matched
+holdout,detector_v1,holdout-H04,ga4_events_per_signup,HIGH,actionable,True,,,no matching detection
+holdout,detector_v1,holdout-H05,ctr,HIGH,actionable,False,,,not monitored
+holdout,detector_v1,holdout-H06,revenue,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-01,cpc,HIGH,alert,True,,,no matching detection
+holdout,detector_v2,holdout-02,platform_roas,HIGH,alert,True,,,no matching detection
+holdout,detector_v2,holdout-03,spend,LOW,alert,True,,,no matching detection
+holdout,detector_v2,holdout-04,revenue,HIGH,alert,True,,,no matching detection
+holdout,detector_v2,holdout-05,cpc,MEDIUM,alert,True,52e606204095c00edbdb,0.0000000000,matched
+holdout,detector_v2,holdout-06,revenue,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v2,holdout-07,conversions,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v2,holdout-08,spend,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v2,holdout-09,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+holdout,detector_v2,holdout-10,conversions,HIGH,alert,True,,,no matching detection
+holdout,detector_v2,holdout-11,ctr,LOW,alert,True,,,no matching detection
+holdout,detector_v2,holdout-12,revenue,LOW,alert,True,,,no matching detection
+holdout,detector_v2,holdout-13,platform_roas,LOW,alert,True,,,no matching detection
+holdout,detector_v2,holdout-14,cpc,LOW,alert,True,,,no matching detection
+holdout,detector_v2,holdout-15,cpa,LOW,alert,True,9549695a2d1306fc3901,0.0000000000,matched
+holdout,detector_v2,holdout-16,ctr,MEDIUM,alert,True,f8016fa804df8967b900,0.0000000000,matched
+holdout,detector_v2,holdout-17,cpa,HIGH,alert,True,5f7b50a0f9b6c014b9d8,0.0000000000,matched
+holdout,detector_v2,holdout-18,ctr,HIGH,alert,True,61537655d5f7a8843816,0.0000000000,matched
+holdout,detector_v2,holdout-19,spend,HIGH,alert,True,a8998d4fcd53a0287b52,1.0000000000,matched
+holdout,detector_v2,holdout-20,conversions,LOW,alert,True,,,no matching detection
+holdout,detector_v2,holdout-21,platform_roas,MEDIUM,alert,True,,,no matching detection
+holdout,detector_v2,holdout-H01,revenue,CRITICAL,alert,False,,,not monitored
+holdout,detector_v2,holdout-H02,conversions,HIGH,alert,False,,,not monitored
+holdout,detector_v2,holdout-H03,sessions,HIGH,alert,True,76dee5d7f11ddba4ef99,1.0000000000,matched
+holdout,detector_v2,holdout-H04,ga4_events_per_signup,HIGH,alert,False,,,not monitored
+holdout,detector_v2,holdout-H05,ctr,HIGH,alert,False,,,not monitored
+holdout,detector_v2,holdout-H06,revenue,LOW,alert,True,6f32b42d8ef8b563c643,0.0000000000,matched
+holdout,detector_v2,holdout-01,cpc,HIGH,incident,True,,,no matching detection
+holdout,detector_v2,holdout-02,platform_roas,HIGH,incident,True,,,no matching detection
+holdout,detector_v2,holdout-03,spend,LOW,incident,True,,,no matching detection
+holdout,detector_v2,holdout-04,revenue,HIGH,incident,True,,,no matching detection
+holdout,detector_v2,holdout-05,cpc,MEDIUM,incident,True,1fe730d5477261e2e095,0.0000000000,matched
+holdout,detector_v2,holdout-06,revenue,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v2,holdout-07,conversions,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v2,holdout-08,spend,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v2,holdout-09,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+holdout,detector_v2,holdout-10,conversions,HIGH,incident,True,,,no matching detection
+holdout,detector_v2,holdout-11,ctr,LOW,incident,True,,,no matching detection
+holdout,detector_v2,holdout-12,revenue,LOW,incident,True,,,no matching detection
+holdout,detector_v2,holdout-13,platform_roas,LOW,incident,True,,,no matching detection
+holdout,detector_v2,holdout-14,cpc,LOW,incident,True,,,no matching detection
+holdout,detector_v2,holdout-15,cpa,LOW,incident,True,13b12191e35d9608f754,0.0000000000,matched
+holdout,detector_v2,holdout-16,ctr,MEDIUM,incident,True,bf34ea5baf9b4e0b84d6,0.0000000000,matched
+holdout,detector_v2,holdout-17,cpa,HIGH,incident,True,178b3eee24ea1df76b36,0.0000000000,matched
+holdout,detector_v2,holdout-18,ctr,HIGH,incident,True,8a4c81fa85743d89e96b,0.0000000000,matched
+holdout,detector_v2,holdout-19,spend,HIGH,incident,True,284c0f3d03647d38e4d3,1.0000000000,matched
+holdout,detector_v2,holdout-20,conversions,LOW,incident,True,,,no matching detection
+holdout,detector_v2,holdout-21,platform_roas,MEDIUM,incident,True,,,no matching detection
+holdout,detector_v2,holdout-H01,revenue,CRITICAL,incident,False,,,not monitored
+holdout,detector_v2,holdout-H02,conversions,HIGH,incident,False,,,not monitored
+holdout,detector_v2,holdout-H03,sessions,HIGH,incident,True,7d09c670e83e695f8c19,1.0000000000,matched
+holdout,detector_v2,holdout-H04,ga4_events_per_signup,HIGH,incident,False,,,not monitored
+holdout,detector_v2,holdout-H05,ctr,HIGH,incident,False,,,not monitored
+holdout,detector_v2,holdout-H06,revenue,LOW,incident,True,13810821d54c3cfab656,0.0000000000,matched
+holdout,detector_v2,holdout-01,cpc,HIGH,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-02,platform_roas,HIGH,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-03,spend,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-04,revenue,HIGH,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-05,cpc,MEDIUM,actionable,True,1fe730d5477261e2e095,0.0000000000,matched
+holdout,detector_v2,holdout-06,revenue,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-07,conversions,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-08,spend,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-09,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+holdout,detector_v2,holdout-10,conversions,HIGH,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-11,ctr,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-12,revenue,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-13,platform_roas,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-14,cpc,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-15,cpa,LOW,actionable,True,13b12191e35d9608f754,0.0000000000,matched
+holdout,detector_v2,holdout-16,ctr,MEDIUM,actionable,True,bf34ea5baf9b4e0b84d6,0.0000000000,matched
+holdout,detector_v2,holdout-17,cpa,HIGH,actionable,True,178b3eee24ea1df76b36,0.0000000000,matched
+holdout,detector_v2,holdout-18,ctr,HIGH,actionable,True,8a4c81fa85743d89e96b,0.0000000000,matched
+holdout,detector_v2,holdout-19,spend,HIGH,actionable,True,284c0f3d03647d38e4d3,1.0000000000,matched
+holdout,detector_v2,holdout-20,conversions,LOW,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-21,platform_roas,MEDIUM,actionable,True,,,no matching detection
+holdout,detector_v2,holdout-H01,revenue,CRITICAL,actionable,False,,,not monitored
+holdout,detector_v2,holdout-H02,conversions,HIGH,actionable,False,,,not monitored
+holdout,detector_v2,holdout-H03,sessions,HIGH,actionable,True,7d09c670e83e695f8c19,1.0000000000,matched
+holdout,detector_v2,holdout-H04,ga4_events_per_signup,HIGH,actionable,False,,,not monitored
+holdout,detector_v2,holdout-H05,ctr,HIGH,actionable,False,,,not monitored
+holdout,detector_v2,holdout-H06,revenue,LOW,actionable,True,13810821d54c3cfab656,0.0000000000,matched

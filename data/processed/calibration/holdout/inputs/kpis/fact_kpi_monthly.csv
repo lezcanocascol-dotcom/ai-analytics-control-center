@@ -1,0 +1,157 @@
+scenario,run_id,quality_run_id,kpi_id,scope,period_start,period_end,numerator,denominator,value,status,reason,unit,period_completeness
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,ALL,2026-10-01,2026-10-31,2184530.0000000000,,2184530.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,google_ads_daily,2026-10-01,2026-10-31,1072015.0000000000,,1072015.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,meta_ads_daily,2026-10-01,2026-10-31,1112515.0000000000,,1112515.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,ALL,2026-10-01,2026-10-31,93303.0000000000,,93303.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,google_ads_daily,2026-10-01,2026-10-31,45783.0000000000,,45783.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,meta_ads_daily,2026-10-01,2026-10-31,47520.0000000000,,47520.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,ALL,2026-10-01,2026-10-31,90631.5900000000,,90631.5900000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,google_ads_daily,2026-10-01,2026-10-31,44400.4500000000,,44400.4500000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,meta_ads_daily,2026-10-01,2026-10-31,46231.1400000000,,46231.1400000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,ALL,2026-10-01,2026-10-31,12306.0000000000,,12306.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,google_ads_daily,2026-10-01,2026-10-31,5754.0000000000,,5754.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,meta_ads_daily,2026-10-01,2026-10-31,6552.0000000000,,6552.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,ALL,2026-10-01,2026-10-31,295344.0000000000,,295344.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,google_ads_daily,2026-10-01,2026-10-31,138096.0000000000,,138096.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,meta_ads_daily,2026-10-01,2026-10-31,157248.0000000000,,157248.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,ALL,2026-10-01,2026-10-31,93303.0000000000,2184530.0000000000,0.0427107890,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,google_ads_daily,2026-10-01,2026-10-31,45783.0000000000,1072015.0000000000,0.0427074248,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,meta_ads_daily,2026-10-01,2026-10-31,47520.0000000000,1112515.0000000000,0.0427140308,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,ALL,2026-10-01,2026-10-31,90631.5900000000,93303.0000000000,0.9713684447,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,google_ads_daily,2026-10-01,2026-10-31,44400.4500000000,45783.0000000000,0.9698021100,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,meta_ads_daily,2026-10-01,2026-10-31,46231.1400000000,47520.0000000000,0.9728775253,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,ALL,2026-10-01,2026-10-31,90631.5900000000,2184530.0000000000,41.4879127318,AVAILABLE,,EUR per 1000,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,google_ads_daily,2026-10-01,2026-10-31,44400.4500000000,1072015.0000000000,41.4177506845,AVAILABLE,,EUR per 1000,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,meta_ads_daily,2026-10-01,2026-10-31,46231.1400000000,1112515.0000000000,41.5555205997,AVAILABLE,,EUR per 1000,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,ALL,2026-10-01,2026-10-31,90631.5900000000,12306.0000000000,7.3648293515,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,google_ads_daily,2026-10-01,2026-10-31,44400.4500000000,5754.0000000000,7.7164494265,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,meta_ads_daily,2026-10-01,2026-10-31,46231.1400000000,6552.0000000000,7.0560347985,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,ALL,2026-10-01,2026-10-31,12306.0000000000,93303.0000000000,0.1318928652,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,google_ads_daily,2026-10-01,2026-10-31,5754.0000000000,45783.0000000000,0.1256798375,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,meta_ads_daily,2026-10-01,2026-10-31,6552.0000000000,47520.0000000000,0.1378787879,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,ALL,2026-10-01,2026-10-31,295344.0000000000,90631.5900000000,3.2587313099,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,google_ads_daily,2026-10-01,2026-10-31,138096.0000000000,44400.4500000000,3.1102387476,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,meta_ads_daily,2026-10-01,2026-10-31,157248.0000000000,46231.1400000000,3.4013437696,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,users,ALL,2026-10-01,2026-10-31,,,,NOT_APPLICABLE,Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated.,count,NOT_EVALUATED
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,sessions,ALL,2026-10-01,2026-10-31,525413.0000000000,,525413.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,engaged_sessions,ALL,2026-10-01,2026-10-31,320311.0000000000,,320311.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,key_events,ALL,2026-10-01,2026-10-31,34932.0000000000,,34932.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,engagement_rate,ALL,2026-10-01,2026-10-31,320311.0000000000,525413.0000000000,0.6096366097,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,events_per_session,ALL,2026-10-01,2026-10-31,34932.0000000000,525413.0000000000,0.0664848414,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,session_conversion_rate,ALL,2026-10-01,2026-10-31,,,,UNAVAILABLE,No session-level conversion flag or independently identified converted sessions in the export.,ratio,NOT_EVALUATED
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,revenue,ALL,2026-10-01,2026-10-31,154227.0000000000,,154227.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,new_customers,ALL,2026-10-01,2026-10-31,7975.0000000000,,7975.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,new_subscriptions,ALL,2026-10-01,2026-10-31,7975.0000000000,,7975.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,renewals,ALL,2026-10-01,2026-10-31,233.0000000000,,233.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cancellations,ALL,2026-10-01,2026-10-31,31.0000000000,,31.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,active_subscribers,ALL,2026-10-01,2026-10-31,7944.0000000000,,7944.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,mrr,ALL,2026-10-01,2026-10-31,149055.0000000000,,149055.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,arpu,ALL,2026-10-01,2026-10-31,154227.0000000000,7975.0000000000,19.3388087774,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,churn_rate,ALL,2026-10-01,2026-10-31,0.0000000000,0.0000000000,,ZERO_DENOMINATOR,observed denominator is zero,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,ALL,2026-10-01,2026-10-31,90631.5900000000,3577.0000000000,25.3373189824,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,google_ads_daily,2026-10-01,2026-10-31,44400.4500000000,2315.0000000000,19.1794600432,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,meta_ads_daily,2026-10-01,2026-10-31,46231.1400000000,1262.0000000000,36.6332329635,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,ALL,2026-11-01,2026-11-30,2470253.0000000000,,2470253.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,google_ads_daily,2026-11-01,2026-11-30,1215989.0000000000,,1215989.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,meta_ads_daily,2026-11-01,2026-11-30,1254264.0000000000,,1254264.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,ALL,2026-11-01,2026-11-30,105348.0000000000,,105348.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,google_ads_daily,2026-11-01,2026-11-30,51582.0000000000,,51582.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,meta_ads_daily,2026-11-01,2026-11-30,53766.0000000000,,53766.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,ALL,2026-11-01,2026-11-30,104119.1000000000,,104119.1000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,google_ads_daily,2026-11-01,2026-11-30,50665.0800000000,,50665.0800000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,meta_ads_daily,2026-11-01,2026-11-30,53454.0200000000,,53454.0200000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,ALL,2026-11-01,2026-11-30,13972.0000000000,,13972.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,google_ads_daily,2026-11-01,2026-11-30,6776.0000000000,,6776.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,meta_ads_daily,2026-11-01,2026-11-30,7196.0000000000,,7196.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,ALL,2026-11-01,2026-11-30,335093.3600000000,,335093.3600000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,google_ads_daily,2026-11-01,2026-11-30,162621.0000000000,,162621.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,meta_ads_daily,2026-11-01,2026-11-30,172472.3600000000,,172472.3600000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,ALL,2026-11-01,2026-11-30,105348.0000000000,2470253.0000000000,0.0426466439,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,google_ads_daily,2026-11-01,2026-11-30,51582.0000000000,1215989.0000000000,0.0424197916,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,meta_ads_daily,2026-11-01,2026-11-30,53766.0000000000,1254264.0000000000,0.0428665735,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,ALL,2026-11-01,2026-11-30,104119.1000000000,105348.0000000000,0.9883348521,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,google_ads_daily,2026-11-01,2026-11-30,50665.0800000000,51582.0000000000,0.9822240316,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,meta_ads_daily,2026-11-01,2026-11-30,53454.0200000000,53766.0000000000,0.9941974482,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,ALL,2026-11-01,2026-11-30,104119.1000000000,2470253.0000000000,42.1491644783,AVAILABLE,,EUR per 1000,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,google_ads_daily,2026-11-01,2026-11-30,50665.0800000000,1215989.0000000000,41.6657387526,AVAILABLE,,EUR per 1000,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,meta_ads_daily,2026-11-01,2026-11-30,53454.0200000000,1254264.0000000000,42.6178380309,AVAILABLE,,EUR per 1000,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,ALL,2026-11-01,2026-11-30,104119.1000000000,13972.0000000000,7.4519825365,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,google_ads_daily,2026-11-01,2026-11-30,50665.0800000000,6776.0000000000,7.4771369540,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,meta_ads_daily,2026-11-01,2026-11-30,53454.0200000000,7196.0000000000,7.4282962757,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,ALL,2026-11-01,2026-11-30,13972.0000000000,105348.0000000000,0.1326271026,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,google_ads_daily,2026-11-01,2026-11-30,6776.0000000000,51582.0000000000,0.1313636540,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,meta_ads_daily,2026-11-01,2026-11-30,7196.0000000000,53766.0000000000,0.1338392293,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,ALL,2026-11-01,2026-11-30,335093.3600000000,104119.1000000000,3.2183658906,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,google_ads_daily,2026-11-01,2026-11-30,162621.0000000000,50665.0800000000,3.2097255151,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,meta_ads_daily,2026-11-01,2026-11-30,172472.3600000000,53454.0200000000,3.2265554583,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,users,ALL,2026-11-01,2026-11-30,,,,NOT_APPLICABLE,Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated.,count,NOT_EVALUATED
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,sessions,ALL,2026-11-01,2026-11-30,573964.0000000000,,573964.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,engaged_sessions,ALL,2026-11-01,2026-11-30,349800.0000000000,,349800.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,key_events,ALL,2026-11-01,2026-11-30,38387.0000000000,,38387.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,engagement_rate,ALL,2026-11-01,2026-11-30,349800.0000000000,573964.0000000000,0.6094458886,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,events_per_session,ALL,2026-11-01,2026-11-30,38387.0000000000,573964.0000000000,0.0668805012,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,session_conversion_rate,ALL,2026-11-01,2026-11-30,,,,UNAVAILABLE,No session-level conversion flag or independently identified converted sessions in the export.,ratio,NOT_EVALUATED
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,revenue,ALL,2026-11-01,2026-11-30,294457.8000000000,,294457.8000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,new_customers,ALL,2026-11-01,2026-11-30,8752.0000000000,,8752.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,new_subscriptions,ALL,2026-11-01,2026-11-30,8752.0000000000,,8752.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,renewals,ALL,2026-11-01,2026-11-30,7068.0000000000,,7068.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cancellations,ALL,2026-11-01,2026-11-30,876.0000000000,,876.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,active_subscribers,ALL,2026-11-01,2026-11-30,15820.0000000000,,15820.0000000000,AVAILABLE,,count,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,mrr,ALL,2026-11-01,2026-11-30,297342.0000000000,,297342.0000000000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,arpu,ALL,2026-11-01,2026-11-30,294457.8000000000,16696.0000000000,17.6364278869,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,churn_rate,ALL,2026-11-01,2026-11-30,876.0000000000,7944.0000000000,0.1102719033,AVAILABLE,,ratio,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,ALL,2026-11-01,2026-11-30,104119.1000000000,3878.0000000000,26.8486591026,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,google_ads_daily,2026-11-01,2026-11-30,50665.0800000000,2500.0000000000,20.2660320000,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,meta_ads_daily,2026-11-01,2026-11-30,53454.0200000000,1378.0000000000,38.7910159652,AVAILABLE,,EUR,COMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,impressions,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,clicks,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,spend,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversions,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,conversion_value,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ctr,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpc,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR per 1000,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR per 1000,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpm,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR per 1000,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cpa,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,ad_conversion_rate,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,platform_roas,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,users,ALL,2026-12-01,2026-12-31,,,,NOT_APPLICABLE,Only the original GA4 slice count is valid; unique users across slices or dates cannot be deduplicated.,count,NOT_EVALUATED
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,sessions,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,engaged_sessions,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,key_events,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,engagement_rate,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,events_per_session,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,session_conversion_rate,ALL,2026-12-01,2026-12-31,,,,UNAVAILABLE,No session-level conversion flag or independently identified converted sessions in the export.,ratio,NOT_EVALUATED
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,revenue,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,new_customers,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,new_subscriptions,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,renewals,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cancellations,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,active_subscribers,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,count,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,mrr,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,arpu,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,churn_rate,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,ratio,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,ALL,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,google_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE
+baseline,f65c449a39ac11a9f749,73dd1edfad3dc4a2fbe2,cac,meta_ads_daily,2026-12-01,2026-12-31,,,,INCOMPLETE_PERIOD,insufficient complete calendar history,EUR,INCOMPLETE

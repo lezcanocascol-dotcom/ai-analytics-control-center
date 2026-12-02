@@ -1,0 +1,379 @@
+split,detector,event_id,kpi_id,intensity,unit,evaluable,matched_id,delay_days,reason
+calibration,detector_v1,calibration-01,revenue,HIGH,alert,True,201613dabba2cd64df07,0.0000000000,matched
+calibration,detector_v1,calibration-02,conversions,LOW,alert,False,,,injection did not change KPI in intended direction
+calibration,detector_v1,calibration-03,spend,HIGH,alert,True,a6da6cc026a177b550e7,0.0000000000,matched
+calibration,detector_v1,calibration-04,conversions,MEDIUM,alert,True,e591bbebe92cdd4dc47c,0.0000000000,matched
+calibration,detector_v1,calibration-05,cpa,MEDIUM,alert,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-06,platform_roas,MEDIUM,alert,True,8d3906a2e62472032472,0.0000000000,matched
+calibration,detector_v1,calibration-07,revenue,LOW,alert,True,,,no matching detection
+calibration,detector_v1,calibration-08,cpa,HIGH,alert,False,,,KPI_UNAVAILABLE;NOT_APPLICABLE
+calibration,detector_v1,calibration-09,cpc,LOW,alert,False,,,not monitored
+calibration,detector_v1,calibration-10,ctr,HIGH,alert,True,991fb613a411e5cb632f,0.0000000000,matched
+calibration,detector_v1,calibration-11,platform_roas,HIGH,alert,True,e1231a23ee40532e6809,0.0000000000,matched
+calibration,detector_v1,calibration-12,ctr,LOW,alert,True,0390413d96169273b083,0.0000000000,matched
+calibration,detector_v1,calibration-13,cpc,HIGH,alert,False,,,not monitored
+calibration,detector_v1,calibration-14,cpa,LOW,alert,True,b3f08922ad3349f9a1c9,0.0000000000,matched
+calibration,detector_v1,calibration-15,revenue,MEDIUM,alert,True,31c729808869ac60ab1d,0.0000000000,matched
+calibration,detector_v1,calibration-16,cpc,MEDIUM,alert,False,,,not monitored
+calibration,detector_v1,calibration-17,spend,MEDIUM,alert,True,3ca18ba1fbb7eba548c8,0.0000000000,matched
+calibration,detector_v1,calibration-18,conversions,HIGH,alert,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-19,spend,LOW,alert,True,4092498f20976d93b2e9,0.0000000000,matched
+calibration,detector_v1,calibration-20,platform_roas,LOW,alert,True,,,no matching detection
+calibration,detector_v1,calibration-21,ctr,MEDIUM,alert,True,6256e7ef6e56034fec9b,0.0000000000,matched
+calibration,detector_v1,calibration-01,revenue,HIGH,incident,True,33721b6134241e849184,0.0000000000,matched
+calibration,detector_v1,calibration-02,conversions,LOW,incident,False,,,injection did not change KPI in intended direction
+calibration,detector_v1,calibration-03,spend,HIGH,incident,True,59c29811a4aedd0f33e1,0.0000000000,matched
+calibration,detector_v1,calibration-04,conversions,MEDIUM,incident,True,9602c0423dcf2cfb6ebd,0.0000000000,matched
+calibration,detector_v1,calibration-05,cpa,MEDIUM,incident,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-06,platform_roas,MEDIUM,incident,True,6a7c532c0a4e31f80c50,0.0000000000,matched
+calibration,detector_v1,calibration-07,revenue,LOW,incident,True,,,no matching detection
+calibration,detector_v1,calibration-08,cpa,HIGH,incident,False,,,KPI_UNAVAILABLE;NOT_APPLICABLE
+calibration,detector_v1,calibration-09,cpc,LOW,incident,False,,,not monitored
+calibration,detector_v1,calibration-10,ctr,HIGH,incident,True,20b877aa1082b27fe70a,0.0000000000,matched
+calibration,detector_v1,calibration-11,platform_roas,HIGH,incident,True,d70cd4e0067c2776c81d,0.0000000000,matched
+calibration,detector_v1,calibration-12,ctr,LOW,incident,True,2fd911c111d6737409a5,0.0000000000,matched
+calibration,detector_v1,calibration-13,cpc,HIGH,incident,False,,,not monitored
+calibration,detector_v1,calibration-14,cpa,LOW,incident,True,116a453194f54a1eaed2,0.0000000000,matched
+calibration,detector_v1,calibration-15,revenue,MEDIUM,incident,True,bc6de7d4aafbd71ab730,0.0000000000,matched
+calibration,detector_v1,calibration-16,cpc,MEDIUM,incident,False,,,not monitored
+calibration,detector_v1,calibration-17,spend,MEDIUM,incident,True,15a68b18ad72573dbc73,0.0000000000,matched
+calibration,detector_v1,calibration-18,conversions,HIGH,incident,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-19,spend,LOW,incident,True,0e5f5320ce986eef3b63,0.0000000000,matched
+calibration,detector_v1,calibration-20,platform_roas,LOW,incident,True,,,no matching detection
+calibration,detector_v1,calibration-21,ctr,MEDIUM,incident,True,b772e85c4b7b8f9b3f20,0.0000000000,matched
+calibration,detector_v1,calibration-01,revenue,HIGH,actionable,True,33721b6134241e849184,0.0000000000,matched
+calibration,detector_v1,calibration-02,conversions,LOW,actionable,False,,,injection did not change KPI in intended direction
+calibration,detector_v1,calibration-03,spend,HIGH,actionable,True,59c29811a4aedd0f33e1,0.0000000000,matched
+calibration,detector_v1,calibration-04,conversions,MEDIUM,actionable,True,9602c0423dcf2cfb6ebd,0.0000000000,matched
+calibration,detector_v1,calibration-05,cpa,MEDIUM,actionable,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-06,platform_roas,MEDIUM,actionable,True,6a7c532c0a4e31f80c50,0.0000000000,matched
+calibration,detector_v1,calibration-07,revenue,LOW,actionable,True,,,no matching detection
+calibration,detector_v1,calibration-08,cpa,HIGH,actionable,False,,,KPI_UNAVAILABLE;NOT_APPLICABLE
+calibration,detector_v1,calibration-09,cpc,LOW,actionable,False,,,not monitored
+calibration,detector_v1,calibration-10,ctr,HIGH,actionable,True,20b877aa1082b27fe70a,0.0000000000,matched
+calibration,detector_v1,calibration-11,platform_roas,HIGH,actionable,True,d70cd4e0067c2776c81d,0.0000000000,matched
+calibration,detector_v1,calibration-12,ctr,LOW,actionable,True,2fd911c111d6737409a5,0.0000000000,matched
+calibration,detector_v1,calibration-13,cpc,HIGH,actionable,False,,,not monitored
+calibration,detector_v1,calibration-14,cpa,LOW,actionable,True,116a453194f54a1eaed2,0.0000000000,matched
+calibration,detector_v1,calibration-15,revenue,MEDIUM,actionable,True,bc6de7d4aafbd71ab730,0.0000000000,matched
+calibration,detector_v1,calibration-16,cpc,MEDIUM,actionable,False,,,not monitored
+calibration,detector_v1,calibration-17,spend,MEDIUM,actionable,True,15a68b18ad72573dbc73,0.0000000000,matched
+calibration,detector_v1,calibration-18,conversions,HIGH,actionable,False,,,NOT_APPLICABLE
+calibration,detector_v1,calibration-19,spend,LOW,actionable,True,0e5f5320ce986eef3b63,0.0000000000,matched
+calibration,detector_v1,calibration-20,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,detector_v1,calibration-21,ctr,MEDIUM,actionable,True,b772e85c4b7b8f9b3f20,0.0000000000,matched
+calibration,seasonal_balanced,calibration-01,revenue,HIGH,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-02,conversions,LOW,alert,False,,,injection did not change KPI in intended direction
+calibration,seasonal_balanced,calibration-03,spend,HIGH,alert,True,3ae023c45ca1cb250a7b,1.0000000000,matched
+calibration,seasonal_balanced,calibration-04,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-05,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+calibration,seasonal_balanced,calibration-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-07,revenue,LOW,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-08,cpa,HIGH,alert,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_balanced,calibration-09,cpc,LOW,alert,True,763b9376b808e6519011,0.0000000000,matched
+calibration,seasonal_balanced,calibration-10,ctr,HIGH,alert,True,316f08e82a98e582d18a,0.0000000000,matched
+calibration,seasonal_balanced,calibration-11,platform_roas,HIGH,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-12,ctr,LOW,alert,True,16441d9510dacbaaa10e,0.0000000000,matched
+calibration,seasonal_balanced,calibration-13,cpc,HIGH,alert,True,c0712704a663b73f477b,1.0000000000,matched
+calibration,seasonal_balanced,calibration-14,cpa,LOW,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-15,revenue,MEDIUM,alert,True,200e707a1227d0907e2a,0.0000000000,matched
+calibration,seasonal_balanced,calibration-16,cpc,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-17,spend,MEDIUM,alert,True,245861b23dd61662269d,0.0000000000,matched
+calibration,seasonal_balanced,calibration-18,conversions,HIGH,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-19,spend,LOW,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-20,platform_roas,LOW,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-21,ctr,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_balanced,calibration-01,revenue,HIGH,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-02,conversions,LOW,incident,False,,,injection did not change KPI in intended direction
+calibration,seasonal_balanced,calibration-03,spend,HIGH,incident,True,f79cc92fe42a75b33bbc,1.0000000000,matched
+calibration,seasonal_balanced,calibration-04,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-05,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+calibration,seasonal_balanced,calibration-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-07,revenue,LOW,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-08,cpa,HIGH,incident,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_balanced,calibration-09,cpc,LOW,incident,True,37a927158d4a48c1b497,0.0000000000,matched
+calibration,seasonal_balanced,calibration-10,ctr,HIGH,incident,True,afe17884f6fca0c4c4fe,0.0000000000,matched
+calibration,seasonal_balanced,calibration-11,platform_roas,HIGH,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-12,ctr,LOW,incident,True,52e6fee6a4f13a3508cc,0.0000000000,matched
+calibration,seasonal_balanced,calibration-13,cpc,HIGH,incident,True,e4cb4ecc1c31327e6eb6,1.0000000000,matched
+calibration,seasonal_balanced,calibration-14,cpa,LOW,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-15,revenue,MEDIUM,incident,True,b88763eb09f56b181c2c,0.0000000000,matched
+calibration,seasonal_balanced,calibration-16,cpc,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-17,spend,MEDIUM,incident,True,b04365daad19a838cd8f,0.0000000000,matched
+calibration,seasonal_balanced,calibration-18,conversions,HIGH,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-19,spend,LOW,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-20,platform_roas,LOW,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-21,ctr,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_balanced,calibration-01,revenue,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-02,conversions,LOW,actionable,False,,,injection did not change KPI in intended direction
+calibration,seasonal_balanced,calibration-03,spend,HIGH,actionable,True,f79cc92fe42a75b33bbc,1.0000000000,matched
+calibration,seasonal_balanced,calibration-04,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-05,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+calibration,seasonal_balanced,calibration-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-07,revenue,LOW,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-08,cpa,HIGH,actionable,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_balanced,calibration-09,cpc,LOW,actionable,True,37a927158d4a48c1b497,0.0000000000,matched
+calibration,seasonal_balanced,calibration-10,ctr,HIGH,actionable,True,afe17884f6fca0c4c4fe,0.0000000000,matched
+calibration,seasonal_balanced,calibration-11,platform_roas,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-12,ctr,LOW,actionable,True,52e6fee6a4f13a3508cc,0.0000000000,matched
+calibration,seasonal_balanced,calibration-13,cpc,HIGH,actionable,True,e4cb4ecc1c31327e6eb6,1.0000000000,matched
+calibration,seasonal_balanced,calibration-14,cpa,LOW,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-15,revenue,MEDIUM,actionable,True,b88763eb09f56b181c2c,0.0000000000,matched
+calibration,seasonal_balanced,calibration-16,cpc,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-17,spend,MEDIUM,actionable,True,b04365daad19a838cd8f,0.0000000000,matched
+calibration,seasonal_balanced,calibration-18,conversions,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-19,spend,LOW,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-20,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,seasonal_balanced,calibration-21,ctr,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-01,revenue,HIGH,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-02,conversions,LOW,alert,False,,,injection did not change KPI in intended direction
+calibration,seasonal_sensitive,calibration-03,spend,HIGH,alert,True,25b4b31ee8f429aa9235,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-04,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-05,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+calibration,seasonal_sensitive,calibration-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-07,revenue,LOW,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-08,cpa,HIGH,alert,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_sensitive,calibration-09,cpc,LOW,alert,True,1f7d6dad69ad18779cb9,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-10,ctr,HIGH,alert,True,e071ce4152c4c6b71b98,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-11,platform_roas,HIGH,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-12,ctr,LOW,alert,True,a860d1fdd630f43f9661,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-13,cpc,HIGH,alert,True,37742e27f48f2421732e,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-14,cpa,LOW,alert,True,bc97157ca8ec8613efd8,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-15,revenue,MEDIUM,alert,True,b472ad52e52c5e939440,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-16,cpc,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-17,spend,MEDIUM,alert,True,ebfa2f937a503de247a9,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-18,conversions,HIGH,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-19,spend,LOW,alert,True,b6216d8718e5e5ecc3ea,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-20,platform_roas,LOW,alert,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-21,ctr,MEDIUM,alert,True,6758656f1be9bbb1aaf5,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-01,revenue,HIGH,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-02,conversions,LOW,incident,False,,,injection did not change KPI in intended direction
+calibration,seasonal_sensitive,calibration-03,spend,HIGH,incident,True,83f2b2454c4e6bcdea1a,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-04,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-05,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+calibration,seasonal_sensitive,calibration-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-07,revenue,LOW,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-08,cpa,HIGH,incident,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_sensitive,calibration-09,cpc,LOW,incident,True,94a84c2812b2135700a6,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-10,ctr,HIGH,incident,True,dcc9ecfd7d1ef1ce05b7,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-11,platform_roas,HIGH,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-12,ctr,LOW,incident,True,9ae91e1c9765e7522d3c,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-13,cpc,HIGH,incident,True,060d8b71deef056740c4,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-14,cpa,LOW,incident,True,17060fdacac74f03cfd8,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-15,revenue,MEDIUM,incident,True,841e6124f88204808798,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-16,cpc,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-17,spend,MEDIUM,incident,True,252c892bbbbd56667fd9,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-18,conversions,HIGH,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-19,spend,LOW,incident,True,3af081e4511082e7018c,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-20,platform_roas,LOW,incident,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-21,ctr,MEDIUM,incident,True,5bae929cb5c41c22d262,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-01,revenue,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-02,conversions,LOW,actionable,False,,,injection did not change KPI in intended direction
+calibration,seasonal_sensitive,calibration-03,spend,HIGH,actionable,True,83f2b2454c4e6bcdea1a,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-04,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-05,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+calibration,seasonal_sensitive,calibration-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-07,revenue,LOW,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-08,cpa,HIGH,actionable,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_sensitive,calibration-09,cpc,LOW,actionable,True,94a84c2812b2135700a6,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-10,ctr,HIGH,actionable,True,dcc9ecfd7d1ef1ce05b7,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-11,platform_roas,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-12,ctr,LOW,actionable,True,9ae91e1c9765e7522d3c,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-13,cpc,HIGH,actionable,True,060d8b71deef056740c4,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-14,cpa,LOW,actionable,True,17060fdacac74f03cfd8,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-15,revenue,MEDIUM,actionable,True,841e6124f88204808798,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-16,cpc,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-17,spend,MEDIUM,actionable,True,252c892bbbbd56667fd9,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-18,conversions,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-19,spend,LOW,actionable,True,3af081e4511082e7018c,0.0000000000,matched
+calibration,seasonal_sensitive,calibration-20,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,seasonal_sensitive,calibration-21,ctr,MEDIUM,actionable,True,5bae929cb5c41c22d262,0.0000000000,matched
+calibration,seasonal_conservative,calibration-01,revenue,HIGH,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-02,conversions,LOW,alert,False,,,injection did not change KPI in intended direction
+calibration,seasonal_conservative,calibration-03,spend,HIGH,alert,True,bc10670957df70cfeea5,1.0000000000,matched
+calibration,seasonal_conservative,calibration-04,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-05,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+calibration,seasonal_conservative,calibration-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-07,revenue,LOW,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-08,cpa,HIGH,alert,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_conservative,calibration-09,cpc,LOW,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-10,ctr,HIGH,alert,True,deb99c2590a36790a710,0.0000000000,matched
+calibration,seasonal_conservative,calibration-11,platform_roas,HIGH,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-12,ctr,LOW,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-13,cpc,HIGH,alert,True,34871ba5164bb9a4a896,1.0000000000,matched
+calibration,seasonal_conservative,calibration-14,cpa,LOW,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-15,revenue,MEDIUM,alert,True,2687f65ab834840515c6,0.0000000000,matched
+calibration,seasonal_conservative,calibration-16,cpc,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-17,spend,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-18,conversions,HIGH,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-19,spend,LOW,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-20,platform_roas,LOW,alert,False,,,LOW_VOLUME
+calibration,seasonal_conservative,calibration-21,ctr,MEDIUM,alert,True,,,no matching detection
+calibration,seasonal_conservative,calibration-01,revenue,HIGH,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-02,conversions,LOW,incident,False,,,injection did not change KPI in intended direction
+calibration,seasonal_conservative,calibration-03,spend,HIGH,incident,True,00c462175b5b95af8291,1.0000000000,matched
+calibration,seasonal_conservative,calibration-04,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-05,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+calibration,seasonal_conservative,calibration-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-07,revenue,LOW,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-08,cpa,HIGH,incident,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_conservative,calibration-09,cpc,LOW,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-10,ctr,HIGH,incident,True,f8533a91c1fbfc084447,0.0000000000,matched
+calibration,seasonal_conservative,calibration-11,platform_roas,HIGH,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-12,ctr,LOW,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-13,cpc,HIGH,incident,True,3d454ef32784791a52d5,1.0000000000,matched
+calibration,seasonal_conservative,calibration-14,cpa,LOW,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-15,revenue,MEDIUM,incident,True,ca8aed9121d6e6967e51,0.0000000000,matched
+calibration,seasonal_conservative,calibration-16,cpc,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-17,spend,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-18,conversions,HIGH,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-19,spend,LOW,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-20,platform_roas,LOW,incident,False,,,LOW_VOLUME
+calibration,seasonal_conservative,calibration-21,ctr,MEDIUM,incident,True,,,no matching detection
+calibration,seasonal_conservative,calibration-01,revenue,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-02,conversions,LOW,actionable,False,,,injection did not change KPI in intended direction
+calibration,seasonal_conservative,calibration-03,spend,HIGH,actionable,True,00c462175b5b95af8291,1.0000000000,matched
+calibration,seasonal_conservative,calibration-04,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-05,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+calibration,seasonal_conservative,calibration-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-07,revenue,LOW,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-08,cpa,HIGH,actionable,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,seasonal_conservative,calibration-09,cpc,LOW,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-10,ctr,HIGH,actionable,True,f8533a91c1fbfc084447,0.0000000000,matched
+calibration,seasonal_conservative,calibration-11,platform_roas,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-12,ctr,LOW,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-13,cpc,HIGH,actionable,True,3d454ef32784791a52d5,1.0000000000,matched
+calibration,seasonal_conservative,calibration-14,cpa,LOW,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-15,revenue,MEDIUM,actionable,True,ca8aed9121d6e6967e51,0.0000000000,matched
+calibration,seasonal_conservative,calibration-16,cpc,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-17,spend,MEDIUM,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-18,conversions,HIGH,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-19,spend,LOW,actionable,True,,,no matching detection
+calibration,seasonal_conservative,calibration-20,platform_roas,LOW,actionable,False,,,LOW_VOLUME
+calibration,seasonal_conservative,calibration-21,ctr,MEDIUM,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-01,revenue,HIGH,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-02,conversions,LOW,alert,False,,,injection did not change KPI in intended direction
+calibration,ewma_balanced,calibration-03,spend,HIGH,alert,True,63b75ec533fc3202269b,1.0000000000,matched
+calibration,ewma_balanced,calibration-04,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-05,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+calibration,ewma_balanced,calibration-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-07,revenue,LOW,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-08,cpa,HIGH,alert,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,ewma_balanced,calibration-09,cpc,LOW,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-10,ctr,HIGH,alert,True,264fb421e2b1c4c06c75,0.0000000000,matched
+calibration,ewma_balanced,calibration-11,platform_roas,HIGH,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-12,ctr,LOW,alert,True,1c0f56c715967fed0ca3,0.0000000000,matched
+calibration,ewma_balanced,calibration-13,cpc,HIGH,alert,True,3b75f0de00eb74bb3efe,0.0000000000,matched
+calibration,ewma_balanced,calibration-14,cpa,LOW,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-15,revenue,MEDIUM,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-16,cpc,MEDIUM,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-17,spend,MEDIUM,alert,True,47048123afeb72e521d0,0.0000000000,matched
+calibration,ewma_balanced,calibration-18,conversions,HIGH,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-19,spend,LOW,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-20,platform_roas,LOW,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-21,ctr,MEDIUM,alert,True,,,no matching detection
+calibration,ewma_balanced,calibration-01,revenue,HIGH,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-02,conversions,LOW,incident,False,,,injection did not change KPI in intended direction
+calibration,ewma_balanced,calibration-03,spend,HIGH,incident,True,57901a8f200df99cbac0,1.0000000000,matched
+calibration,ewma_balanced,calibration-04,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-05,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+calibration,ewma_balanced,calibration-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-07,revenue,LOW,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-08,cpa,HIGH,incident,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,ewma_balanced,calibration-09,cpc,LOW,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-10,ctr,HIGH,incident,True,7c1e779c87b6908df277,0.0000000000,matched
+calibration,ewma_balanced,calibration-11,platform_roas,HIGH,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-12,ctr,LOW,incident,True,faffb88d0a5fa32bd2cf,0.0000000000,matched
+calibration,ewma_balanced,calibration-13,cpc,HIGH,incident,True,550cb92f8e226f603e4e,0.0000000000,matched
+calibration,ewma_balanced,calibration-14,cpa,LOW,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-15,revenue,MEDIUM,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-16,cpc,MEDIUM,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-17,spend,MEDIUM,incident,True,37bec32c583ec642472b,0.0000000000,matched
+calibration,ewma_balanced,calibration-18,conversions,HIGH,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-19,spend,LOW,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-20,platform_roas,LOW,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-21,ctr,MEDIUM,incident,True,,,no matching detection
+calibration,ewma_balanced,calibration-01,revenue,HIGH,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-02,conversions,LOW,actionable,False,,,injection did not change KPI in intended direction
+calibration,ewma_balanced,calibration-03,spend,HIGH,actionable,True,57901a8f200df99cbac0,1.0000000000,matched
+calibration,ewma_balanced,calibration-04,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-05,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+calibration,ewma_balanced,calibration-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-07,revenue,LOW,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-08,cpa,HIGH,actionable,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,ewma_balanced,calibration-09,cpc,LOW,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-10,ctr,HIGH,actionable,True,7c1e779c87b6908df277,0.0000000000,matched
+calibration,ewma_balanced,calibration-11,platform_roas,HIGH,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-12,ctr,LOW,actionable,True,faffb88d0a5fa32bd2cf,0.0000000000,matched
+calibration,ewma_balanced,calibration-13,cpc,HIGH,actionable,True,550cb92f8e226f603e4e,0.0000000000,matched
+calibration,ewma_balanced,calibration-14,cpa,LOW,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-15,revenue,MEDIUM,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-16,cpc,MEDIUM,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-17,spend,MEDIUM,actionable,True,37bec32c583ec642472b,0.0000000000,matched
+calibration,ewma_balanced,calibration-18,conversions,HIGH,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-19,spend,LOW,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-20,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,ewma_balanced,calibration-21,ctr,MEDIUM,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-01,revenue,HIGH,alert,True,,,no matching detection
+calibration,median_balanced,calibration-02,conversions,LOW,alert,False,,,injection did not change KPI in intended direction
+calibration,median_balanced,calibration-03,spend,HIGH,alert,True,182970d423e334849d66,1.0000000000,matched
+calibration,median_balanced,calibration-04,conversions,MEDIUM,alert,True,,,no matching detection
+calibration,median_balanced,calibration-05,cpa,MEDIUM,alert,False,,,LOW_VOLUME
+calibration,median_balanced,calibration-06,platform_roas,MEDIUM,alert,True,,,no matching detection
+calibration,median_balanced,calibration-07,revenue,LOW,alert,True,,,no matching detection
+calibration,median_balanced,calibration-08,cpa,HIGH,alert,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,median_balanced,calibration-09,cpc,LOW,alert,True,7fd1469dad5e8da7b317,0.0000000000,matched
+calibration,median_balanced,calibration-10,ctr,HIGH,alert,True,4307482062fe2f44f932,0.0000000000,matched
+calibration,median_balanced,calibration-11,platform_roas,HIGH,alert,True,,,no matching detection
+calibration,median_balanced,calibration-12,ctr,LOW,alert,True,,,no matching detection
+calibration,median_balanced,calibration-13,cpc,HIGH,alert,True,8ce86fb5a4b13f278d67,0.0000000000,matched
+calibration,median_balanced,calibration-14,cpa,LOW,alert,True,,,no matching detection
+calibration,median_balanced,calibration-15,revenue,MEDIUM,alert,True,,,no matching detection
+calibration,median_balanced,calibration-16,cpc,MEDIUM,alert,True,,,no matching detection
+calibration,median_balanced,calibration-17,spend,MEDIUM,alert,True,f8f5fcb7fbf4f1b98064,0.0000000000,matched
+calibration,median_balanced,calibration-18,conversions,HIGH,alert,True,,,no matching detection
+calibration,median_balanced,calibration-19,spend,LOW,alert,True,,,no matching detection
+calibration,median_balanced,calibration-20,platform_roas,LOW,alert,True,,,no matching detection
+calibration,median_balanced,calibration-21,ctr,MEDIUM,alert,True,,,no matching detection
+calibration,median_balanced,calibration-01,revenue,HIGH,incident,True,,,no matching detection
+calibration,median_balanced,calibration-02,conversions,LOW,incident,False,,,injection did not change KPI in intended direction
+calibration,median_balanced,calibration-03,spend,HIGH,incident,True,5d54d762c7516407e853,1.0000000000,matched
+calibration,median_balanced,calibration-04,conversions,MEDIUM,incident,True,,,no matching detection
+calibration,median_balanced,calibration-05,cpa,MEDIUM,incident,False,,,LOW_VOLUME
+calibration,median_balanced,calibration-06,platform_roas,MEDIUM,incident,True,,,no matching detection
+calibration,median_balanced,calibration-07,revenue,LOW,incident,True,,,no matching detection
+calibration,median_balanced,calibration-08,cpa,HIGH,incident,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,median_balanced,calibration-09,cpc,LOW,incident,True,6fc76f1030b9c8fa838f,0.0000000000,matched
+calibration,median_balanced,calibration-10,ctr,HIGH,incident,True,3a70f7b00b9419886632,0.0000000000,matched
+calibration,median_balanced,calibration-11,platform_roas,HIGH,incident,True,,,no matching detection
+calibration,median_balanced,calibration-12,ctr,LOW,incident,True,,,no matching detection
+calibration,median_balanced,calibration-13,cpc,HIGH,incident,True,f703548d4eb22d4ba0dd,0.0000000000,matched
+calibration,median_balanced,calibration-14,cpa,LOW,incident,True,,,no matching detection
+calibration,median_balanced,calibration-15,revenue,MEDIUM,incident,True,,,no matching detection
+calibration,median_balanced,calibration-16,cpc,MEDIUM,incident,True,,,no matching detection
+calibration,median_balanced,calibration-17,spend,MEDIUM,incident,True,22efcf4ee64ff40d60f6,0.0000000000,matched
+calibration,median_balanced,calibration-18,conversions,HIGH,incident,True,,,no matching detection
+calibration,median_balanced,calibration-19,spend,LOW,incident,True,,,no matching detection
+calibration,median_balanced,calibration-20,platform_roas,LOW,incident,True,,,no matching detection
+calibration,median_balanced,calibration-21,ctr,MEDIUM,incident,True,,,no matching detection
+calibration,median_balanced,calibration-01,revenue,HIGH,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-02,conversions,LOW,actionable,False,,,injection did not change KPI in intended direction
+calibration,median_balanced,calibration-03,spend,HIGH,actionable,True,5d54d762c7516407e853,1.0000000000,matched
+calibration,median_balanced,calibration-04,conversions,MEDIUM,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-05,cpa,MEDIUM,actionable,False,,,LOW_VOLUME
+calibration,median_balanced,calibration-06,platform_roas,MEDIUM,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-07,revenue,LOW,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-08,cpa,HIGH,actionable,False,,,KPI_UNAVAILABLE;LOW_VOLUME
+calibration,median_balanced,calibration-09,cpc,LOW,actionable,True,6fc76f1030b9c8fa838f,0.0000000000,matched
+calibration,median_balanced,calibration-10,ctr,HIGH,actionable,True,3a70f7b00b9419886632,0.0000000000,matched
+calibration,median_balanced,calibration-11,platform_roas,HIGH,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-12,ctr,LOW,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-13,cpc,HIGH,actionable,True,f703548d4eb22d4ba0dd,0.0000000000,matched
+calibration,median_balanced,calibration-14,cpa,LOW,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-15,revenue,MEDIUM,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-16,cpc,MEDIUM,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-17,spend,MEDIUM,actionable,True,22efcf4ee64ff40d60f6,0.0000000000,matched
+calibration,median_balanced,calibration-18,conversions,HIGH,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-19,spend,LOW,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-20,platform_roas,LOW,actionable,True,,,no matching detection
+calibration,median_balanced,calibration-21,ctr,MEDIUM,actionable,True,,,no matching detection

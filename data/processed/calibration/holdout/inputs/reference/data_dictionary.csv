@@ -1,0 +1,66 @@
+table,field,type,key_role,reference,grain_or_rule
+ga4_daily,date,date,PK part,dim_date.date,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,landing_page,string,PK part,,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,source,string,PK part,,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,medium,string,PK part,,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,campaign,string,PK part,dim_campaign.campaign_name,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,channel,string,attribute,,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,device,string,PK part,,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,country,string,PK part,,One row per date + landing_page + source + medium + campaign + device + country. Required in clean data.
+ga4_daily,users,integer,attribute,,One row per date + landing_page + source + medium + campaign + device + country. Nonnegative; EUR for monetary amounts.
+ga4_daily,sessions,integer,attribute,,One row per date + landing_page + source + medium + campaign + device + country. Nonnegative; EUR for monetary amounts.
+ga4_daily,engaged_sessions,integer,attribute,,One row per date + landing_page + source + medium + campaign + device + country. Nonnegative; EUR for monetary amounts.
+ga4_daily,key_events,integer,attribute,,One row per date + landing_page + source + medium + campaign + device + country. Nonnegative; EUR for monetary amounts.
+google_ads_daily,date,date,PK part,dim_date.date,One row per date + campaign_id + country + device. Required in clean data.
+google_ads_daily,campaign_id,string,PK part,dim_campaign.campaign_id,One row per date + campaign_id + country + device. Required in clean data.
+google_ads_daily,campaign_name,string,attribute,dim_campaign.campaign_name,One row per date + campaign_id + country + device. Required in clean data.
+google_ads_daily,country,string,PK part,,One row per date + campaign_id + country + device. Required in clean data.
+google_ads_daily,device,string,PK part,,One row per date + campaign_id + country + device. Required in clean data.
+google_ads_daily,impressions,integer,attribute,,One row per date + campaign_id + country + device. Nonnegative; EUR for monetary amounts.
+google_ads_daily,clicks,integer,attribute,,One row per date + campaign_id + country + device. Nonnegative; EUR for monetary amounts.
+google_ads_daily,spend,decimal,attribute,,One row per date + campaign_id + country + device. Nonnegative; EUR for monetary amounts.
+google_ads_daily,conversions,integer,attribute,,One row per date + campaign_id + country + device. Nonnegative; EUR for monetary amounts.
+google_ads_daily,conversion_value,decimal,attribute,,One row per date + campaign_id + country + device. Nonnegative; EUR for monetary amounts.
+google_ads_daily,currency,string,attribute,,One row per date + campaign_id + country + device. EUR.
+meta_ads_daily,date,date,PK part,dim_date.date,One row per date + campaign_id + adset_id + country + device. Required in clean data.
+meta_ads_daily,campaign_id,string,PK part,dim_campaign.campaign_id,One row per date + campaign_id + adset_id + country + device. Required in clean data.
+meta_ads_daily,campaign_name,string,attribute,dim_campaign.campaign_name,One row per date + campaign_id + adset_id + country + device. Required in clean data.
+meta_ads_daily,adset_id,string,PK part,,One row per date + campaign_id + adset_id + country + device. Required in clean data.
+meta_ads_daily,country,string,PK part,,One row per date + campaign_id + adset_id + country + device. Required in clean data.
+meta_ads_daily,device,string,PK part,,One row per date + campaign_id + adset_id + country + device. Required in clean data.
+meta_ads_daily,impressions,integer,attribute,,One row per date + campaign_id + adset_id + country + device. Nonnegative; EUR for monetary amounts.
+meta_ads_daily,clicks,integer,attribute,,One row per date + campaign_id + adset_id + country + device. Nonnegative; EUR for monetary amounts.
+meta_ads_daily,spend,decimal,attribute,,One row per date + campaign_id + adset_id + country + device. Nonnegative; EUR for monetary amounts.
+meta_ads_daily,conversions,integer,attribute,,One row per date + campaign_id + adset_id + country + device. Nonnegative; EUR for monetary amounts.
+meta_ads_daily,conversion_value,decimal,attribute,,One row per date + campaign_id + adset_id + country + device. Nonnegative; EUR for monetary amounts.
+meta_ads_daily,currency,string,attribute,,One row per date + campaign_id + adset_id + country + device. EUR.
+crm_subscriptions,transaction_id,string,PK part,,One row per transaction_id. Required in clean data.
+crm_subscriptions,customer_id,string,attribute,,One row per transaction_id. Required in clean data.
+crm_subscriptions,acquisition_date,date,attribute,dim_date.date,One row per transaction_id. Required in clean data.
+crm_subscriptions,acquisition_source,string,attribute,,One row per transaction_id. Required in clean data.
+crm_subscriptions,campaign_id,string,attribute,dim_campaign.campaign_id,One row per transaction_id. Required in clean data.
+crm_subscriptions,subscription_plan,string,attribute,,One row per transaction_id. Required in clean data.
+crm_subscriptions,country,string,attribute,,One row per transaction_id. Required in clean data.
+crm_subscriptions,transaction_date,date,attribute,dim_date.date,One row per transaction_id. Required in clean data.
+crm_subscriptions,transaction_type,string,attribute,,One row per transaction_id. Required in clean data.
+crm_subscriptions,subscription_status,string,attribute,,One row per transaction_id. Required in clean data.
+crm_subscriptions,revenue,decimal,attribute,,One row per transaction_id. Nonnegative; EUR for monetary amounts.
+crm_subscriptions,currency,string,attribute,,One row per transaction_id. EUR.
+crm_subscriptions,customer_segment,string,attribute,,One row per transaction_id. Required in clean data.
+dim_campaign,campaign_id,string,PK part,,One row per campaign_id. Required in clean data.
+dim_campaign,campaign_name,string,attribute,,One row per campaign_id. Required in clean data.
+dim_campaign,channel,string,attribute,,One row per campaign_id. Required in clean data.
+dim_campaign,source,string,attribute,,One row per campaign_id. Required in clean data.
+dim_campaign,medium,string,attribute,,One row per campaign_id. Required in clean data.
+dim_date,date,date,PK part,,One row per date. Required in clean data.
+dim_date,weekday,string,attribute,,One row per date. Required in clean data.
+dim_date,is_weekend,boolean,attribute,,One row per date. Required in clean data.
+channel_mapping,source,string,PK part,,One row per source + medium. Required in clean data.
+channel_mapping,medium,string,PK part,,One row per source + medium. Required in clean data.
+channel_mapping,channel,string,attribute,,One row per source + medium. Required in clean data.
+data_dictionary,table,string,PK part,,One row per table + field. Required in clean data.
+data_dictionary,field,string,PK part,,One row per table + field. Required in clean data.
+data_dictionary,type,string,attribute,,One row per table + field. Required in clean data.
+data_dictionary,key_role,string,attribute,,One row per table + field. Required in clean data.
+data_dictionary,reference,string,attribute,,One row per table + field. Empty when not a foreign key.
+data_dictionary,grain_or_rule,string,attribute,,One row per table + field. Required in clean data.

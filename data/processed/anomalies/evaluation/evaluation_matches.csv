@@ -1,0 +1,8 @@
+anomaly_id,date,source,kpi_id,segment,direction,evaluable,detected,alert_id,detection_delay_days,evaluation_reason
+AN05,2026-02-01,google_ads_daily,conversions,"{""campaign"": ""C0100"", ""country"": ""ES"", ""device"": ""mobile""}",down,False,False,,,NOT_APPLICABLE
+AN06,2026-02-07,meta_ads_daily,cpa,"{""campaign"": ""C0200"", ""country"": ""ES"", ""device"": ""mobile""}",up,False,False,,,NOT_APPLICABLE
+AN07,2026-02-13,ga4_daily,sessions,"{""campaign"": ""C0000"", ""country"": ""ES"", ""device"": ""mobile""}",up,True,True,474812a7ca986b0755f9,0.0000000000,Detected
+AN08,2026-02-19,crm_subscriptions,revenue,"{""country"": ""ES""}",down,True,True,17d5d8dcc5fee528ce95,0.0000000000,Detected
+AN09,2026-02-25,ga4_daily+crm_subscriptions,ga4_events_per_signup,"{""campaign"": ""C0000"", ""country"": ""ES""}",up,True,True,a0466777aafd9c64f8a5,0.0000000000,Detected
+AN10,2026-03-03,google_ads_daily,spend,"{""campaign"": ""C0100"", ""country"": ""ES"", ""device"": ""mobile""}",up,True,True,5322ca5c1cf9e8a255a3,0.0000000000,Detected
+AN11,2026-03-09,meta_ads_daily,ctr,"{""campaign"": ""C0200"", ""country"": ""ES"", ""device"": ""mobile""}",down,True,True,5c021e4e33196470239c,0.0000000000,Detected

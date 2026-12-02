@@ -1,0 +1,149 @@
+{
+  "split": "calibration",
+  "seed": 317,
+  "quality_gate": {
+    "ga4_daily": "PASSED",
+    "google_ads_daily": "PASSED",
+    "meta_ads_daily": "PASSED",
+    "crm_subscriptions": "PASSED"
+  },
+  "input_hashes": {
+    "ga4_daily": "7dd2caec2cefdc3d1a0d7beaae560e87dfe50bc4d7ac17db5f3e852d4796eff3",
+    "google_ads_daily": "5a2d34704be7596dd74e569af4ab6b0aaea1e11d7f02c078ce063f3de562dd31",
+    "meta_ads_daily": "77501a94f8f831fb959910799160947e15907630a9a6aad022e6b619b07f1f2f",
+    "crm_subscriptions": "4bc8bb6693662f362df72d367c6024750a57a16a72426bfcaa236647fa1d083e"
+  },
+  "label_sha256": "259536c13a9fef105830884b39709775a92d321692122275a88268fb638dd68a",
+  "seconds": 36.51,
+  "detector_v1": {
+    "scenario": "calibration_calibration_v1",
+    "run_id": "c134cf2d9c97f560e474",
+    "kpi_run_id": "41055527694f20447459",
+    "quality_run_id": "38ac24031ce82433c66d",
+    "input_hashes": {
+      "marketing": "3d70f27efabfcffc2df2d916953b775c3646f5ac55e1ee83eace7bec50d96da2",
+      "digital": "04c733d9147fe2726072155dc573cb6af5a2a28ad57f5f54c27db8097e784ff7",
+      "business": "99cbe8645c80e47342506ab09d0d3fcda621ac2dd7cdd92f887bc03d0927ecad",
+      "daily": "70e02e776f5dc190727e4511f91100dd7357be8f6b996fde8f23c1e7e44a52da"
+    },
+    "monitored_kpis": [
+      "ad_conversion_rate",
+      "cancellations",
+      "conversions",
+      "cpa",
+      "ctr",
+      "engagement_rate",
+      "events_per_session",
+      "key_events",
+      "new_subscriptions",
+      "platform_roas",
+      "renewals",
+      "revenue",
+      "sessions",
+      "spend"
+    ],
+    "not_evaluable_kpis": [
+      "active_subscribers",
+      "arpu",
+      "cac",
+      "churn_rate",
+      "clicks",
+      "conversion_value",
+      "cpc",
+      "cpm",
+      "engaged_sessions",
+      "impressions",
+      "mrr",
+      "new_customers",
+      "session_conversion_rate",
+      "users"
+    ],
+    "cross_metrics_evaluated": [
+      "ga4_events_per_signup",
+      "platform_conversions_per_signup",
+      "revenue_per_paid_eur"
+    ],
+    "alerts": 3251,
+    "incidents": 2634,
+    "severity": {
+      "HIGH": 2019,
+      "CRITICAL": 135,
+      "MEDIUM": 1097
+    },
+    "availability": {
+      "NORMAL": 40195,
+      "NOT_APPLICABLE": 14496,
+      "INSUFFICIENT_HISTORY": 4048,
+      "ANOMALY": 3251,
+      "KPI_UNAVAILABLE": 470
+    },
+    "seconds": 15.237
+  },
+  "variants": [
+    {
+      "candidate": "seasonal_balanced",
+      "signals": 382,
+      "candidates": 264,
+      "incidents": 213,
+      "actionable": 212,
+      "critical_incidents": 5,
+      "critical_preserved": 5,
+      "daily_mean": 2.3555555555555556,
+      "daily_peak": 9,
+      "days_with_review": 65,
+      "days_at_least_three": 41
+    },
+    {
+      "candidate": "seasonal_sensitive",
+      "signals": 685,
+      "candidates": 539,
+      "incidents": 377,
+      "actionable": 365,
+      "critical_incidents": 9,
+      "critical_preserved": 9,
+      "daily_mean": 4.055555555555555,
+      "daily_peak": 10,
+      "days_with_review": 72,
+      "days_at_least_three": 56
+    },
+    {
+      "candidate": "seasonal_conservative",
+      "signals": 165,
+      "candidates": 64,
+      "incidents": 58,
+      "actionable": 58,
+      "critical_incidents": 4,
+      "critical_preserved": 4,
+      "daily_mean": 0.6444444444444445,
+      "daily_peak": 5,
+      "days_with_review": 40,
+      "days_at_least_three": 3
+    },
+    {
+      "candidate": "ewma_balanced",
+      "signals": 252,
+      "candidates": 144,
+      "incidents": 124,
+      "actionable": 124,
+      "critical_incidents": 9,
+      "critical_preserved": 9,
+      "daily_mean": 1.3777777777777778,
+      "daily_peak": 6,
+      "days_with_review": 54,
+      "days_at_least_three": 15
+    },
+    {
+      "candidate": "median_balanced",
+      "signals": 315,
+      "candidates": 198,
+      "incidents": 167,
+      "actionable": 167,
+      "critical_incidents": 13,
+      "critical_preserved": 13,
+      "daily_mean": 1.8555555555555556,
+      "daily_peak": 9,
+      "days_with_review": 61,
+      "days_at_least_three": 26
+    }
+  ]
+}
