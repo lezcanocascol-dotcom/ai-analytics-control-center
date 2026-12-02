@@ -26,10 +26,17 @@ GA4, Google Ads, Meta Ads and CRM are represented by reproducible **synthetic hi
 | Data quality rules | 22 |
 | Median daily / weekly runtime | 32.56 s / 29.93 s |
 | Dashboard pages | 7 |
-| Automated tests reported passing in Phase 09C | 110 |
+| Automated tests passed — independent GitHub installation | 110/110 (100%) |
+| Failed tests | 0 |
+| Test execution time | 159.12 s |
+| Non-blocking compatibility warnings | 4 |
 | Manual interface checks performed by the author | 6 |
 
-Benchmarks refer to the original local environment. The assembled release and current GitHub clone have not been independently runtime-tested. See the [benchmark report](reports/performance_benchmark.md) and [methodology](docs/benchmark_methodology.md).
+Benchmarks refer to the original local testing environment. On December 2, 2026, the author successfully validated the complete automated test suite from a separate GitHub clone using Python 3.11 and WSL 2.
+
+All 110 tests passed, with zero failures and four non-blocking Pandas compatibility warnings.
+
+See the [benchmark report](reports/performance_benchmark.md) and [methodology](docs/benchmark_methodology.md).
 
 ## System architecture
 
@@ -112,22 +119,43 @@ The project records execution durations, audit events and repeat-run identifiers
 
 ## Local installation
 
-**Current GitHub release status:** generated datasets and some runtime artifacts are excluded by existing ignore rules. A fresh clone alone is not yet a verified runnable dashboard snapshot. Restore reviewed synthetic artifacts from the local project archive before launching. Do not mix baseline, simulated production and evaluation datasets.
+Validated from a separate GitHub installation using Python 3.11 and WSL 2.
 
-Python 3.11 on Linux or WSL 2 is recommended for deterministic workflows.
+The repository includes the synthetic datasets, analytical artifacts and historical evaluation evidence required by the validated test suite.
+
+### Installation
 
 ```bash
 git clone https://github.com/lezcanocascol-dotcom/ai-analytics-control-center.git
 cd ai-analytics-control-center
+
 python3.11 -m venv .venv
+
 .venv/bin/python -m pip install -r requirements-dashboard.txt
 .venv/bin/python -m pip check
-# Restore reviewed synthetic data and required runtime artifacts first.
+```
+
+### Automated testing
+
+```bash
+.venv/bin/python -m pytest -q
+```
+
+Recorded validation result:
+
+```text
+110 passed, 4 warnings in 159.12s
+```
+
+### Launch the dashboard
+
+```bash
 .venv/bin/python -m streamlit run dashboard/app_09c.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-Open http://127.0.0.1:8501. For generation and historical reproduction, consult [development history](docs/development_history.md), [installation guide](docs/dashboard_installation.md) and [data contracts](docs/dashboard_data_contracts.md).
+Open http://127.0.0.1:8501.
 
+See the [installation guide](docs/dashboard_installation.md) and [development history](docs/development_history.md) for additional technical documentation.
 ## Repository guide
 
 | Directory | Purpose |
@@ -148,7 +176,8 @@ Open http://127.0.0.1:8501. For generation and historical reproduction, consult 
 - Experimental detector with low precision; unmatched alerts are not confirmed false positives.
 - AI drafts require human review. No autonomous action or production-readiness claim.
 - Manual downloads were reported working; file contents, duplicate-artifact absence and deterministic invalid-date rejection remain to be verified.
-- A clean-clone execution and complete privacy audit remain pending.
+- Four non-blocking Pandas compatibility warnings remain in the validated test suite. Dependency versions are pinned to preserve reproducibility.
+- A complete privacy and security audit remains pending.
 
 [Readiness assessment](docs/production_readiness_assessment.md) · [Package notes](docs/final_package_notes.md) · [Development history](docs/development_history.md)
 
