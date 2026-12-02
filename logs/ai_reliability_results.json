@@ -1,0 +1,150 @@
+{
+  "totals": {
+    "attempts": 6,
+    "accepted": 1,
+    "rejected": 5,
+    "first_attempt_acceptance": 0.0,
+    "acceptance_at_observed_stop": 0.3333333333333333,
+    "fallbacks_observed": 0,
+    "pending_retry": 2,
+    "schema_compliant": 6,
+    "unsupported_factual_claims": null,
+    "semantic_review": "PENDING_INDEPENDENT_HUMAN_REVIEW",
+    "numeric_claims": 71,
+    "numeric_errors": 0,
+    "valid_references": 317,
+    "invalid_references": 6
+  },
+  "attempts": [
+    {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "executive_priorities: wrong reference type or not declared",
+        "Unknown evidence reference"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 19,
+      "numeric_errors": 0,
+      "valid_references": 100,
+      "invalid_references": 3,
+      "ordinal": 1,
+      "state": "RETRY_AVAILABLE",
+      "simulation_fixture": false,
+      "response_sha256": "e98ecdc6147ac5b7293d56639e058e92a9e784318629ec50e601209b34f2bab5",
+      "scenario": "production",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "validation_seconds": 0.001683,
+      "delegation_wall_seconds": 40.052,
+      "human_semantic_review": "PENDING"
+    },
+    {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "Finding reference not declared",
+        "Finding reference not declared",
+        "Hypothesis reference not declared",
+        "Hypothesis reference not declared",
+        "unavailable_metrics: wrong reference type or not declared",
+        "data_quality_warnings: wrong reference type or not declared",
+        "executive_priorities: wrong reference type or not declared"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 6,
+      "numeric_errors": 0,
+      "valid_references": 47,
+      "invalid_references": 0,
+      "ordinal": 2,
+      "state": "RETRY_AVAILABLE",
+      "simulation_fixture": false,
+      "response_sha256": "a2f7e7eeb913d1fca1f85fb1b6bf0847b7ebc5c4e6e362f4635b121eb6d1be83",
+      "scenario": "production",
+      "run_id": "66762d5cfb80e038fe56-r0001",
+      "validation_seconds": 0.001051,
+      "delegation_wall_seconds": 44.909,
+      "human_semantic_review": "PENDING"
+    },
+    {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "limitations: wrong reference type or not declared",
+        "executive_priorities: wrong reference type or not declared",
+        "Missing limitations",
+        "Unknown evidence reference"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 12,
+      "numeric_errors": 0,
+      "valid_references": 40,
+      "invalid_references": 1,
+      "ordinal": 1,
+      "state": "RETRY_AVAILABLE",
+      "simulation_fixture": false,
+      "response_sha256": "e9881a172467472ff4ac155b783a6a05dc1152990bfaf63993e9e31e819afad0",
+      "scenario": "baseline",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "validation_seconds": 0.000795,
+      "delegation_wall_seconds": 24.517,
+      "human_semantic_review": "PENDING"
+    },
+    {
+      "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+      "errors": [],
+      "schema_compliant": true,
+      "numeric_claims": 0,
+      "numeric_errors": 0,
+      "valid_references": 29,
+      "invalid_references": 0,
+      "ordinal": 2,
+      "state": "ACCEPTED_DRAFT",
+      "simulation_fixture": false,
+      "response_sha256": "ed80d22d1875038dace6fe1d0eb71afd87552e17134c2c5586a869d9f5002ef0",
+      "scenario": "baseline",
+      "run_id": "bb23c87235066ab5bf43-r0001",
+      "validation_seconds": 0.000652,
+      "delegation_wall_seconds": 24.885,
+      "human_semantic_review": "PENDING"
+    },
+    {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "executive_priorities: wrong reference type or not declared",
+        "Unknown limitation in recommendation",
+        "Unknown evidence reference"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 20,
+      "numeric_errors": 0,
+      "valid_references": 56,
+      "invalid_references": 2,
+      "ordinal": 1,
+      "state": "RETRY_AVAILABLE",
+      "simulation_fixture": false,
+      "response_sha256": "b89e6ccfb315258e6655cf9edcc8de68f4782d07f8cea32067927ddcb2f648d6",
+      "scenario": "incident",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "validation_seconds": 0.001017,
+      "delegation_wall_seconds": 33.095,
+      "human_semantic_review": "PENDING"
+    },
+    {
+      "status": "PENDING_REVIEW",
+      "errors": [
+        "Unavailable KPI cited as verified performance"
+      ],
+      "schema_compliant": true,
+      "numeric_claims": 14,
+      "numeric_errors": 0,
+      "valid_references": 45,
+      "invalid_references": 0,
+      "ordinal": 2,
+      "state": "RETRY_AVAILABLE",
+      "simulation_fixture": false,
+      "response_sha256": "e80ec8d1ffe88e75eb25a572e2853d81400e38f1855afa9a9ac970cb9a4a5f1b",
+      "scenario": "incident",
+      "run_id": "3d83f159929639bb44ea-r0001",
+      "validation_seconds": 0.000835,
+      "delegation_wall_seconds": 31.256,
+      "human_semantic_review": "PENDING"
+    }
+  ]
+}
