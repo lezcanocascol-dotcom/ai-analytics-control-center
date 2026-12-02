@@ -1,0 +1,19 @@
+{
+  "version": "detector_v2",
+  "selected": "seasonal_conservative",
+  "sha256": {
+    "config/detector_experiment.json": "6a59ac6dbbf9abab5e94f1bcc0e1803d6ed9740c78611d2c4f52c841ebc0c616",
+    "config/anomaly_detection_config_v2.json": "5c36da3d55ed061f5f280a26ee0313bc37cb85beed5b18098370a5d1c229786a",
+    "docs/anomaly_calibration_methodology.md": "1c0c5394d174e9c2c585594f350409c8222cd6f23e634e0c96f93df6d4128060",
+    "docs/alert_prioritization_policy.md": "5ffdbee712d8aa01aac11f41c038797f55d6acb0baf7fca44d6e8db9a79d6529",
+    "src/anomaly_calibration.py": "d59c710c83b9f46e1f5ab508a5cb20ec20af950d5c808e9abd0b83d1486d26ad",
+    "src/calibration_datasets.py": "ff868fea6faf4e999e5ba47035f48f24c58b282c5bf3a46591ce71e6fd858133",
+    "src/anomaly_detector_v2.py": "42dc374b173691a0fbc395562074e363ae28831870d7eeb82f6be6337683e49c",
+    "src/materiality_filter.py": "1181c59b82bde6099dd775ca479d52702d8ecb0195aeadb557b8e35325c97326",
+    "src/incident_prioritization.py": "e2b677dbeab9a4f1cbf0b73f624699809fdb00a96fb1b357100fc009e816ee1f",
+    "src/detector_comparison.py": "399613ff497319d65d2922ced441ea0ef70f7158f7b4365f1e6d340b4a5aefb3",
+    "src/holdout_evaluation.py": "9d8ff83d0b0cb16b3211148149e3de7075b723aa92934a3701629eba5a7bfa94",
+    "logs/anomaly_detector_frozen.sha256": "ef72db0ada8657d601fa8e442d97ab72462183fbf9c665a4b8a5286cf2b092e0",
+    "logs/detector_v2_calibration_selection.json": "8e2069015d35b92fbf9e1a48ccac538c5f3c8d71b51f65ab2fe9b000fde11a6e"
+  }
+}

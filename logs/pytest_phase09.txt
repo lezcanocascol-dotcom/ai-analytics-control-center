@@ -1,0 +1,15 @@
+........................................................................ [ 74%]
+.........................                                                [100%]
+=============================== warnings summary ===============================
+tests/test_phase08.py::test_recovery_after_injected_module_failure
+  /workspace/ce9b71bb-dd5a-42bf-bfe4-5dc6a01daa44/tasks/091de6e7-fb8a-4a4e-9a96-af804e37204d/ai-data-analyst-agent-nod/src/workflow_evidence.py:48: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+    queue=pd.read_csv(detector/'actionable.csv').fillna(''); signals=pd.read_csv(detector/'signals.csv').fillna('')
+
+tests/test_phase08.py::test_recovery_after_injected_module_failure
+  /workspace/ce9b71bb-dd5a-42bf-bfe4-5dc6a01daa44/tasks/091de6e7-fb8a-4a4e-9a96-af804e37204d/ai-data-analyst-agent-nod/src/workflow_reports.py:23: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+    inc=pd.read_csv(folder/'detector/incidents.csv').fillna(''); incidents=inc.loc[inc.date.le(day)&inc.end_date.ge(start)].to_dict('records')
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+97 passed, 2 warnings in 65.90s (0:01:05)
+
+Exit code: 0

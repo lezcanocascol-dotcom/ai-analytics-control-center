@@ -1,0 +1,21 @@
+{
+  "selected": "sensitive",
+  "sha256": {
+    "config/anomaly_detection_config_v3.json": "835a0a25a6843ca19ecee29df042049d2b11a3cdd74c8a0125937f7cfcdd1710",
+    "config/hybrid_experiment.json": "8c045346467833f043e5ee7428ec8ad934686dbb908546f3f4d580a82ab551f0",
+    "docs/detector_v3_evaluation.md": "e185f6ba1e82d3dbcb0fcf828bad2faab81f2fac21adf6aaec85d793955af360",
+    "logs/anomaly_detector_frozen.sha256": "ef72db0ada8657d601fa8e442d97ab72462183fbf9c665a4b8a5286cf2b092e0",
+    "logs/detector_v2_frozen.json": "fd1547f88ff2aa286c77b72e8c47bc0b32df60fb2cebf2ea2305f04ac66242b4",
+    "logs/hybrid_calibration_selection.json": "45acc133269257fbd87568a8714ec682347a04a72b1e61981ab9bbf9fc5e468f",
+    "src/evidence_validation.py": "6d9ce3b9ceadfa890a82b16a3b8db6c25c98a69aafb5d83a2bf5798956a70bd2",
+    "src/hierarchical_monitoring.py": "38a2f64b51556d0f1a140afd389e3d9a82af462184bad6c67e90126ef33acb6c",
+    "src/hybrid_anomaly_detector.py": "6e918c7887c013a93cff703122be3033bd07d48950334439ffbfa65b83579c10",
+    "src/hybrid_business_rules.py": "e12165c18284748bbad9a9d2361770c63c3ea40d583354c94501a1f316c8a083",
+    "src/hybrid_datasets.py": "06f5b653244cdc9fe659b27c29ab099d318ddec9231eb3a97f40a90a4e517009",
+    "src/hybrid_detector_evaluation.py": "79153588ff12e8d2d3758992f126bd323e0d7e94d16e38c0547bb704c4d0f8a6",
+    "src/hybrid_statistical_detection.py": "2d02c6d275e41a873e6aab1d43eae47a9752ee04696104525e9a25982fd22ef1",
+    "src/hybrid_v2_diagnostics.py": "1693026bab745f99d74b0e981037b8720a051ada0ab5cf55fe9718f6dc35fdfb",
+    "src/incident_lifecycle.py": "1b28f246f0458ae20d634b297a0fe0307bb0c49ce1a2fa9d59fefb7b622498a8",
+    "src/persistent_change_detection.py": "3f3769cbf86fac47dc83327276713c095b2f6536ac86b5d4878316f6876b86c1"
+  }
+}

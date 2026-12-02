@@ -1,0 +1,180 @@
+{
+  "production": {
+    "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+    "errors": [],
+    "schema_compliant": true,
+    "numeric_claims": 11,
+    "numeric_errors": 0,
+    "valid_references": 82,
+    "invalid_references": 0,
+    "previous_attempts": {
+      "attempt_01_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "Unterminated string starting at: line 1 column 7939 (char 7938)"
+        ],
+        "schema_compliant": false,
+        "numeric_claims": 0,
+        "numeric_errors": 0,
+        "valid_references": 0,
+        "invalid_references": 0,
+        "response_sha256": "f2243adf5251c8e1909d57dd8d0489c77e7640428f6b99784cc457d3cb47ea4d"
+      },
+      "attempt_02_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "run_id: package metadata mismatch",
+          "Incident investigation coverage mismatch"
+        ],
+        "schema_compliant": true,
+        "numeric_claims": 6,
+        "numeric_errors": 0,
+        "valid_references": 66,
+        "invalid_references": 0,
+        "response_sha256": "cc219078dd8a369ab2f430fd87375a5810e0006d5fd32c52290b1a2ef508825c"
+      },
+      "attempt_03_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "$.analysis_date: required",
+          "$.analysis_id: required",
+          "$.data_quality_warnings: required",
+          "$.executive_priorities: required",
+          "$.executive_summary: required",
+          "$.human_review_required: required",
+          "$.hypotheses: required",
+          "$.incident_investigations: required",
+          "$.limitations: required",
+          "$.mode: required",
+          "$.recommended_actions: required",
+          "$.referenced_evidence: required",
+          "$.run_id: required",
+          "$.scenario: required",
+          "$.unavailable_metrics: required",
+          "$.unresolved_questions: required",
+          "$.verified_findings: required",
+          "$.error: unexpected"
+        ],
+        "schema_compliant": false,
+        "numeric_claims": 0,
+        "numeric_errors": 0,
+        "valid_references": 0,
+        "invalid_references": 0,
+        "response_sha256": "169618387b5272a286738a54e0e56bf158b94bb5c458405800a08e74b8fbb66f"
+      }
+    },
+    "response_sha256": "a4990022e23752eafea6e8d313938513be8b874cde71bde81f64d689abf83ef2",
+    "validation_seconds": 0.0093,
+    "human_rubric_status": "PENDING_INDEPENDENT_HUMAN_REVIEW"
+  },
+  "baseline": {
+    "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+    "errors": [],
+    "schema_compliant": true,
+    "numeric_claims": 10,
+    "numeric_errors": 0,
+    "valid_references": 43,
+    "invalid_references": 0,
+    "previous_attempts": {
+      "attempt_01_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "executive_priorities: wrong reference type or not declared",
+          "Unknown evidence reference"
+        ],
+        "schema_compliant": true,
+        "numeric_claims": 40,
+        "numeric_errors": 0,
+        "valid_references": 93,
+        "invalid_references": 4,
+        "response_sha256": "4e18ccdbde0fc27c9b94a7fbcd8a2d38d6b9073c70e14048d373ee4c2613e2ae"
+      }
+    },
+    "response_sha256": "09274839b18869cd4af9a2f46d94126a2a4f057d41f07b06ed0d52a9393a3938",
+    "validation_seconds": 0.0018,
+    "human_rubric_status": "PENDING_INDEPENDENT_HUMAN_REVIEW"
+  },
+  "incident": {
+    "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+    "errors": [],
+    "schema_compliant": true,
+    "numeric_claims": 11,
+    "numeric_errors": 0,
+    "valid_references": 43,
+    "invalid_references": 0,
+    "previous_attempts": {
+      "attempt_01_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "limitations: wrong reference type or not declared",
+          "Missing limitations",
+          "Numerical prose outside typed claims",
+          "Numerical prose outside typed claims"
+        ],
+        "schema_compliant": true,
+        "numeric_claims": 29,
+        "numeric_errors": 0,
+        "valid_references": 74,
+        "invalid_references": 0,
+        "response_sha256": "92af2027dee5dba60e0eeb22d36277d741950ee518bcf96f9bdd2915415b67b4"
+      },
+      "attempt_02_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "unavailable_metrics: wrong reference type or not declared"
+        ],
+        "schema_compliant": true,
+        "numeric_claims": 6,
+        "numeric_errors": 0,
+        "valid_references": 33,
+        "invalid_references": 0,
+        "response_sha256": "166ae715bf0bb4a3d97eda9b2ac12f713dcdbed63073d1a60b3ae2007f145531"
+      },
+      "attempt_03_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "Numerical prose outside typed claims",
+          "Numerical prose outside typed claims",
+          "Numerical prose outside typed claims",
+          "Numerical prose outside typed claims"
+        ],
+        "schema_compliant": true,
+        "numeric_claims": 17,
+        "numeric_errors": 0,
+        "valid_references": 52,
+        "invalid_references": 0,
+        "response_sha256": "59887749bfb98b5337daf75f34a731f54e6d3ef7f101ae7f7642d6d63e3bf59b"
+      }
+    },
+    "response_sha256": "6f1ddec8d684ed8c8e4c5560f13966be501b4c806c4d1c7d86b72eef045f0586",
+    "validation_seconds": 0.0034,
+    "human_rubric_status": "PENDING_INDEPENDENT_HUMAN_REVIEW"
+  },
+  "digital": {
+    "status": "PASSED_AUTOMATED_HUMAN_REVIEW_REQUIRED",
+    "errors": [],
+    "schema_compliant": true,
+    "numeric_claims": 9,
+    "numeric_errors": 0,
+    "valid_references": 38,
+    "invalid_references": 0,
+    "previous_attempts": {
+      "attempt_03_model_response.txt": {
+        "status": "PENDING_REVIEW",
+        "errors": [
+          "executive_priorities: wrong reference type or not declared",
+          "Unknown evidence reference"
+        ],
+        "schema_compliant": true,
+        "numeric_claims": 18,
+        "numeric_errors": 0,
+        "valid_references": 48,
+        "invalid_references": 2,
+        "response_sha256": "4129fccd46b8f2854edb23c7c447028970c0dd8baf2ebc21ddbe7630771ef79b"
+      }
+    },
+    "response_sha256": "88a70c725a9198ebf5f10a93b498d9f5930bed5cf58f8200bc2a2aa46bfaadd5",
+    "validation_seconds": 0.0013,
+    "human_rubric_status": "PENDING_INDEPENDENT_HUMAN_REVIEW"
+  }
+}

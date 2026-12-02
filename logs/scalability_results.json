@@ -1,0 +1,214 @@
+[
+  {
+    "status": "SUCCESS",
+    "run_id": "24f1f8dd1971e1f47eb5-r0001",
+    "ai_validation_status": "NOT_REQUESTED",
+    "input_rows": 11316,
+    "processed_rows": 11316,
+    "stages": {
+      "input_validation": 0.079611,
+      "data_quality": 0.359309,
+      "quality_gate": 1.2e-05,
+      "kpi_calculation": 1.536801,
+      "hybrid_detection": 1.160739,
+      "evidence_package": 0.151593,
+      "report_generation": 0.055777,
+      "audit_logging": 0.031986
+    },
+    "engine_seconds": 3.4089,
+    "peak_rss_mib": 102.309,
+    "errors": [],
+    "input_hash": "7a3265a53bfa604cd59ebd62b1144fb7ef551600d60742cb2a0d707d9ab502d6",
+    "trial": 1,
+    "wall_seconds": 3.9771,
+    "scenario": "baseline",
+    "mode": "daily",
+    "rows_per_second": 2845.289281134495,
+    "target": 10000,
+    "seed": 883,
+    "design": {
+      "days": 25,
+      "countries": [
+        "ES",
+        "DE",
+        "FR"
+      ],
+      "campaigns_per_channel": 2,
+      "landing_pages": [
+        "/",
+        "/pricing"
+      ]
+    }
+  },
+  {
+    "status": "SUCCESS",
+    "run_id": "6c876cff7dfb9c3ff8b6-r0001",
+    "ai_validation_status": "NOT_REQUESTED",
+    "input_rows": 49736,
+    "processed_rows": 49736,
+    "stages": {
+      "input_validation": 0.259416,
+      "data_quality": 1.089879,
+      "quality_gate": 1e-05,
+      "kpi_calculation": 3.082094,
+      "hybrid_detection": 3.683427,
+      "evidence_package": 0.175762,
+      "report_generation": 0.056893,
+      "audit_logging": 0.023432
+    },
+    "engine_seconds": 8.4082,
+    "peak_rss_mib": 135.582,
+    "errors": [],
+    "input_hash": "75e5d903dc8789f062db319b2c04d9d6400cbe4b58b4d97b95fb415db2affb11",
+    "trial": 1,
+    "wall_seconds": 8.93959,
+    "scenario": "baseline",
+    "mode": "daily",
+    "rows_per_second": 5563.566114329627,
+    "target": 50000,
+    "seed": 887,
+    "design": {
+      "days": 37,
+      "countries": [
+        "ES",
+        "DE",
+        "FR"
+      ],
+      "campaigns_per_channel": 4,
+      "landing_pages": [
+        "/",
+        "/pricing",
+        "/features"
+      ]
+    }
+  },
+  {
+    "status": "SUCCESS",
+    "run_id": "069e29e3d05f46f65bac-r0001",
+    "ai_validation_status": "NOT_REQUESTED",
+    "input_rows": 117643,
+    "processed_rows": 117643,
+    "stages": {
+      "input_validation": 0.615823,
+      "data_quality": 2.369764,
+      "quality_gate": 1e-05,
+      "kpi_calculation": 6.134371,
+      "hybrid_detection": 10.244201,
+      "evidence_package": 0.203323,
+      "report_generation": 0.067644,
+      "audit_logging": 0.10293
+    },
+    "engine_seconds": 19.7661,
+    "peak_rss_mib": 204.949,
+    "errors": [],
+    "input_hash": "01e4e4b3741bf85cb32b5af6079367863bf7b5be82baa42c57487ab9627b8ece",
+    "trial": 1,
+    "wall_seconds": 20.31969,
+    "scenario": "baseline",
+    "mode": "daily",
+    "rows_per_second": 5789.606042218164,
+    "target": 100000,
+    "seed": 907,
+    "design": {
+      "days": 62,
+      "countries": [
+        "ES",
+        "DE",
+        "FR",
+        "NL"
+      ],
+      "campaigns_per_channel": 4,
+      "landing_pages": [
+        "/",
+        "/pricing",
+        "/features"
+      ]
+    }
+  },
+  {
+    "status": "SUCCESS",
+    "run_id": "fc5f9fb20cea72d8165b-r0001",
+    "ai_validation_status": "NOT_REQUESTED",
+    "input_rows": 195327,
+    "processed_rows": 195327,
+    "stages": {
+      "input_validation": 1.011964,
+      "data_quality": 3.845849,
+      "quality_gate": 1.1e-05,
+      "kpi_calculation": 9.503895,
+      "hybrid_detection": 14.437208,
+      "evidence_package": 0.25226,
+      "report_generation": 0.080112,
+      "audit_logging": 0.120132
+    },
+    "engine_seconds": 29.3094,
+    "peak_rss_mib": 266.406,
+    "errors": [],
+    "input_hash": "02dd01d2352f7b23cf3edacc19af777c80cf7adedbe6e2b60aa63a0c1f6b0836",
+    "trial": 1,
+    "wall_seconds": 29.90691,
+    "scenario": "baseline",
+    "mode": "daily",
+    "rows_per_second": 6531.166208745738,
+    "target": 211000,
+    "seed": 911,
+    "design": {
+      "days": 90,
+      "countries": [
+        "ES",
+        "DE",
+        "FR",
+        "NL"
+      ],
+      "campaigns_per_channel": 4,
+      "landing_pages": [
+        "/",
+        "/pricing",
+        "/features"
+      ]
+    }
+  },
+  {
+    "status": "SUCCESS",
+    "run_id": "202add30b058b3a5e299-r0001",
+    "ai_validation_status": "NOT_REQUESTED",
+    "input_rows": 533837,
+    "processed_rows": 533837,
+    "stages": {
+      "input_validation": 3.100866,
+      "data_quality": 8.857091,
+      "quality_gate": 1.5e-05,
+      "kpi_calculation": 16.758347,
+      "hybrid_detection": 30.320571,
+      "evidence_package": 0.424838,
+      "report_generation": 0.130368,
+      "audit_logging": 0.450111
+    },
+    "engine_seconds": 60.1503,
+    "peak_rss_mib": 505.176,
+    "errors": [],
+    "input_hash": "c9da9c6d713ab8fc968e3a2b6b32170d1158712adcf26543c177cfc2fa17cb23",
+    "trial": 1,
+    "wall_seconds": 60.77808,
+    "scenario": "baseline",
+    "mode": "daily",
+    "rows_per_second": 8783.380455585302,
+    "target": 500000,
+    "seed": 919,
+    "design": {
+      "days": 150,
+      "countries": [
+        "ES",
+        "DE",
+        "FR",
+        "NL"
+      ],
+      "campaigns_per_channel": 5,
+      "landing_pages": [
+        "/",
+        "/pricing",
+        "/features"
+      ]
+    }
+  }
+]
