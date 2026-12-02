@@ -1,0 +1,199 @@
+{
+  "selected": "sensitive",
+  "development": {
+    "split": "development",
+    "seed": 1129,
+    "label_sha256": "d7edba5d7856904f08401a1f33eeaeb96aa72f582b2c10aca06d11209c3f17e2",
+    "raw_hashes": {
+      "ga4_daily": "33c8b2f596b3de8e62eb4e97a73e2f8ad196c42cbd8ab644c00dcb1f50a498ff",
+      "google_ads_daily": "98ae850357e19d956c6cf53f7d77f9d2ab0a8dfd58c4d18c13bec14c288492bc",
+      "meta_ads_daily": "c733d6a97fe1388539d17b4e49ae2e374f333899c98ec4ca52cbf7cb50047263",
+      "crm_subscriptions": "47fc9a1a98c99cb4d3f06d58cddb99f41bb1c288a3f194c7f0738c70269bc59c"
+    },
+    "quality_run_id": "2b7287500e0d04f3c720",
+    "kpi_run_id": "8d1c5d430f479e9bf0d7",
+    "gates": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    },
+    "burden": {
+      "detector_v3_balanced": {
+        "candidates": 3384,
+        "incidents": 2534,
+        "actionable": 1069,
+        "critical": 492,
+        "critical_preserved": 492,
+        "daily_mean": 8.908333333333333,
+        "daily_peak": 28,
+        "zero_review_days": 15
+      },
+      "detector_v3_sensitive": {
+        "candidates": 5644,
+        "incidents": 4154,
+        "actionable": 1155,
+        "critical": 668,
+        "critical_preserved": 668,
+        "daily_mean": 9.625,
+        "daily_peak": 31,
+        "zero_review_days": 15
+      },
+      "detector_v3_guarded": {
+        "candidates": 2106,
+        "incidents": 1529,
+        "actionable": 958,
+        "critical": 344,
+        "critical_preserved": 344,
+        "daily_mean": 7.983333333333333,
+        "daily_peak": 28,
+        "zero_review_days": 15
+      }
+    },
+    "seconds": 25.01
+  },
+  "calibration": {
+    "split": "calibration",
+    "seed": 1523,
+    "label_sha256": "5ec71b4e8bc149640226786be4fd9258a44a41f565bf697063476e309387caab",
+    "raw_hashes": {
+      "ga4_daily": "870f1cebb88ec469a584e6222f75faf63168b2c8fa91938d0903edde3f7a7b44",
+      "google_ads_daily": "e3b751622d9deb07aa3a5f1da828ea1ec28cafa6c2aeb7a3197a12022ecd341f",
+      "meta_ads_daily": "886129f7d07fd83d0164cd6e98ca4c69e539678c60d6bcc33102e8e53386a0fd",
+      "crm_subscriptions": "5a9ae8802de8d7ab20db66914d820c1a52421654630799cc67b5ce6dd89ed9bf"
+    },
+    "quality_run_id": "cfcc7a9170ed40bfe282",
+    "kpi_run_id": "c400ec19ab69efb05560",
+    "gates": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    },
+    "burden": {
+      "detector_v3_balanced": {
+        "candidates": 3324,
+        "incidents": 2522,
+        "actionable": 1081,
+        "critical": 473,
+        "critical_preserved": 473,
+        "daily_mean": 9.008333333333333,
+        "daily_peak": 26,
+        "zero_review_days": 15
+      },
+      "detector_v3_sensitive": {
+        "candidates": 5741,
+        "incidents": 4303,
+        "actionable": 1167,
+        "critical": 639,
+        "critical_preserved": 639,
+        "daily_mean": 9.725,
+        "daily_peak": 30,
+        "zero_review_days": 15
+      },
+      "detector_v3_guarded": {
+        "candidates": 2084,
+        "incidents": 1549,
+        "actionable": 945,
+        "critical": 320,
+        "critical_preserved": 320,
+        "daily_mean": 7.875,
+        "daily_peak": 21,
+        "zero_review_days": 15
+      },
+      "detector_v1": {
+        "candidates": 4623,
+        "incidents": 3677,
+        "actionable": 3677,
+        "critical": 217,
+        "critical_preserved": 217,
+        "daily_mean": 30.641666666666666,
+        "daily_peak": 48,
+        "zero_review_days": 6
+      },
+      "detector_v2": {
+        "candidates": 113,
+        "incidents": 89,
+        "actionable": 89,
+        "critical": 14,
+        "critical_preserved": 14,
+        "daily_mean": 0.7416666666666667,
+        "daily_peak": 5,
+        "zero_review_days": 70
+      }
+    },
+    "seconds": 64.158,
+    "detector_v1_run_id": "9e7d7e5e74a285ab899d"
+  },
+  "v2_diagnostic": {
+    "NO_BAND_CROSSING": 11,
+    "ACTIONABLE": 8,
+    "NOT_EVALUABLE": 2
+  },
+  "calibration_seconds": 90.984,
+  "holdout": {
+    "split": "holdout",
+    "seed": 1907,
+    "label_sha256": "4d09b7b159860666d7379fa7ca26306b247dba23c76b84c92424806b3e00c6e2",
+    "raw_hashes": {
+      "ga4_daily": "552f7d5c1e8f2467f43fc66c4eafa19036e9f5100a498ccd65d8ac746176edc1",
+      "google_ads_daily": "739eb4bc053500f63afd8333f8e933c31282ae545ece89258df1b76651cdf021",
+      "meta_ads_daily": "0f2b1bb1094ec9befb64e5a9a008b886c8a93f643fa173c2d880789967734a61",
+      "crm_subscriptions": "b175596dbc0f1a787c210baa0aed39b1db8264f7cb0a2331b2f8178e209349de"
+    },
+    "quality_run_id": "1102bfe81ef77d558b00",
+    "kpi_run_id": "5034e91c0358a11f2732",
+    "gates": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    },
+    "burden": {
+      "detector_v3_sensitive": {
+        "candidates": 5541,
+        "incidents": 4098,
+        "actionable": 1144,
+        "critical": 617,
+        "critical_preserved": 617,
+        "daily_mean": 9.533333333333333,
+        "daily_peak": 32,
+        "zero_review_days": 15
+      },
+      "detector_v1": {
+        "candidates": 4852,
+        "incidents": 3776,
+        "actionable": 3776,
+        "critical": 217,
+        "critical_preserved": 217,
+        "daily_mean": 31.466666666666665,
+        "daily_peak": 46,
+        "zero_review_days": 6
+      },
+      "detector_v2": {
+        "candidates": 152,
+        "incidents": 133,
+        "actionable": 133,
+        "critical": 11,
+        "critical_preserved": 11,
+        "daily_mean": 1.1083333333333334,
+        "daily_peak": 6,
+        "zero_review_days": 52
+      }
+    },
+    "seconds": 58.995,
+    "detector_v1_run_id": "9d4af88cd35778af0f2c"
+  },
+  "freeze_sha256": "7b94cf730fcced3b2f6f32a0680d8232b1ef299591f5b28655445add698d84c2",
+  "production_shadow": {
+    "availability": 34020,
+    "signals": 1950,
+    "business_signals": 4513,
+    "candidates": 3199,
+    "incidents": 2406,
+    "actionable": 808,
+    "critical": 445
+  },
+  "holdout_and_reporting_seconds": 63.571,
+  "total_seconds": 154.555
+}

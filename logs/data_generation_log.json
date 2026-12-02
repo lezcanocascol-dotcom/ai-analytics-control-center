@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "seed": 42,
+  "start_date": "2026-01-01",
+  "end_date": "2026-03-31",
+  "days": 90,
+  "counts": {
+    "ga4_daily": {
+      "clean": 90720,
+      "raw": 90721
+    },
+    "google_ads_daily": {
+      "clean": 8640,
+      "raw": 8592
+    },
+    "meta_ads_daily": {
+      "clean": 8640,
+      "raw": 8639
+    },
+    "crm_subscriptions": {
+      "clean": 103146,
+      "raw": 103146
+    }
+  },
+  "total_clean": 211146,
+  "total_raw": 211098,
+  "anomalies": 12,
+  "severity_counts": {
+    "high": 6,
+    "low": 3,
+    "medium": 3
+  },
+  "checks": [
+    "schema and grain",
+    "unique clean keys",
+    "reference integrity",
+    "date coverage",
+    "clean metric and subscription consistency",
+    "fixture evidence and directions",
+    "no changes outside intended slices",
+    "clean preservation",
+    "byte-identical replay"
+  ],
+  "sha256": {
+    "data/clean/crm_subscriptions.csv": "b7a5f7a431959d26d470bf5c6402e609fd9a6dfb2508d02729a53609f116877b",
+    "data/clean/ga4_daily.csv": "b0786728757fa9f32e4c92ba9857f045a1a2ce495a67607922336350a6c4f34b",
+    "data/clean/google_ads_daily.csv": "ab0200cde07e790caa4be3cee1bd9882a0b176d1d8c102f00a67b0ad81a03285",
+    "data/clean/meta_ads_daily.csv": "6af878b5a0d8a2d31b5dd854e9bd707fe054caafeb3cadb010c0df95bea21fbc",
+    "data/raw/crm_subscriptions.csv": "5323feca47e1668e9857d65d6fe214125d7ab46a3395fca8b8b591e1f60e4623",
+    "data/raw/ga4_daily.csv": "4958e59f399e78b861ae22953d82b8af78761cd93b492c517472b6855370099a",
+    "data/raw/google_ads_daily.csv": "829d4d6888a9b96bfc116ea5b05c4d370d8c0f4b56fc70408a8738d9c1f3f590",
+    "data/raw/meta_ads_daily.csv": "9dd23a6e47a29f4284c5851e6a82b6878e6ac88d4cb4713a74d83a167020fe13",
+    "data/reference/channel_mapping.csv": "ae115621473cf329bd223c4ddd9623147570b5fec7215608a128a14bafbfbdd9",
+    "data/reference/data_dictionary.csv": "382d14fc40fb268d4c15897888ca1e05ec0341a1785b4241eb5c62a75bbe1dd7",
+    "data/reference/dim_campaign.csv": "b3e305d210fac3fc57e6aa9c75acc222ee70b8cd2bbaf06ff199f00fbfb55492",
+    "data/reference/dim_date.csv": "b0e79c2476652061d375ceed45a168e0776d4cc0929196a2f4dfe4230b4de9de",
+    "tests/fixtures/anomaly_ground_truth.csv": "38ad58ab9642ae45229a7aab37c83e963af3fb6c8cd6b80f0c82ae85cc8aec49"
+  }
+}

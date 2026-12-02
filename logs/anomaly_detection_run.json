@@ -1,0 +1,354 @@
+{
+  "scenarios": [
+    {
+      "scenario": "production",
+      "run_id": "be370218c4218376678b",
+      "kpi_run_id": "78236aaf2459215269dd",
+      "quality_run_id": "c359d72c90f04a6c346c",
+      "input_hashes": {
+        "marketing": "ce77288c79a5f42c58a7570e828af41b2cf1e6ed095e9b93449da5872f72fcfd",
+        "digital": "69cd6d4e0485eafbe62252e5c4f50bea7ceca9a16ef9728949ef4effb029e8c9",
+        "business": "916175b988b86a4256146496c1bb59cb10c7e8881315625bf53f6cfce3a1053c",
+        "daily": "c90c6fd2e19dfb7edbe8774280541f53cce1be662cf0a839da35ab74ea8c82bd"
+      },
+      "monitored_kpis": [
+        "ad_conversion_rate",
+        "cancellations",
+        "conversions",
+        "cpa",
+        "ctr",
+        "new_subscriptions",
+        "platform_roas",
+        "renewals",
+        "revenue",
+        "spend"
+      ],
+      "not_evaluable_kpis": [
+        "active_subscribers",
+        "arpu",
+        "cac",
+        "churn_rate",
+        "clicks",
+        "conversion_value",
+        "cpc",
+        "cpm",
+        "engaged_sessions",
+        "engagement_rate",
+        "events_per_session",
+        "impressions",
+        "key_events",
+        "mrr",
+        "new_customers",
+        "session_conversion_rate",
+        "sessions",
+        "users"
+      ],
+      "cross_metrics_evaluated": [
+        "platform_conversions_per_signup",
+        "revenue_per_paid_eur"
+      ],
+      "alerts": 2751,
+      "incidents": 2129,
+      "severity": {
+        "HIGH": 1622,
+        "CRITICAL": 211,
+        "MEDIUM": 918
+      },
+      "availability": {
+        "NORMAL": 17178,
+        "NOT_APPLICABLE": 4615,
+        "DATA_QUALITY_BLOCKED": 3312,
+        "ANOMALY": 2751,
+        "INSUFFICIENT_HISTORY": 1853,
+        "KPI_UNAVAILABLE": 81
+      },
+      "seconds": 7.983,
+      "charts": [
+        "kpi_evolution",
+        "observed_vs_expected",
+        "historical_bands",
+        "anomalies_by_kpi",
+        "anomalies_by_severity",
+        "detection_availability"
+      ],
+      "chart_omissions": []
+    },
+    {
+      "scenario": "baseline",
+      "run_id": "225e7d303c5a008e1cbf",
+      "kpi_run_id": "a5161b7af00709bb3b9e",
+      "quality_run_id": "08d185a49cf78bfd5d6b",
+      "input_hashes": {
+        "marketing": "1747e2caa2a4f286fe370ae6f6b5ed1e15d3c8ab3d755a530ebddec05ca4d114",
+        "digital": "41fae988034bbfbcae397f5c781157cd98d317d42cd2d461f68469c6d3fff91b",
+        "business": "6485afbc66530884d2339fcd9f8bc1fd72bc2bf320d24102b72af44806ba3d1f",
+        "daily": "512a1f3ef9438020c2b725dc04c82dcbc76c1f16f9db8788630e368e106aad10"
+      },
+      "monitored_kpis": [
+        "ad_conversion_rate",
+        "cancellations",
+        "conversions",
+        "cpa",
+        "ctr",
+        "engagement_rate",
+        "events_per_session",
+        "key_events",
+        "new_subscriptions",
+        "platform_roas",
+        "renewals",
+        "revenue",
+        "sessions",
+        "spend"
+      ],
+      "not_evaluable_kpis": [
+        "active_subscribers",
+        "arpu",
+        "cac",
+        "churn_rate",
+        "clicks",
+        "conversion_value",
+        "cpc",
+        "cpm",
+        "engaged_sessions",
+        "impressions",
+        "mrr",
+        "new_customers",
+        "session_conversion_rate",
+        "users"
+      ],
+      "cross_metrics_evaluated": [
+        "ga4_events_per_signup",
+        "platform_conversions_per_signup",
+        "revenue_per_paid_eur"
+      ],
+      "alerts": 7800,
+      "incidents": 6214,
+      "severity": {
+        "HIGH": 4472,
+        "CRITICAL": 360,
+        "MEDIUM": 2968
+      },
+      "availability": {
+        "NORMAL": 98276,
+        "NOT_APPLICABLE": 32778,
+        "INSUFFICIENT_HISTORY": 9463,
+        "ANOMALY": 7800,
+        "KPI_UNAVAILABLE": 723
+      },
+      "seconds": 48.286,
+      "charts": [
+        "kpi_evolution",
+        "observed_vs_expected",
+        "historical_bands",
+        "anomalies_by_kpi",
+        "anomalies_by_severity",
+        "detection_availability"
+      ],
+      "chart_omissions": []
+    },
+    {
+      "scenario": "evaluation",
+      "run_id": "8857869a18ab1f7846c0",
+      "kpi_run_id": "d56dee3e259d24818141",
+      "quality_run_id": "16e21e8f341b3e14290d",
+      "input_hashes": {
+        "marketing": "36022856a98df96df20b02d2ccca51ce20e997d6addcd074693ebdb0ff19647d",
+        "digital": "ffd8a622b1877a860855f24d9aa684e642dbdc17959331818a8316533d6c9c93",
+        "business": "7d342f02587fdc622595f8e7c7b8a11ea5186ef3cab44ea93f444a93c46ece9f",
+        "daily": "bde7ed554cd965c0ac3ec7913dda9577bd62e301b9e7fd2d806e00fbe5b4bc2a"
+      },
+      "monitored_kpis": [
+        "ad_conversion_rate",
+        "cancellations",
+        "conversions",
+        "cpa",
+        "ctr",
+        "engagement_rate",
+        "events_per_session",
+        "key_events",
+        "new_subscriptions",
+        "platform_roas",
+        "renewals",
+        "revenue",
+        "sessions",
+        "spend"
+      ],
+      "not_evaluable_kpis": [
+        "active_subscribers",
+        "arpu",
+        "cac",
+        "churn_rate",
+        "clicks",
+        "conversion_value",
+        "cpc",
+        "cpm",
+        "engaged_sessions",
+        "impressions",
+        "mrr",
+        "new_customers",
+        "session_conversion_rate",
+        "users"
+      ],
+      "cross_metrics_evaluated": [
+        "ga4_events_per_signup",
+        "platform_conversions_per_signup",
+        "revenue_per_paid_eur"
+      ],
+      "alerts": 7806,
+      "incidents": 6219,
+      "severity": {
+        "HIGH": 4475,
+        "CRITICAL": 362,
+        "MEDIUM": 2969
+      },
+      "availability": {
+        "NORMAL": 98270,
+        "NOT_APPLICABLE": 32777,
+        "INSUFFICIENT_HISTORY": 9463,
+        "ANOMALY": 7806,
+        "KPI_UNAVAILABLE": 724
+      },
+      "seconds": 43.225,
+      "seconds_including_fixture_build": 54.821,
+      "charts": [
+        "kpi_evolution",
+        "observed_vs_expected",
+        "historical_bands",
+        "anomalies_by_kpi",
+        "anomalies_by_severity",
+        "detection_availability",
+        "evaluation_performance"
+      ],
+      "chart_omissions": []
+    }
+  ],
+  "total_seconds": 126.182,
+  "evaluation": {
+    "true_positives": 5,
+    "false_positives": 7801,
+    "false_negatives": 0,
+    "precision": 0.0006405329233922624,
+    "recall": 1.0,
+    "f1": 0.0012802458071949814,
+    "expected": 7,
+    "evaluable": 5,
+    "not_evaluable": 2,
+    "detection_coverage": 0.7142857142857143,
+    "detection_delay_days": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "duplicate_same_case_alerts": 0,
+    "cases": [
+      {
+        "anomaly_id": "AN05",
+        "date": "2026-02-01",
+        "source": "google_ads_daily",
+        "kpi_id": "conversions",
+        "segment": "{\"campaign\": \"C0100\", \"country\": \"ES\", \"device\": \"mobile\"}",
+        "direction": "down",
+        "evaluable": false,
+        "detected": false,
+        "alert_id": null,
+        "detection_delay_days": null,
+        "evaluation_reason": "NOT_APPLICABLE"
+      },
+      {
+        "anomaly_id": "AN06",
+        "date": "2026-02-07",
+        "source": "meta_ads_daily",
+        "kpi_id": "cpa",
+        "segment": "{\"campaign\": \"C0200\", \"country\": \"ES\", \"device\": \"mobile\"}",
+        "direction": "up",
+        "evaluable": false,
+        "detected": false,
+        "alert_id": null,
+        "detection_delay_days": null,
+        "evaluation_reason": "NOT_APPLICABLE"
+      },
+      {
+        "anomaly_id": "AN07",
+        "date": "2026-02-13",
+        "source": "ga4_daily",
+        "kpi_id": "sessions",
+        "segment": "{\"campaign\": \"C0000\", \"country\": \"ES\", \"device\": \"mobile\"}",
+        "direction": "up",
+        "evaluable": true,
+        "detected": true,
+        "alert_id": "474812a7ca986b0755f9",
+        "detection_delay_days": 0,
+        "evaluation_reason": "Detected"
+      },
+      {
+        "anomaly_id": "AN08",
+        "date": "2026-02-19",
+        "source": "crm_subscriptions",
+        "kpi_id": "revenue",
+        "segment": "{\"country\": \"ES\"}",
+        "direction": "down",
+        "evaluable": true,
+        "detected": true,
+        "alert_id": "17d5d8dcc5fee528ce95",
+        "detection_delay_days": 0,
+        "evaluation_reason": "Detected"
+      },
+      {
+        "anomaly_id": "AN09",
+        "date": "2026-02-25",
+        "source": "ga4_daily+crm_subscriptions",
+        "kpi_id": "ga4_events_per_signup",
+        "segment": "{\"campaign\": \"C0000\", \"country\": \"ES\"}",
+        "direction": "up",
+        "evaluable": true,
+        "detected": true,
+        "alert_id": "a0466777aafd9c64f8a5",
+        "detection_delay_days": 0,
+        "evaluation_reason": "Detected"
+      },
+      {
+        "anomaly_id": "AN10",
+        "date": "2026-03-03",
+        "source": "google_ads_daily",
+        "kpi_id": "spend",
+        "segment": "{\"campaign\": \"C0100\", \"country\": \"ES\", \"device\": \"mobile\"}",
+        "direction": "up",
+        "evaluable": true,
+        "detected": true,
+        "alert_id": "5322ca5c1cf9e8a255a3",
+        "detection_delay_days": 0,
+        "evaluation_reason": "Detected"
+      },
+      {
+        "anomaly_id": "AN11",
+        "date": "2026-03-09",
+        "source": "meta_ads_daily",
+        "kpi_id": "ctr",
+        "segment": "{\"campaign\": \"C0200\", \"country\": \"ES\", \"device\": \"mobile\"}",
+        "direction": "down",
+        "evaluable": true,
+        "detected": true,
+        "alert_id": "5c021e4e33196470239c",
+        "detection_delay_days": 0,
+        "evaluation_reason": "Detected"
+      }
+    ],
+    "false_positive_definition": "Unmatched consolidated alerts on isolated fixtures; not proof of no real deviation.",
+    "freeze_sha256": "ef72db0ada8657d601fa8e442d97ab72462183fbf9c665a4b8a5286cf2b092e0",
+    "fixture_sha256": {
+      "ga4_daily": "250f89094407aa0d54700873f51358cadf4106d6b4e883693858cc6e821309ad",
+      "google_ads_daily": "9e491431de000edff292cc99e67fd9d1f347284ae5998e295547f6660be0985f",
+      "meta_ads_daily": "f5470de05a993a03788f96eea0b9d54dad4ddaf952a589774f674d2482e68ef5",
+      "crm_subscriptions": "f49e0b53afbaf74299ad38fbdb79c10e1357644131fa6a205108edc985e5a27e"
+    },
+    "fixture_gate": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    },
+    "allowed_delay_days": 0
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "selected": "seasonal_conservative",
+  "selection_rule": "constraints then incident F1, recall, precision, daily volume, name",
+  "any_meets_constraints": false,
+  "diagnostics": {
+    "alerts": 7800,
+    "distinct_alert_keys": 7800,
+    "incidents": 6214,
+    "native_alerts": 7734,
+    "consecutive_same_stream": 1744,
+    "alert_rows_with_multiple_evidence": 3067,
+    "evidence_rows": 12490,
+    "historical_end_not_prior": 0,
+    "old_volume_cases": [
+      {
+        "case": "AN05",
+        "segment": {
+          "country": "ES",
+          "device": "mobile",
+          "campaign_id": "C0100"
+        },
+        "conversions": 0.0,
+        "spend": 15.71
+      },
+      {
+        "case": "AN06",
+        "segment": {
+          "country": "ES",
+          "device": "mobile",
+          "campaign_id": "C0200"
+        },
+        "conversions": 2.0,
+        "spend": 49.66
+      }
+    ],
+    "most_common_kpis": {
+      "spend": 3082,
+      "platform_roas": 2477,
+      "cpa": 1028,
+      "conversions": 455,
+      "ctr": 359,
+      "revenue_per_paid_eur": 282,
+      "sessions": 37,
+      "renewals": 29
+    },
+    "most_common_methods": {
+      "ROAS_SHIFT": 2458,
+      "same_weekday": 2066,
+      "percentage_change": 1530,
+      "SPEND_SPIKE": 1422,
+      "CPA_SPIKE": 968,
+      "SPEND_WITHOUT_CONVERSIONS": 819,
+      "percentile": 774,
+      "CPA_UP_CONVERSIONS_DOWN": 632
+    }
+  },
+  "development": {
+    "split": "development",
+    "seed": 173,
+    "quality_gate": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    },
+    "input_hashes": {
+      "ga4_daily": "e8f844bc405342fdcaa6cb463f198a46dce51b5e0a2781c0ee098c8be7b5cd51",
+      "google_ads_daily": "8bf736469b833554fe13281d94eee90c1e1b6ee108bfa480c6b8c677117c01fa",
+      "meta_ads_daily": "d5a7da486b30f2aafa0c9e6ec66c87432dbbd84a1142480bad20db815dd32079",
+      "crm_subscriptions": "18f5368ee2fa758a91646039bde5964d639e72a3b485c0c1160a3887b961bd4a"
+    },
+    "label_sha256": "befa2943b06c98301bf86aee9ebd57f22a6c74ce259f965d4a1ab19fc31a4576",
+    "seconds": 37.153,
+    "detector_v1": {
+      "scenario": "calibration_development_v1",
+      "run_id": "75492d39edc7c571133a",
+      "kpi_run_id": "8d212a073c99f2f1eb89",
+      "quality_run_id": "cf9eb7a7990589b7dfea",
+      "input_hashes": {
+        "marketing": "89ad4e0a38871679a1f803a7f30a97db97233066d2de9bf2d6a6b6ddc400aebb",
+        "digital": "4e2bd57cca1b4dcc5894d7c29003bf657ca31cadbc207de7922365083631dd62",
+        "business": "a387b74f3f01555fc1d9d27ad368fa105c83f8805acbd64e98f1313a18b3ca44",
+        "daily": "8bff048f79cace3eb9c59d24fd27954aefef8a67684cea3396572066eed006bf"
+      },
+      "monitored_kpis": [
+        "ad_conversion_rate",
+        "cancellations",
+        "conversions",
+        "cpa",
+        "ctr",
+        "engagement_rate",
+        "events_per_session",
+        "key_events",
+        "new_subscriptions",
+        "platform_roas",
+        "renewals",
+        "revenue",
+        "sessions",
+        "spend"
+      ],
+      "not_evaluable_kpis": [
+        "active_subscribers",
+        "arpu",
+        "cac",
+        "churn_rate",
+        "clicks",
+        "conversion_value",
+        "cpc",
+        "cpm",
+        "engaged_sessions",
+        "impressions",
+        "mrr",
+        "new_customers",
+        "session_conversion_rate",
+        "users"
+      ],
+      "cross_metrics_evaluated": [
+        "ga4_events_per_signup",
+        "platform_conversions_per_signup",
+        "revenue_per_paid_eur"
+      ],
+      "alerts": 3291,
+      "incidents": 2613,
+      "severity": {
+        "HIGH": 2049,
+        "MEDIUM": 1045,
+        "CRITICAL": 197
+      },
+      "availability": {
+        "NORMAL": 40999,
+        "NOT_APPLICABLE": 13688,
+        "INSUFFICIENT_HISTORY": 4138,
+        "ANOMALY": 3291,
+        "KPI_UNAVAILABLE": 344
+      },
+      "seconds": 15.783
+    },
+    "variants": [
+      {
+        "candidate": "seasonal_balanced",
+        "signals": 408,
+        "candidates": 305,
+        "incidents": 235,
+        "actionable": 234,
+        "critical_incidents": 13,
+        "critical_preserved": 13,
+        "daily_mean": 2.6,
+        "daily_peak": 10,
+        "days_with_review": 67,
+        "days_at_least_three": 39
+      },
+      {
+        "candidate": "seasonal_sensitive",
+        "signals": 720,
+        "candidates": 590,
+        "incidents": 408,
+        "actionable": 389,
+        "critical_incidents": 23,
+        "critical_preserved": 23,
+        "daily_mean": 4.322222222222222,
+        "daily_peak": 10,
+        "days_with_review": 69,
+        "days_at_least_three": 61
+      },
+      {
+        "candidate": "seasonal_conservative",
+        "signals": 196,
+        "candidates": 94,
+        "incidents": 80,
+        "actionable": 80,
+        "critical_incidents": 8,
+        "critical_preserved": 8,
+        "daily_mean": 0.8888888888888888,
+        "daily_peak": 6,
+        "days_with_review": 45,
+        "days_at_least_three": 7
+      },
+      {
+        "candidate": "ewma_balanced",
+        "signals": 313,
+        "candidates": 214,
+        "incidents": 173,
+        "actionable": 173,
+        "critical_incidents": 17,
+        "critical_preserved": 17,
+        "daily_mean": 1.9222222222222223,
+        "daily_peak": 8,
+        "days_with_review": 61,
+        "days_at_least_three": 27
+      },
+      {
+        "candidate": "median_balanced",
+        "signals": 362,
+        "candidates": 266,
+        "incidents": 211,
+        "actionable": 211,
+        "critical_incidents": 24,
+        "critical_preserved": 24,
+        "daily_mean": 2.3444444444444446,
+        "daily_peak": 9,
+        "days_with_review": 64,
+        "days_at_least_three": 32
+      }
+    ]
+  },
+  "calibration": {
+    "split": "calibration",
+    "seed": 317,
+    "quality_gate": {
+      "ga4_daily": "PASSED",
+      "google_ads_daily": "PASSED",
+      "meta_ads_daily": "PASSED",
+      "crm_subscriptions": "PASSED"
+    },
+    "input_hashes": {
+      "ga4_daily": "7dd2caec2cefdc3d1a0d7beaae560e87dfe50bc4d7ac17db5f3e852d4796eff3",
+      "google_ads_daily": "5a2d34704be7596dd74e569af4ab6b0aaea1e11d7f02c078ce063f3de562dd31",
+      "meta_ads_daily": "77501a94f8f831fb959910799160947e15907630a9a6aad022e6b619b07f1f2f",
+      "crm_subscriptions": "4bc8bb6693662f362df72d367c6024750a57a16a72426bfcaa236647fa1d083e"
+    },
+    "label_sha256": "259536c13a9fef105830884b39709775a92d321692122275a88268fb638dd68a",
+    "seconds": 36.51,
+    "detector_v1": {
+      "scenario": "calibration_calibration_v1",
+      "run_id": "c134cf2d9c97f560e474",
+      "kpi_run_id": "41055527694f20447459",
+      "quality_run_id": "38ac24031ce82433c66d",
+      "input_hashes": {
+        "marketing": "3d70f27efabfcffc2df2d916953b775c3646f5ac55e1ee83eace7bec50d96da2",
+        "digital": "04c733d9147fe2726072155dc573cb6af5a2a28ad57f5f54c27db8097e784ff7",
+        "business": "99cbe8645c80e47342506ab09d0d3fcda621ac2dd7cdd92f887bc03d0927ecad",
+        "daily": "70e02e776f5dc190727e4511f91100dd7357be8f6b996fde8f23c1e7e44a52da"
+      },
+      "monitored_kpis": [
+        "ad_conversion_rate",
+        "cancellations",
+        "conversions",
+        "cpa",
+        "ctr",
+        "engagement_rate",
+        "events_per_session",
+        "key_events",
+        "new_subscriptions",
+        "platform_roas",
+        "renewals",
+        "revenue",
+        "sessions",
+        "spend"
+      ],
+      "not_evaluable_kpis": [
+        "active_subscribers",
+        "arpu",
+        "cac",
+        "churn_rate",
+        "clicks",
+        "conversion_value",
+        "cpc",
+        "cpm",
+        "engaged_sessions",
+        "impressions",
+        "mrr",
+        "new_customers",
+        "session_conversion_rate",
+        "users"
+      ],
+      "cross_metrics_evaluated": [
+        "ga4_events_per_signup",
+        "platform_conversions_per_signup",
+        "revenue_per_paid_eur"
+      ],
+      "alerts": 3251,
+      "incidents": 2634,
+      "severity": {
+        "HIGH": 2019,
+        "CRITICAL": 135,
+        "MEDIUM": 1097
+      },
+      "availability": {
+        "NORMAL": 40195,
+        "NOT_APPLICABLE": 14496,
+        "INSUFFICIENT_HISTORY": 4048,
+        "ANOMALY": 3251,
+        "KPI_UNAVAILABLE": 470
+      },
+      "seconds": 15.237
+    },
+    "variants": [
+      {
+        "candidate": "seasonal_balanced",
+        "signals": 382,
+        "candidates": 264,
+        "incidents": 213,
+        "actionable": 212,
+        "critical_incidents": 5,
+        "critical_preserved": 5,
+        "daily_mean": 2.3555555555555556,
+        "daily_peak": 9,
+        "days_with_review": 65,
+        "days_at_least_three": 41
+      },
+      {
+        "candidate": "seasonal_sensitive",
+        "signals": 685,
+        "candidates": 539,
+        "incidents": 377,
+        "actionable": 365,
+        "critical_incidents": 9,
+        "critical_preserved": 9,
+        "daily_mean": 4.055555555555555,
+        "daily_peak": 10,
+        "days_with_review": 72,
+        "days_at_least_three": 56
+      },
+      {
+        "candidate": "seasonal_conservative",
+        "signals": 165,
+        "candidates": 64,
+        "incidents": 58,
+        "actionable": 58,
+        "critical_incidents": 4,
+        "critical_preserved": 4,
+        "daily_mean": 0.6444444444444445,
+        "daily_peak": 5,
+        "days_with_review": 40,
+        "days_at_least_three": 3
+      },
+      {
+        "candidate": "ewma_balanced",
+        "signals": 252,
+        "candidates": 144,
+        "incidents": 124,
+        "actionable": 124,
+        "critical_incidents": 9,
+        "critical_preserved": 9,
+        "daily_mean": 1.3777777777777778,
+        "daily_peak": 6,
+        "days_with_review": 54,
+        "days_at_least_three": 15
+      },
+      {
+        "candidate": "median_balanced",
+        "signals": 315,
+        "candidates": 198,
+        "incidents": 167,
+        "actionable": 167,
+        "critical_incidents": 13,
+        "critical_preserved": 13,
+        "daily_mean": 1.8555555555555556,
+        "daily_peak": 9,
+        "days_with_review": 61,
+        "days_at_least_three": 26
+      }
+    ]
+  },
+  "calibration_seconds": 74.628
+}
