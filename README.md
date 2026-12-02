@@ -63,9 +63,36 @@ AI interpretation is a separate supervised step: Python generates and validates 
 
 ## Dashboard showcase
 
-The local Streamlit application supports executive reporting, quality monitoring, business performance, anomaly investigation, AI insights, system performance and workflow control.
+An interactive analytics control center designed to transform validated data into actionable business intelligence.
 
-![Dashboard architecture diagram — not a screenshot](assets/architecture/dashboard_architecture.png)
+### Executive Overview
+
+![Executive Overview](screenshots/final_dashboard/01_executive_overview.png)
+
+### Data Quality & Business Performance
+
+| Data Quality Monitor | Business Performance |
+| --- | --- |
+| ![Data Quality](screenshots/final_dashboard/02_data_quality_monitor.png) | ![Business Performance](screenshots/final_dashboard/03_business_performance.png) |
+
+### Anomaly Detection & AI Insights
+
+| Anomaly Detection Center | AI Business Insights |
+| --- | --- |
+| ![Anomaly Detection](screenshots/final_dashboard/04_anomaly_detection_center.png) | ![AI Insights](screenshots/final_dashboard/05_ai_business_insights.png) |
+
+### System Performance & Incident Investigation
+
+| System Performance | Incident Investigation |
+| --- | --- |
+| ![System Performance](screenshots/final_dashboard/06_system_performance.png) | ![Incident Investigation](screenshots/final_dashboard/07_incident_investigation.png) |
+
+### Workflow Control
+
+![Workflow Control](screenshots/final_dashboard/08_workflow_control.png)
+
+[Explore all dashboard screenshots](screenshots/final_dashboard)
+
 
 ### Real workflow evidence
 
